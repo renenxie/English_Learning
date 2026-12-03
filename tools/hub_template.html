@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英語學習主頁</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1f2328;--mute:#6a6f76;--line:#e4e2dc;--sp:#2f6f5e;--sp-soft:#e6f1ed;--to:#2c5d8f;--to-soft:#e8f0f8;--pc:#8a5a9e;--pc-soft:#f3ebf6;--warn:#b5532c;--warn-soft:#fbece5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 80px}
+header{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:22px}
+h1{margin:0;font-size:30px;letter-spacing:.02em}
+.today{color:var(--mute);font-size:14px}
+.streak{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.top{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+@media(max-width:820px){.top{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.panel h2{font-size:18px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.task{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.task:last-of-type{border-bottom:0}
+.task input{margin-top:5px;width:17px;height:17px;accent-color:var(--sp)}
+.task .t{flex:1}
+.task .t a{color:inherit}
+.task .tag{font-size:11px;border-radius:4px;padding:1px 6px;margin-right:6px;vertical-align:1px}
+.tag.sp{background:var(--sp-soft);color:var(--sp)}.tag.to{background:var(--to-soft);color:var(--to)}.tag.rv{background:var(--warn-soft);color:var(--warn)}.tag.my{background:#eee;color:#555}.tag.pc{background:var(--pc-soft);color:var(--pc)}
+.task.done .t{color:var(--mute);text-decoration:line-through}
+.task .del{border:0;background:none;color:#bbb;cursor:pointer;font-size:16px}
+.add{display:flex;gap:6px;margin-top:10px}
+.add input{flex:1;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.btn{font:inherit;font-size:14px;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:8px;padding:6px 14px;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn:disabled{opacity:.4;cursor:default}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.stat{background:var(--bg);border-radius:8px;padding:8px 10px;text-align:center}
+.stat b{display:block;font-size:24px;line-height:1.2}
+.stat span{font-size:12px;color:var(--mute)}
+.boxes{display:flex;height:10px;border-radius:5px;overflow:hidden;background:#eee;margin:8px 0 4px}
+.boxes div{height:100%}
+.legend{font-size:12px;color:var(--mute)}
+.mods{display:grid;gap:16px;margin-top:22px}
+.mod{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;border-top:5px solid var(--c)}
+.mod h2{margin:0 0 4px;font-size:21px;color:var(--c)}
+.mod .sub{font-size:13px;color:var(--mute);margin-bottom:12px}
+.lesson{display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+@media(max-width:640px){.lesson{grid-template-columns:1fr}}
+.lesson .d{font:600 14px ui-monospace,Menlo,monospace}
+.lesson .d small{display:block;font:11px -apple-system,sans-serif;color:var(--mute)}
+.lesson .ti{font-weight:600}
+.chip{display:inline-block;font-size:12px;border-radius:999px;padding:0 8px;margin:2px 4px 0 0;background:var(--bg);color:var(--mute)}
+.chip.f{background:var(--warn-soft);color:var(--warn)}
+.st{font-size:12px;border-radius:4px;padding:2px 8px;white-space:nowrap}
+.st.done{background:var(--sp-soft);color:var(--sp)}.st.pend{background:#f1efe8;color:var(--mute)}
+a.go{font-size:14px;color:var(--c);text-decoration:none;border:1px solid var(--c);border-radius:999px;padding:3px 12px;white-space:nowrap}
+a.go:hover{background:var(--soft)}
+.weeks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.wk{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;background:#fcfcfa;color:var(--mute);text-decoration:none;display:block}
+.wk b{display:block;font-size:14px;color:var(--ink)}
+.wk.ready{background:#fff;border-color:var(--to);color:var(--ink)}
+.wk.ready:hover{background:var(--to-soft)}
+.wk .bar{height:5px;background:#eee;border-radius:3px;margin-top:6px;overflow:hidden}
+.wk .bar div{height:100%;background:var(--to)}
+.pcbox{font-size:15px;color:var(--mute)}
+.pcbox ul{margin:6px 0 0;padding-left:20px}
+/* review overlay */
+#rv{position:fixed;inset:0;background:rgba(20,22,25,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+#rv.on{display:flex}
+.rcard{background:#fff;border-radius:14px;width:min(560px,100%);padding:22px 24px;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+.rtop{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-bottom:14px}
+.rfront{font:700 28px Georgia,serif;text-align:center;margin:18px 0 6px}
+.rfront.zhf{font:600 22px -apple-system,"PingFang TC",sans-serif}
+.rhint{text-align:center;font-size:13px;color:var(--mute)}
+.rback{display:none;border-top:1px dashed var(--line);margin-top:14px;padding-top:12px;text-align:center}
+.rback .m{font-size:18px}
+.rback .en{font-family:Georgia,serif;font-size:19px}
+.rback .ex{font-family:Georgia,serif;font-size:15px;margin-top:8px;color:#333}
+.rback .exzh{font-size:13px;color:var(--mute)}
+.rcard.show .rback{display:block}
+.ract{display:flex;gap:8px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.ract .g{display:none}
+.rcard.show .ract .g{display:inline-block}
+.rcard.show .ract .s{display:none}
+.g1{background:var(--warn)!important;border-color:var(--warn)!important}.g2{background:#b08a1e!important;border-color:#b08a1e!important}.g3{background:var(--sp)!important;border-color:var(--sp)!important}
+.spk{border:1px solid var(--line);background:#fff;border-radius:50%;width:30px;height:30px;cursor:pointer;vertical-align:middle;margin-left:6px}
+.kb{font-size:11px;color:var(--mute);text-align:center;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>英語學習</h1><div class="today" id="today"></div></div>
+  <div class="streak" id="streak"></div>
+</header>
+
+<div class="top">
+  <div class="panel">
+    <h2>✅ 今日清單</h2>
+    <div id="tasks"></div>
+    <div class="add"><input id="newtask" placeholder="新增自己的待辦，例如：背 10 個單字、跟讀 5 分鐘…"><button class="btn" id="addtask">新增</button></div>
+  </div>
+  <div class="panel">
+    <h2>🔁 複習</h2>
+    <div class="stats">
+      <div class="stat"><b id="sDue">0</b><span>今天到期</span></div>
+      <div class="stat"><b id="sNew">0</b><span>今天新卡</span></div>
+      <div class="stat"><b id="sAll">0</b><span>卡片總數</span></div>
+    </div>
+    <button class="btn" id="startRv" style="width:100%">開始複習</button>
+    <div class="boxes" id="boxes"></div>
+    <div class="legend" id="legend"></div>
+    <div class="legend" style="margin-top:6px">卡片來自口說報告的單字、「中翻英說說看」的句子，以及多益每週的主題字彙。答對的卡片會隔越久才再出現（1→2→4→7→15→30 天）。</div>
+  </div>
+</div>
+
+<div class="mods">
+  <section class="mod" style="--c:var(--sp);--soft:var(--sp-soft)">
+    <h2>🗣 口說</h2>
+    <div class="sub">口說課錄影＋講義 → 卡住時刻、錯誤模式、發音、單字片語</div>
+    <div id="speaking"></div>
+  </section>
+  <section class="mod" style="--c:var(--to);--soft:var(--to-soft)">
+    <h2>📝 多益</h2>
+    <div class="sub" id="toeicSub"></div>
+    <div class="weeks" id="toeic"></div>
+  </section>
+  <section class="mod" style="--c:var(--pc);--soft:var(--pc-soft)">
+    <h2>🎧 Podcast</h2>
+    <div class="pcbox">還沒開始規劃。可能的方向：
+      <ul>
+        <li>每週選一集：逐字稿 → 生詞自動加入複習卡</li>
+        <li>挑 1–2 分鐘片段做跟讀（shadowing），錄自己的版本對照</li>
+        <li>聽完用口說課的方式，練習用英文講摘要和心得</li>
+      </ul>
+    </div>
+  </section>
+</div>
+</div>
+
+<div id="rv"><div class="rcard" id="rcard">
+  <div class="rtop"><span id="rsrc"></span><span id="rprog"></span></div>
+  <div class="rfront" id="rfront"></div>
+  <div class="rhint" id="rhint"></div>
+  <div class="rback" id="rback"></div>
+  <div class="ract">
+    <button class="btn s" id="rshow">顯示答案</button>
+    <button class="btn g g1" data-g="1">忘了</button>
+    <button class="btn g g2" data-g="2">模糊</button>
+    <button class="btn g g3" data-g="3">記得</button>
+    <button class="btn ghost" id="rclose">結束</button>
+  </div>
+  <div class="kb">鍵盤：空白鍵 顯示答案／1 忘了　2 模糊　3 記得／Esc 結束</div>
+</div></div>
+
+<script>
+var H=__HUB__;
+var NEW_PER_DAY=15, IV=[0,1,2,4,7,15,30];
+function ls(k,v){try{if(v===undefined){var x=localStorage.getItem('eng:'+k);return x?JSON.parse(x):null}localStorage.setItem('eng:'+k,JSON.stringify(v))}catch(e){return null}}
+function ymd(d){d=d||new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function addDays(n){var d=new Date();d.setDate(d.getDate()+n);return ymd(d)}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+var TODAY=ymd(), WD='日一二三四五六'[new Date().getDay()];
+document.getElementById('today').textContent=TODAY.replace(/-/g,'/')+'（'+WD+'）';
+
+// ---------- SRS ----------
+var srs=ls('srs')||{};
+var nt=ls('newToday'); if(!nt||nt.date!==TODAY) nt={date:TODAY,count:0};
+function dueCards(){return H.cards.filter(function(c){var s=srs[c.id];return s&&s.due<=TODAY})}
+function newCards(){return H.cards.filter(function(c){return !srs[c.id]}).slice(0,Math.max(0,NEW_PER_DAY-nt.count))}
+function renderStats(){
+  document.getElementById('sDue').textContent=dueCards().length;
+  document.getElementById('sNew').textContent=newCards().length;
+  document.getElementById('sAll').textContent=H.cards.length;
+  var cnt=[0,0,0,0,0,0,0,0]; H.cards.forEach(function(c){var s=srs[c.id]; cnt[s?Math.min(s.box,6)+1:0]++});
+  var col=['#ddd','#e7b9a6','#e7cf96','#cfd99a','#a9d1b8','#7fb9a2','#4f9a83','#2f6f5e'];
+  document.getElementById('boxes').innerHTML=cnt.map(function(n,i){return n?'<div style="width:'+(n/H.cards.length*100)+'%;background:'+col[i]+'" title="'+n+'"></div>':''}).join('');
+  var learned=H.cards.length-cnt[0], strong=cnt[5]+cnt[6]+cnt[7];
+  document.getElementById('legend').textContent='已學 '+learned+' 張．熟練 '+strong+' 張．未學 '+cnt[0]+' 張';
+  var b=document.getElementById('startRv'), n=dueCards().length+newCards().length;
+  b.disabled=!n; b.textContent=n?('開始複習（'+n+' 張）'):'今天的複習完成了 🎉';
+}
+
+var session=[], cur=null, audio=new Audio(), rate=1;
+try{rate=parseFloat(localStorage.getItem('pronRate'))||1}catch(e){}
+function play(src){if(!src)return;audio.pause();audio.src=src;audio.playbackRate=rate;audio.play().catch(function(){})}
+function startReview(){
+  var due=dueCards(), nw=newCards();
+  session=due.concat(nw).map(function(c){return {c:c,isNew:!srs[c.id]}});
+  for(var i=session.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=session[i];session[i]=session[j];session[j]=t}
+  if(!session.length) return;
+  document.getElementById('rv').classList.add('on'); next();
+}
+var total0=0;
+function next(){
+  var rc=document.getElementById('rcard'); rc.classList.remove('show');
+  if(!session.length){closeRv(true);return}
+  cur=session[0]; var c=cur.c;
+  document.getElementById('rsrc').textContent=c.src+(cur.isNew?'．新卡':'');
+  document.getElementById('rprog').textContent='剩 '+session.length+' 張';
+  var f=document.getElementById('rfront');
+  if(c.type==='say'){f.className='rfront zhf';f.textContent=c.front;document.getElementById('rhint').textContent='用英文說出來，再看答案'}
+  else{f.className='rfront';f.innerHTML=esc(c.front)+(c.audio?'<button class="spk" data-a="'+c.audio+'">🔊</button>':'');document.getElementById('rhint').textContent='想想看中文意思'; play(c.audio)}
+  var b='';
+  if(c.type==='say') b='<div class="en">'+esc(c.back)+(c.audio?'<button class="spk" data-a="'+c.audio+'">🔊</button>':'')+'</div>';
+  else b='<div class="m">'+esc(c.back)+'</div>'+(c.ex?'<div class="ex">'+esc(c.ex)+(c.exAudio?'<button class="spk" data-a="'+c.exAudio+'">🔊</button>':'')+'</div>':'')+(c.exzh?'<div class="exzh">'+esc(c.exzh)+'</div>':'');
+  document.getElementById('rback').innerHTML=b;
+}
+function show(){var rc=document.getElementById('rcard'); if(rc.classList.contains('show'))return; rc.classList.add('show'); if(cur&&cur.c.type==='say') play(cur.c.audio)}
+function grade(g){
+  if(!cur||!document.getElementById('rcard').classList.contains('show'))return;
+  var c=cur.c, s=srs[c.id]||{box:0,n:0};
+  if(cur.isNew){nt.count++; ls('newToday',nt); cur.isNew=false}
+  s.n++;
+  if(g===1){s.box=0; s.due=addDays(1); session.push(session.shift()); session[session.length-1].again=true}
+  else if(g===2){s.box=Math.max(1,s.box); s.due=addDays(1); session.shift()}
+  else {s.box=Math.min(6,s.box+1); s.due=addDays(IV[s.box]); session.shift()}
+  srs[c.id]=s; ls('srs',srs); next();
+}
+function closeRv(finished){
+  document.getElementById('rv').classList.remove('on'); audio.pause(); renderStats();
+  if(finished){var ck=ls('check:'+TODAY)||{}; ck.review=true; ls('check:'+TODAY,ck); bumpStreak(); renderTasks()}
+}
+function bumpStreak(){var s=ls('streak')||{last:null,count:0}; if(s.last===TODAY)return; s.count=(s.last===addDays(-1))?s.count+1:1; s.last=TODAY; ls('streak',s); renderStreak()}
+function renderStreak(){var s=ls('streak'); var c=(s&&(s.last===TODAY||s.last===addDays(-1)))?s.count:0; document.getElementById('streak').textContent='🔥 連續複習 '+c+' 天'}
+document.getElementById('startRv').onclick=startReview;
+document.getElementById('rshow').onclick=show;
+document.getElementById('rclose').onclick=function(){closeRv(false)};
+document.querySelectorAll('.ract .g').forEach(function(b){b.onclick=function(){grade(+b.dataset.g)}});
+document.getElementById('rv').addEventListener('click',function(e){var s=e.target.closest('.spk'); if(s){e.stopPropagation(); play(s.dataset.a)}});
+document.addEventListener('keydown',function(e){if(!document.getElementById('rv').classList.contains('on'))return; if(e.key===' '){e.preventDefault();show()} else if(e.key>='1'&&e.key<='3')grade(+e.key); else if(e.key==='Escape')closeRv(false)});
+
+// ---------- TOEIC progress ----------
+var SECS=['p1','p2','p3','vocab','vq','p5','p6'];
+function wkProgress(w){if(!w.page)return null; var n=0; SECS.forEach(function(s){if(ls('toeic:'+w.id+':sec:'+s))n++}); return {done:n,total:w.sections}}
+function renderToeic(){
+  var ready=H.toeic.filter(function(w){return w.page}).length, fin=0;
+  document.getElementById('toeic').innerHTML=H.toeic.map(function(w){
+    var p=wkProgress(w); if(p&&p.done===p.total)fin++;
+    var inner='<b>W'+('0'+w.week).slice(-2)+'　'+esc(w.lecture)+'</b>'+esc(w.vocab||'');
+    if(p) return '<a class="wk ready" href="'+encodeURI(w.page)+'">'+inner+'<div class="bar"><div style="width:'+(p.done/p.total*100)+'%"></div></div><div style="font-size:12px;color:var(--to);margin-top:2px">'+p.done+'/'+p.total+' 節完成</div></a>';
+    return '<div class="wk">'+inner+'<div style="font-size:12px;margin-top:4px">尚未建立</div></div>';
+  }).join('');
+  document.getElementById('toeicSub').textContent='戴爾英文：新多益實力衝刺 Advanced Course（Len Wang）．共 24 週，已建立 '+ready+' 週、完成 '+fin+' 週';
+}
+
+// ---------- Speaking ----------
+function renderSpeaking(){
+  var L=H.speaking.slice().sort(function(a,b){return b.date<a.date?-1:1});
+  document.getElementById('speaking').innerHTML=L.map(function(l){
+    return '<div class="lesson"><div class="d">'+l.date.slice(5).replace('-','/')+'<small>'+l.date.slice(0,4)+'．'+esc(l.dateNote||'')+'</small></div>'+
+      '<div><div class="ti">'+esc(l.title)+'</div><span class="chip">'+l.type+'</span>'+(l.teacher?'<span class="chip">'+esc(l.teacher)+'</span>':'')+'<span class="chip">'+l.level+'</span>'+l.focus.map(function(f){return '<span class="chip f">'+esc(f)+'</span>'}).join('')+'</div>'+
+      (l.report?'<a class="go" href="'+encodeURI(l.report)+'">看報告 →</a>':'<span class="st pend">待分析</span>')+'</div>';
+  }).join('');
+}
+
+// ---------- Tasks ----------
+function autoTasks(){
+  var t=[], n=dueCards().length+newCards().length;
+  t.push({id:'review',tag:'rv',tl:'複習',html:n?'複習卡片（今天 '+n+' 張）':'複習卡片（今天已完成）'});
+  var w=H.toeic.find(function(w){var p=wkProgress(w);return p&&p.done<p.total});
+  if(w){var p=wkProgress(w); t.push({id:'toeic-'+w.id,tag:'to',tl:'多益',html:'<a href="'+encodeURI(w.page)+'">W'+('0'+w.week).slice(-2)+' '+esc(w.lecture)+'</a>（'+p.done+'/'+p.total+' 節）'})}
+  else { var nx=H.toeic.find(function(w){return !w.page}); if(nx) t.push({id:'toeic-make-'+nx.id,tag:'to',tl:'多益',html:'請 Claude 建立 W'+('0'+nx.week).slice(-2)+'：'+esc(nx.lecture)}) }
+  var last=H.speaking.filter(function(l){return l.report}).sort(function(a,b){return b.date<a.date?-1:1})[0];
+  if(last) t.push({id:'sp-practice-'+last.id,tag:'sp',tl:'口說',html:'把<a href="'+encodeURI(last.report)+'#practice">「'+esc(last.title)+'」的 5 句</a>大聲念到順'});
+  H.speaking.filter(function(l){return !l.report}).forEach(function(l){t.push({id:'sp-analyze-'+l.id,tag:'sp',tl:'口說',html:'請 Claude 分析 '+l.id+'（'+esc(l.title)+'）'})});
+  return t;
+}
+function renderTasks(){
+  var ck=ls('check:'+TODAY)||{}, mine=ls('todos')||[], h='';
+  autoTasks().forEach(function(t){h+='<label class="task'+(ck[t.id]?' done':'')+'"><input type="checkbox" data-id="'+t.id+'"'+(ck[t.id]?' checked':'')+'><span class="t"><span class="tag '+t.tag+'">'+t.tl+'</span>'+t.html+'</span></label>'});
+  mine.forEach(function(m,i){h+='<label class="task'+(m.done?' done':'')+'"><input type="checkbox" data-my="'+i+'"'+(m.done?' checked':'')+'><span class="t"><span class="tag my">自訂</span>'+esc(m.t)+'</span><button class="del" data-del="'+i+'" title="刪除">×</button></label>'});
+  var el=document.getElementById('tasks'); el.innerHTML=h;
+  el.querySelectorAll('input[data-id]').forEach(function(c){c.onchange=function(){var ck=ls('check:'+TODAY)||{}; ck[c.dataset.id]=c.checked; ls('check:'+TODAY,ck); renderTasks()}});
+  el.querySelectorAll('input[data-my]').forEach(function(c){c.onchange=function(){var m=ls('todos')||[]; m[+c.dataset.my].done=c.checked; ls('todos',m); renderTasks()}});
+  el.querySelectorAll('[data-del]').forEach(function(b){b.onclick=function(e){e.preventDefault(); var m=ls('todos')||[]; m.splice(+b.dataset.del,1); ls('todos',m); renderTasks()}});
+}
+function addTask(){var i=document.getElementById('newtask'), v=i.value.trim(); if(!v)return; var m=ls('todos')||[]; m.push({t:v,done:false}); ls('todos',m); i.value=''; renderTasks()}
+document.getElementById('addtask').onclick=addTask;
+document.getElementById('newtask').addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.isComposing)addTask()});
+
+renderStats(); renderStreak(); renderSpeaking(); renderToeic(); renderTasks();
+window.addEventListener('pageshow',function(){renderToeic(); renderTasks()});
+</script>
+</body>
+</html>

@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>口說課分析｜Exploring the World of Podcasts</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1f2328;--mute:#6a6f76;--line:#e4e2dc;--acc:#2f6f5e;--acc-soft:#e6f1ed;--warn:#b5532c;--warn-soft:#fbece5;--blue:#2c5d8f;--blue-soft:#e8f0f8;--hl:#fff3c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:32px 20px 80px}
+header{border-bottom:2px solid var(--ink);padding-bottom:16px;margin-bottom:24px}
+header .tag{font-size:13px;color:var(--mute);letter-spacing:.05em}
+h1{margin:4px 0 8px;font-size:28px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mute)}
+nav{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;border-bottom:1px solid var(--line);margin-bottom:20px;display:flex;flex-wrap:wrap;gap:6px}
+nav a{font-size:13px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+nav a:hover{border-color:var(--acc);color:var(--acc)}
+h2{font-size:21px;margin:40px 0 14px;padding-left:10px;border-left:4px solid var(--acc)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.box h3{margin:0 0 6px;font-size:16px}
+.box ul{margin:0;padding-left:20px}
+.good h3{color:var(--acc)} .fix h3{color:var(--warn)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.card .top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.ts{font:600 13px ui-monospace,Menlo,monospace;background:var(--ink);color:#fff;border-radius:4px;padding:1px 7px}
+.lvl{font-size:12px;border-radius:4px;padding:1px 7px;background:var(--warn-soft);color:var(--warn)}
+.lvl.m{background:var(--hl);color:#7a5b00}
+.card h3{margin:0;font-size:16px}
+.q{font-size:14px;color:var(--mute);margin:4px 0}
+.said{background:#f3f2ee;border-radius:6px;padding:8px 12px;font-style:italic;margin:6px 0}
+.why{margin:8px 0;font-size:15px}
+.why b{color:var(--warn)}
+details{margin-top:8px;border:1px dashed var(--acc);border-radius:8px;background:var(--acc-soft)}
+summary{cursor:pointer;padding:8px 12px;font-weight:600;color:var(--acc);font-size:14px}
+details .body{padding:0 14px 10px}
+.alt{margin:6px 0}
+.alt .l{display:inline-block;font-size:12px;min-width:44px;color:var(--mute)}
+.en{font-family:Georgia,"Times New Roman",serif;font-size:16.5px}
+.teacher{font-size:14px;color:var(--blue);background:var(--blue-soft);border-radius:6px;padding:6px 10px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#efede7;font-size:13px;color:var(--mute)}
+td .x{color:var(--warn);text-decoration:line-through;text-decoration-color:rgba(181,83,44,.5)}
+td .o{color:var(--acc);font-weight:600}
+.cnt{font:600 13px ui-monospace,Menlo,monospace;color:var(--warn)}
+.vocab{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:700px){.vocab{grid-template-columns:1fr}}
+.v{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.v .w{font-weight:700;font-family:Georgia,serif;font-size:17px}
+.v .zh{color:var(--mute);font-size:14px;margin-left:6px}
+.v .ex{font-family:Georgia,serif;font-size:15px;margin-top:4px}
+.v .note{font-size:13px;color:var(--warn);margin-top:2px}
+h3.sub{font-size:16px;margin:22px 0 10px;color:var(--mute)}
+.prac{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:12px}
+.prac .qq{font-weight:600}
+.frame{font-family:Georgia,serif;background:#faf9f5;border-left:3px solid var(--acc);padding:6px 12px;margin:6px 0}
+.asr td:first-child{font-style:italic}
+.small{font-size:13px;color:var(--mute)}
+.spk{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin-left:6px;border:1px solid var(--line);border-radius:50%;background:#fff;cursor:pointer;font-size:13px;vertical-align:middle;padding:0;line-height:1}
+.spk:hover{border-color:var(--acc);background:var(--acc-soft)}
+.spk.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.speed{position:fixed;right:16px;bottom:16px;background:var(--ink);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;z-index:20;display:flex;gap:8px;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.speed button{background:transparent;color:#aaa;border:0;cursor:pointer;font-size:13px;padding:2px 4px}
+.speed button.act{color:#fff;font-weight:700;text-decoration:underline}
+.pron{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:12px}
+.pron .row1{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.pron .word{font:700 20px Georgia,serif}
+.ipa{font:15px "Lucida Grande","Arial Unicode MS",sans-serif;color:var(--blue)}
+.heard{font-size:13px;background:var(--warn-soft);color:var(--warn);border-radius:4px;padding:1px 8px}
+.mine{font-size:13px;border:1px solid var(--warn);color:var(--warn);background:#fff;border-radius:999px;padding:2px 10px;cursor:pointer}
+.mine:hover{background:var(--warn-soft)}
+.mine.on{background:var(--warn);color:#fff}
+.tip{margin:8px 0 2px;font-size:15px}
+.tip b{color:var(--blue)}
+.minimal{font-size:14px;color:var(--mute);margin-top:4px}
+.minimal span.en{font-size:15px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div style="font-size:13px;margin-bottom:6px"><a href="../../index.html" style="color:#2f6f5e;text-decoration:none">← 英語學習主頁</a></div>
+<header>
+  <div class="tag">一對一口說課．對話分析</div>
+  <h1>Exploring the World of Podcasts</h1>
+  <div class="meta">
+    <span>📅 2026-12-03（匯入時間）</span>
+    <span>📼 E26110217.mp4（約 26 分鐘）</span>
+    <span>👩‍🏫 Teacher Kylie</span>
+    <span>📊 CEFR B1／TOEIC 550–785</span>
+    <span>題型：personal / opinion / hypothetical / situational</span>
+  </div>
+</header>
+
+<nav>
+  <a href="#overview">總覽</a>
+  <a href="#stuck">卡住時刻</a>
+  <a href="#patterns">反覆錯誤</a>
+  <a href="#pron">發音</a>
+  <a href="#vocab">單字片語</a>
+  <a href="#practice">下次練習</a>
+  <a href="#asr">逐字稿疑點</a>
+</nav>
+
+<section id="overview">
+<h2>總覽</h2>
+<div class="grid2">
+  <div class="box good">
+    <h3>✅ 做得好的地方</h3>
+    <ul>
+      <li><b>卡住了也不停</b>：整堂課沒有冷場，想不到字時會換個方式繼續說。</li>
+      <li><b>觀點有內容</b>：你提到「podcast 的搜尋不利於小創作者被看見」，老師稱讚 <i>"That is a good point."</i></li>
+      <li><b>會主動問問題</b>：「把 YouTube 關螢幕聽，算不算 podcast？」連老師都說這題很難回答。這是很好的對話技巧。</li>
+      <li>嘗試用 <i>For one thing… for another…</i> 組織論點，方向正確。</li>
+    </ul>
+  </div>
+  <div class="box fix">
+    <h3>🎯 最該優先改的 3 件事</h3>
+    <ul>
+      <li><b>listen 後面漏 to</b>（出現 6 次以上），還有複數 -s 和主詞動詞一致。這些是最容易修、最影響印象的錯誤。</li>
+      <li><b>中文主題句結構</b>：例如 "My first time to listen podcast <u>is</u> I go to the gym"。要改成英文的「主詞＋動詞」開頭。</li>
+      <li><b>被問「X 是什麼」時，你會列舉例子，而不是下定義</b>。練習固定句型：<i>X is a kind of ___ that ___.</i></li>
+    </ul>
+  </div>
+</div>
+<p class="small">老師最後的回饋是「文法和句構不錯，只有一兩個小錯誤」。這是比較客氣的說法。從逐字稿看，你的溝通能力確實足夠，但上面這些基本錯誤出現得很頻繁，要升到 B2 就得先清掉。</p>
+</section>
+
+<section id="stuck">
+<h2>卡住時刻（依時間）</h2>
+<p class="small">每張卡片先自己想想看要怎麼說，再點開「更自然的說法」。<span class="lvl">卡很久</span>：停頓長、老師需要介入。<span class="lvl m">小卡</span>：說得出來，但不自然或有錯。</p>
+
+<div class="card">
+  <div class="top"><span class="ts">01:22</span><span class="lvl m">小卡</span><h3>回答「今天過得如何」</h3></div>
+  <div class="q">Teacher: How was your day?</div>
+  <div class="said">"Um, because I'm a master's student, so I go to the lab to go in the whole afternoon for doing my project."</div>
+  <div class="why"><b>問題：</b>用 because 開頭，沒有先直接回答「忙／還好」。because…so… 同時出現是中文「因為…所以…」的習慣，英文只要選一個。今天的事要用過去式（went、spent）。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="l">簡單</span><span class="en">Pretty busy. I spent the whole afternoon in the lab working on my project.</span></div>
+    <div class="alt"><span class="l">進階</span><span class="en">Busy, but productive! I'm a master's student, so I spent most of the afternoon in the lab on my research project.</span></div>
+  </div></details>
+  <div class="teacher">老師當時的換句話說：<i>"So yeah, a busy day in the lab."</i></div>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">02:13</span><span class="lvl m">小卡</span><h3>週末沒有計畫</h3></div>
+  <div class="said">"I have no plan. I have no plan now."</div>
+  <div class="why"><b>問題：</b>文法上沒錯，但聽起來很生硬。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">I don't have any plans yet.</span>／<span class="en">Nothing planned so far.</span></div>
+  </div></details>
+  <div class="teacher">老師的換句話說：<i>"No plans as yet."</i></div>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">04:02–05:45</span><span class="lvl">卡很久</span><h3>「你會怎麼解釋什麼是 podcast？」</h3></div>
+  <div class="said">"I hear so many podcast. Maybe some is like the talk show in Taiwan… A podcast is like the audience… maybe two people sit together and talk to one topic, and you can listen."</div>
+  <div class="why"><b>問題：</b>這題要你<b>下定義</b>，你卻先列舉種類。這一段將近 2 分鐘，最後是老師幫你說出 <i>audio that you can listen to</i>。另外 hear 要改成 listen to，podcast 要加複數 s，talk <s>to</s> a topic 要改成 talk <b>about</b> a topic。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="l">簡單</span><span class="en">A podcast is an audio show you can listen to anytime. Usually one or two hosts talk about a topic, or interview a guest.</span></div>
+    <div class="alt"><span class="l">進階</span><span class="en">It's basically an on-demand radio show. It's released in episodes, and you can stream or download them whenever you want.</span></div>
+    <div class="alt small">💡 定義萬用句型：<b>X is a kind of [類別] that [特徵].</b> → 先講類別，再講特徵，最後才舉例。</div>
+  </div></details>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">06:15</span><span class="lvl m">小卡</span><h3>你聽哪些 podcast</h3></div>
+  <div class="said">"Podcast about travel, or maybe society issue. I think I listen many diverse podcast."</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">I listen to a wide variety of podcasts — mostly travel shows and ones about social issues.</span></div>
+  </div></details>
+  <div class="teacher">老師的換句話說：<i>"societal issues"</i>（society 是名詞，修飾 issues 要用形容詞 social／societal）</div>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">08:05–09:02</span><span class="lvl">卡很久</span><h3>談社會議題的 podcast</h3></div>
+  <div class="said">"Um, I think for… the issue is like… the host will invite some person and talk to him with some maybe Taiwan situation or economy or international relationship…"</div>
+  <div class="why"><b>問題：</b>開頭約 12 秒只說出幾個字。內容其實都對，缺的是「時事、國際關係」這類主題詞彙。另外 international relationship 要改成 international <b>relations</b>（國際關係是固定說法）。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">It's mostly about current affairs. The host invites guests to talk about what's going on in Taiwan — the economy, cross-strait relations, international relations, that kind of thing.</span></div>
+  </div></details>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">09:02–10:29</span><span class="lvl m">小卡</span><h3>NYT podcast 很難</h3></div>
+  <div class="said">"…I have subscribed for a month… For the one thing, it's not hard. For another thing, the New York Times they talk topic is so far from me… they use so hard words, so I cannot know what they are talking about."</div>
+  <div class="why"><b>問題：</b>你有用 For one thing… for another 的架構，這很好。但第一點說 "it's not hard"，前後矛盾。"they talk topic" 是中文語序（他們講的主題）。cannot know 要改成 can't <b>follow</b> / can't keep up。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">I subscribed to The New York Times for a month, but it was really hard for me. For one thing, they speak really fast. For another, most of the topics are about American politics, which feels pretty far removed from my life in Taiwan. They also use a lot of advanced vocabulary, so it's hard to follow.</span></div>
+  </div></details>
+  <div class="teacher">老師補的字：<i>unfamiliar issues</i>、<i>big words</i></div>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">10:29</span><span class="lvl m">小卡</span><h3>Apple Podcasts 的逐字稿功能</h3></div>
+  <div class="said">"I think the Apple Podcasts have a function. Is like it will have a script…"</div>
+  <div class="why"><b>問題：</b>App 的功能說 <b>feature</b>，不說 function。逐字稿是 <b>transcript</b>。老師說的 subtitles 是影片字幕，用在這裡其實你原本的意思更準。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">Apple Podcasts has a feature that shows an AI-generated transcript, so you can read along while you listen.</span></div>
+  </div></details>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">11:48–13:05</span><span class="lvl">卡很久</span><h3>介紹喜歡的創作者（整堂課最卡的地方）</h3></div>
+  <div class="said">"I have a favorite creator is… Um. I don't know how to say. He want to express the spirit of to cross the comfort zone(?)… So for me, I'm impressed by his spirit."</div>
+  <div class="why"><b>問題：</b>你想說的應該是「他傳達一種<b>走出舒適圈</b>的精神」（逐字稿把 comfort zone 聽成 kung fu road／comfort room，見最下方）。缺的是 <b>step out of one's comfort zone</b> 這個片語。"I have a favorite creator is" 也是中文句構。另外，名字很難翻的時候，可以直接說「他是台灣的 YouTuber，名字不好翻」，再接下去講。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">One of my favorite creators is a Taiwanese YouTuber — his name is hard to translate. His whole thing is stepping out of your comfort zone. He keeps challenging himself and encourages his audience to do the same. I really admire that mindset.</span></div>
+  </div></details>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">13:21</span><span class="lvl m">小卡</span><h3>什麼時候開始聽 podcast</h3></div>
+  <div class="said">"My first time to listen podcast is I go to the gym, and it's not boring for me… maybe it's two years ago…"</div>
+  <div class="why"><b>問題：</b>典型的中文主題句「我第一次聽 podcast 是我去健身房」。英文要用「主詞＋動詞」開頭：<i>I started…</i></div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">I started listening to podcasts about two years ago, when I started going to the gym. It keeps my workouts from getting boring, and I get to learn something new at the same time.</span></div>
+  </div></details>
+  <div class="teacher">老師教了 <i>multitask</i>，可惜之後你在 19:30 想說「同時做別的事」時沒有用上（見下一張）。</div>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">14:22</span><span class="lvl m">小卡</span><h3>念書時聽 podcast 會分心</h3></div>
+  <div class="said">"I try to listen the podcast when I was study, but I think it is really disrupted."</div>
+  <div class="why"><b>問題：</b>時態混用（try／was／is），listen 後面漏 to。「讓人分心」要說 <b>distracting</b>。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">I tried listening to podcasts while studying, but it was way too distracting.</span></div>
+  </div></details>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">15:27</span><span class="lvl m">小卡</span><h3>podcast 會取代傳統廣播嗎</h3></div>
+  <div class="said">"…traditional radio is you only can listen at some particular time."</div>
+  <div class="why"><b>問題：</b>又是主題句結構（傳統廣播是…）。only can 要改成 can only。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">I think so. With traditional radio, you can only listen at certain times, but podcasts are on demand — you can listen whenever you want, pause, rewind, or even speed them up.</span></div>
+  </div></details>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">17:10–18:39</span><span class="lvl">卡很久</span><h3>台灣的廣播：隧道裡的路況廣播</h3></div>
+  <div class="said">"…when they get to the terminal(?)… if some accident happen in the terminal… say some emergency to to driver to let let let let let…"</div>
+  <div class="why"><b>問題：</b>缺兩個關鍵字：<b>tunnel（隧道）</b>和 <b>tune in to（轉到某個頻道）</b>。逐字稿把你說的 tunnel 聽成 terminal／internal，可能是發音，也可能是你一時想不到這個字。"let let let let let" 那裡就是卡住的地方。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">Honestly, I rarely listen to the radio. Most people only turn it on while driving. In Taiwan, when you drive into a long tunnel, there's a sign telling you to tune in to 96.3 FM. If there's an accident inside the tunnel, they broadcast an emergency alert right away.</span></div>
+  </div></details>
+  <div class="teacher">老師補的字：<i>traffic updates</i></div>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">19:12</span><span class="lvl m">小卡</span><h3>podcast 的未來</h3></div>
+  <div class="said">"Podcast in Taiwan is not very popular, but maybe it's more popular in some in the American country… and in that time, you still can do another search(?)."</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">Podcasts aren't that big in Taiwan yet, but they're huge in the US. I think they'll keep growing here, because they're a great way to keep up with the news — and you can multitask while you listen.</span></div>
+    <div class="alt small">💡 這裡正好可以用老師剛教的 <b>multitask</b>。把老師給的字馬上用回去，是記住單字最有效的方法。</div>
+  </div></details>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">20:29</span><span class="lvl m">小卡</span><h3>YouTube Premium 背景播放</h3></div>
+  <div class="said">"If you have a YouTube Premium and you can close the screen… some people listen the video to be their podcast… can we call this as a podcast or not?"</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">With YouTube Premium, you can turn off your screen and keep the audio playing in the background, so some people use YouTube videos as podcasts. Would you still call that a podcast?</span></div>
+    <div class="alt small">💡 是 call X Y，中間不加 as；「背景播放」叫 <b>background play</b>。</div>
+  </div></details>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">22:17–23:26</span><span class="lvl m">小卡</span><h3>如果你有 podcast：小創作者很難被看見</h3></div>
+  <div class="said">"Podcast is difficult to handle… If you are unfamous, you still can be known by other people. The podcast is not true… the search engine is really unfriendly for the un-famous(?) people."</div>
+  <div class="why"><b>問題：</b>觀點很好，但英文沒有 unfamous 這個字。"The podcast is not true" 要改成 "That's not the case for podcasts"。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">I think it's really hard to grow a podcast. On YouTube, the algorithm recommends your videos, so even if you're a nobody, people can still discover you. That's not the case for podcasts — discoverability is a real problem for small creators.</span></div>
+  </div></details>
+  <div class="teacher">老師：<i>"That is a good point."</i></div>
+</div>
+
+<div class="card">
+  <div class="top"><span class="ts">24:10</span><span class="lvl m">小卡</span><h3>想問 Elon Musk 什麼</h3></div>
+  <div class="said">"I want to actually why why he so, uh, so really want to go to the other planets."</div>
+  <div class="why"><b>問題：</b>間接問句的語序要用直述句：<i>why he wants to…</i>，不是 <i>why does he want to…</i>。</div>
+  <details><summary>更自然的說法</summary><div class="body">
+    <div class="alt"><span class="en">I'd ask him why he's so obsessed with going to Mars — why becoming a multi-planetary species matters so much to him.</span></div>
+  </div></details>
+</div>
+</section>
+
+<section id="patterns">
+<h2>反覆出現的錯誤模式</h2>
+<table>
+<tr><th>模式</th><th>這堂課的例子</th><th>正確</th><th>次數</th></tr>
+<tr><td><b>listen 漏 to</b></td><td><span class="x">listen podcast</span>、<span class="x">listen many diverse podcast</span>、<span class="x">listen the video</span></td><td><span class="o">listen to</span> podcasts</td><td class="cnt">6+</td></tr>
+<tr><td><b>複數／主詞動詞一致</b></td><td><span class="x">many podcast</span>、<span class="x">talk show have</span>、<span class="x">each talk show have</span>、<span class="x">he want</span></td><td>many podcast<span class="o">s</span>、talk shows <span class="o">have</span>／each talk show <span class="o">has</span></td><td class="cnt">8+</td></tr>
+<tr><td><b>中文主題句結構</b><br><span class="small">「X 是…」開頭</span></td><td><span class="x">My first time to listen podcast is I go to the gym</span><br><span class="x">Traditional radio is you only can listen…</span><br><span class="x">I have a favorite creator is…</span></td><td>主詞＋動詞：<span class="o">I started…</span>／<span class="o">With radio, you can only…</span>／<span class="o">One of my favorite creators is…</span></td><td class="cnt">4</td></tr>
+<tr><td><b>時態混用</b></td><td><span class="x">I go to the lab (today)</span>、<span class="x">I try… when I was study</span></td><td>過去的事用過去式：<span class="o">went／tried… while studying</span></td><td class="cnt">4</td></tr>
+<tr><td><b>口頭禪 "I think for me"</b></td><td>"I think for for me…" 出現 5 次左右，多半在想下一句的時候</td><td>換成真正的 filler：<span class="o">Well, let me think…／That's a good question…</span></td><td class="cnt">5</td></tr>
+<tr><td><b>副詞位置</b></td><td><span class="x">you only can listen</span>、<span class="x">you still can do</span></td><td>助動詞後面：<span class="o">can only</span>、<span class="o">can still</span></td><td class="cnt">3</td></tr>
+</table>
+</section>
+
+<section id="pron">
+<h2>發音整理</h2>
+<p class="small">以下是逐字稿明顯聽錯的字，可能是你的發音讓轉錄模型聽錯。🔊 播放標準發音（Kokoro 自然語音）；<b>▶ 聽我的</b> 播放你在影片裡說這個字的片段（需要這份報告和影片放在同一個「口說」資料夾裡）。建議先聽標準音，再聽自己的版本，比較差在哪裡。</p>
+
+<div class="pron">
+  <div class="row1"><span class="word en">tunnel</span><span class="ipa">/ˈtʌn.əl/</span><span class="heard">被聽成 terminal／internal</span><button class="mine" data-s="1040" data-e="1062">▶ 聽我的 17:20</button></div>
+  <div class="tip">只有<b>兩個音節</b>：TUN-nel，重音在前面。tun 的 /ʌ/ 是短而放鬆的「ㄚ」。結尾的 -nel 不要念成「ㄋㄟˋ ㄦ」，舌尖頂住上排牙齦，發出暗 L 就收。</div>
+  <div class="minimal">對照聽：<span class="en">tunnel</span> vs <span class="en">terminal</span>／<span class="en">The car drove into a long tunnel.</span></div>
+</div>
+
+<div class="pron">
+  <div class="row1"><span class="word en">comfort zone</span><span class="ipa">/ˈkʌm.fərt zoʊn/</span><span class="heard">被聽成 kung fu road／comfort room</span><button class="mine" data-s="726" data-e="752">▶ 聽我的 12:06</button></div>
+  <div class="tip">comfort 的 com 念 <b>/kʌm/</b>（像「看」），不是「康」。zone 的 <b>z 要震動聲帶</b>，結尾是 <b>/n/</b>：舌尖收在上排牙齦，嘴巴不要閉起來，不然會變成 room 的 /m/。</div>
+  <div class="minimal">對照聽：<span class="en">zone</span> vs <span class="en">room</span>／<span class="en">Step out of your comfort zone.</span></div>
+</div>
+
+<div class="pron">
+  <div class="row1"><span class="word en">podcast</span><span class="ipa">/ˈpɑːd.kæst/</span><span class="heard">被聽成 pocket／the park that</span><button class="mine" data-s="1138" data-e="1153">▶ 聽我的 18:58</button><button class="mine" data-s="1348" data-e="1363">▶ 22:28</button></div>
+  <div class="tip">重音在 <b>POD</b>。d 不要吞掉（吞掉就變成 pocket）。cast 的 <b>/æ/ 嘴巴要張大、嘴角往兩邊拉</b>，介於「ㄝ」和「ㄚ」之間。複數 podcasts 結尾是 <b>-sts</b>，三個音都要發出來。</div>
+  <div class="minimal">對照聽：<span class="en">podcast</span> vs <span class="en">pocket</span>／<span class="en">I listen to a lot of podcasts.</span></div>
+</div>
+
+<div class="pron">
+  <div class="row1"><span class="word en">master's student</span><span class="ipa">/ˈmæs.tərz ˈstuː.dənt/</span><span class="heard">被聽成 math student</span><button class="mine" data-s="90" data-e="105">▶ 聽我的 01:30</button></div>
+  <div class="tip">master's 的 <b>s-t 連在一起</b>，中間不要斷，-ter 要捲舌，結尾的 <b>-z</b> 要發出來，再接 student。也可以說 <span class="en">I'm a grad student.</span>，比較好念。</div>
+  <div class="minimal">對照聽：<span class="en">master's</span> vs <span class="en">math</span></div>
+</div>
+
+<div class="pron">
+  <div class="row1"><span class="word en">Apple Podcasts</span><span class="ipa">/ˈæp.əl ˈpɑːd.kæsts/</span><span class="heard">被聽成 Apple Park cans</span><button class="mine" data-s="629" data-e="637">▶ 聽我的 10:29</button></div>
+  <div class="tip">問題跟上面的 podcast 一樣：<b>d 被吞掉</b>，結尾的 <b>-sts</b> 也沒發出來。慢慢念 pod·casts，確定每個子音都有發到。</div>
+</div>
+
+<div class="pron">
+  <div class="row1"><span class="word en">Elon Musk</span><span class="ipa">/ˈiː.lɑːn mʌsk/</span><span class="heard">被聽成 you know mouse</span><button class="mine" data-s="1450" data-e="1465">▶ 聽我的 24:10</button></div>
+  <div class="tip">Musk 的母音是短的 <b>/ʌ/</b>（像「ㄚ」），不是 mouse 的 /aʊ/（「ㄠ」）。結尾的 <b>-sk</b> 要發完整：s 之後舌根頂一下再放開。</div>
+  <div class="minimal">對照聽：<span class="en">Musk</span> vs <span class="en">mouse</span></div>
+</div>
+
+<p class="small">⚠️ 轉錄模型本身也會出錯，所以先聽自己的片段：如果你聽起來念得沒問題，那就是模型的問題，這個字可以略過。</p>
+<audio id="orig" src="E26110217.mp3" preload="metadata"></audio>
+</section>
+
+<section id="vocab">
+<h2>單字片語補充</h2>
+
+<h3 class="sub">① 你這堂課想說、但說不出來的</h3>
+<div class="vocab">
+  <div class="v"><span class="w">step out of one's comfort zone</span><span class="zh">走出舒適圈</span><div class="ex">He's always pushing himself to step out of his comfort zone.</div></div>
+  <div class="v"><span class="w">tunnel</span><span class="zh">隧道</span><div class="ex">The signal drops when you drive through a tunnel.</div></div>
+  <div class="v"><span class="w">tune in to</span><span class="zh">轉到（頻道）收聽</span><div class="ex">Drivers are told to tune in to 96.3 FM.</div></div>
+  <div class="v"><span class="w">transcript</span><span class="zh">逐字稿</span><div class="ex">I read the transcript when I can't catch what they're saying.</div><div class="note">≠ subtitles（影片字幕）</div></div>
+  <div class="v"><span class="w">feature</span><span class="zh">（App 的）功能</span><div class="ex">The app has a feature that…</div><div class="note">App 功能不用 function</div></div>
+  <div class="v"><span class="w">distracting</span><span class="zh">讓人分心的</span><div class="ex">Podcasts are too distracting when I'm studying.</div></div>
+  <div class="v"><span class="w">current affairs</span><span class="zh">時事</span><div class="ex">I listen to a podcast about current affairs in Taiwan.</div></div>
+  <div class="v"><span class="w">international relations</span><span class="zh">國際關係</span><div class="ex">They often discuss cross-strait and international relations.</div></div>
+  <div class="v"><span class="w">hard to follow</span><span class="zh">很難跟上／聽懂</span><div class="ex">The NYT podcasts are hard to follow for me.</div></div>
+  <div class="v"><span class="w">far removed from</span><span class="zh">跟…距離很遠、無關</span><div class="ex">American politics feels far removed from my daily life.</div></div>
+  <div class="v"><span class="w">a nobody / unknown creator</span><span class="zh">沒沒無聞的人</span><div class="ex">Even if you're a nobody, YouTube can help you get discovered.</div><div class="note">沒有 unfamous 這個字</div></div>
+  <div class="v"><span class="w">background play</span><span class="zh">背景播放</span><div class="ex">YouTube Premium lets you use background play.</div></div>
+</div>
+
+<h3 class="sub">② 老師給了，下次要主動用的</h3>
+<div class="vocab">
+  <div class="v"><span class="w">multitask</span><span class="zh">一心多用</span><div class="ex">Podcasts are great because you can multitask.</div></div>
+  <div class="v"><span class="w">societal / social issues</span><span class="zh">社會議題</span><div class="ex">I'm into podcasts about social issues.</div></div>
+  <div class="v"><span class="w">traffic updates</span><span class="zh">路況報導</span><div class="ex">Radio is still useful for traffic updates.</div></div>
+  <div class="v"><span class="w">no plans as yet</span><span class="zh">還沒有計畫</span><div class="ex">No plans as yet — maybe I'll just relax.</div></div>
+</div>
+
+<h3 class="sub">③ Podcast 主題延伸</h3>
+<div class="vocab">
+  <div class="v"><span class="w">episode</span><span class="zh">一集</span><div class="ex">A new episode comes out every Monday.</div></div>
+  <div class="v"><span class="w">host / guest</span><span class="zh">主持人／來賓</span><div class="ex">The host interviews a different guest each week.</div></div>
+  <div class="v"><span class="w">on demand</span><span class="zh">隨選、隨時可聽</span><div class="ex">Unlike radio, podcasts are available on demand.</div></div>
+  <div class="v"><span class="w">binge-listen</span><span class="zh">一口氣狂聽</span><div class="ex">I binge-listened to the whole season on a long flight.</div></div>
+  <div class="v"><span class="w">discoverability</span><span class="zh">可被發現的程度</span><div class="ex">Discoverability is a big problem for small podcasts.</div></div>
+  <div class="v"><span class="w">echo chamber</span><span class="zh">同溫層</span><div class="ex">If you only listen to people you agree with, you end up in an echo chamber.</div><div class="note">可用在講義第 4 題</div></div>
+</div>
+</section>
+
+<section id="practice">
+<h2>下次練習</h2>
+<p class="small">講義有 4 題，這堂課主要聊了第 1、2 題，<b>第 3、4 題沒有練到</b>。下面是回答框架，建議你先自己錄音回答一次，再對照框架。</p>
+
+<div class="prac">
+  <div class="qq">Q3（hypothetical）If podcasts became the main source of news, how would information change?</div>
+  <div class="frame">If that happened, I think news would become more <b>[personal / opinion-based]</b>. On the plus side, <b>[deeper discussion, more voices]</b>. On the other hand, <b>[harder to fact-check, echo chambers]</b>. Overall, I'd say <b>[立場]</b>.</div>
+  <div class="small">要練的文法：假設語氣 <i>would</i>。不要說 "will"。</div>
+</div>
+
+<div class="prac">
+  <div class="qq">Q4（situational）A podcast episode strongly challenges your opinion. What do you do?</div>
+  <div class="frame">First, I'd <b>[keep listening instead of turning it off]</b>. Then I'd <b>[look into the facts they mention]</b>. If their argument holds up, I'd be willing to <b>[change my mind]</b>. I think it's healthy to <b>[get out of your echo chamber]</b>.</div>
+  <div class="small">要練的結構：First… Then… If… 的順序描述。</div>
+</div>
+
+<div class="prac">
+  <div class="qq">🔁 把這 5 句練到脫口而出</div>
+  <div class="frame">1. I listen to a wide variety of podcasts.<br>2. A podcast is basically an on-demand audio show.<br>3. It's hard to follow because they use a lot of advanced vocabulary.<br>4. He encourages people to step out of their comfort zone.<br>5. I started listening to podcasts when I started going to the gym.</div>
+</div>
+</section>
+
+<section id="asr">
+<h2>逐字稿疑點（請你確認）</h2>
+<p class="small">下面是我根據上下文推測的。如果某個字是你<b>真的說錯</b>（而不是轉錄錯），那就要練發音了。</p>
+<table class="asr">
+<tr><th>逐字稿</th><th>我推測你說的</th><th>時間</th></tr>
+<tr><td>I'm a math student</td><td>I'm a master's student</td><td>01:22</td></tr>
+<tr><td>Apple Park cans</td><td>Apple Podcasts</td><td>10:29</td></tr>
+<tr><td>kung fu road / comfort room</td><td>comfort zone</td><td>12:06</td></tr>
+<tr><td>terminal / internal</td><td>tunnel</td><td>17:20</td></tr>
+<tr><td>the park that / pocket</td><td>podcast</td><td>19:12、22:17</td></tr>
+<tr><td>you know mouse</td><td>Elon Musk</td><td>24:10</td></tr>
+</table>
+</section>
+
+</div>
+
+<div class="speed">🔊 速度 <button data-r="0.6">0.6×</button><button data-r="0.8">0.8×</button><button data-r="1" class="act">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button></div>
+
+<script>
+(function(){
+  var rate=1, voice=null;
+  try{ var saved=localStorage.getItem('pronRate'); if(saved) rate=parseFloat(saved)||1; }catch(e){}
+  function pickVoice(){
+    var vs=speechSynthesis.getVoices().filter(function(v){return /^en[-_]US/i.test(v.lang)});
+    if(!vs.length) vs=speechSynthesis.getVoices().filter(function(v){return /^en/i.test(v.lang)});
+    var pref=[/premium/i,/enhanced/i,/Samantha/,/Ava/,/Google US English/,/Allison/,/Alex/];
+    for(var i=0;i<pref.length;i++){var m=vs.find(function(v){return pref[i].test(v.name)}); if(m){voice=m;return}}
+    voice=vs[0]||null;
+  }
+  if('speechSynthesis' in window){ pickVoice(); speechSynthesis.onvoiceschanged=pickVoice; }
+
+  var TTS_MAP={};
+  var tts=new Audio(); tts.preservesPitch=true;
+  var current=null;
+  function norm(t){return t.replace(/[\[\]]/g,'').replace(/\s+/g,' ').trim()}
+  function stopTTS(){ tts.pause(); if('speechSynthesis' in window) speechSynthesis.cancel(); }
+  function speak(text,btn){
+    stopAudio(); stopTTS();
+    if(current){current.classList.remove('on')}
+    if(current===btn){current=null;return}
+    var f=TTS_MAP[norm(text)];
+    if(f){
+      btn.classList.add('on'); current=btn;
+      tts.src='audio/'+f; tts.playbackRate=rate;
+      tts.onended=tts.onerror=function(){btn.classList.remove('on'); if(current===btn) current=null};
+      tts.play().catch(function(){btn.classList.remove('on')});
+      return;
+    }
+    if(!('speechSynthesis' in window)){alert('這個瀏覽器不支援語音播放');return}
+    var u=new SpeechSynthesisUtterance(norm(text));
+    u.lang='en-US'; u.rate=rate; if(voice) u.voice=voice;
+    btn.classList.add('on'); current=btn;
+    u.onend=u.onerror=function(){btn.classList.remove('on'); if(current===btn) current=null};
+    speechSynthesis.speak(u);
+  }
+  function mkBtn(getText){
+    var b=document.createElement('button'); b.className='spk'; b.type='button'; b.title='播放發音'; b.textContent='🔊';
+    b.addEventListener('click',function(ev){ev.stopPropagation(); ev.preventDefault(); speak(getText(),b)});
+    return b;
+  }
+
+  // 把多行練習句拆成一行一個按鈕
+  document.querySelectorAll('.frame').forEach(function(f){
+    if(f.innerHTML.indexOf('<br')>-1){
+      f.innerHTML=f.innerHTML.split(/<br\s*\/?>/i).map(function(s){return '<span class="line">'+s+'</span>'}).join('<br>');
+      f.querySelectorAll('.line').forEach(function(l){ l.appendChild(mkBtn(function(){return l.textContent.replace(/^\s*\d+\.\s*/,'')})) });
+    } else {
+      f.appendChild(mkBtn(function(){return f.textContent}));
+    }
+  });
+  document.querySelectorAll('.en, .v .w, .v .ex').forEach(function(el){
+    var b=mkBtn(function(){return el.textContent});
+    el.insertAdjacentElement('afterend',b);
+  });
+
+  // 原始影片片段
+  var audio=document.getElementById('orig'), endAt=null, curMine=null;
+  function stopAudio(){ if(audio && !audio.paused){audio.pause()} if(curMine){curMine.classList.remove('on'); curMine=null} }
+  audio.addEventListener('timeupdate',function(){ if(endAt!==null && audio.currentTime>=endAt){ stopAudio(); endAt=null } });
+  audio.addEventListener('error',function(){
+    if(curMine){curMine.classList.remove('on'); curMine=null}
+    alert('找不到原始影片。請確認 E26110217.mp3 和這份報告在同一個資料夾。');
+  });
+  function playClip(s,e,btn){
+    stopTTS(); if(current){current.classList.remove('on'); current=null}
+    if(curMine===btn){stopAudio();return}
+    stopAudio();
+    curMine=btn; btn.classList.add('on'); endAt=e;
+    audio.playbackRate=rate;
+    var go=function(){audio.currentTime=s; audio.play().catch(function(){})};
+    if(audio.readyState>=1) go(); else { audio.addEventListener('loadedmetadata',go,{once:true}); audio.load(); }
+  }
+  function toSec(t){var p=t.split(':').map(Number); return p[0]*60+p[1]}
+  document.querySelectorAll('.mine').forEach(function(b){
+    b.addEventListener('click',function(){ playClip(+b.dataset.s,+b.dataset.e,b) });
+  });
+  // 每張「卡住時刻」卡片加上原音按鈕
+  document.querySelectorAll('#stuck .card').forEach(function(c){
+    var ts=c.querySelector('.ts'); if(!ts) return;
+    var parts=ts.textContent.split(/[–-]/), s=toSec(parts[0]), e=parts[1]?toSec(parts[1]):s+30;
+    var b=document.createElement('button'); b.className='mine'; b.type='button'; b.textContent='▶ 聽原音';
+    b.addEventListener('click',function(){ playClip(s,e,b) });
+    c.querySelector('.top').appendChild(b);
+  });
+
+  // 速度
+  var sb=document.querySelectorAll('.speed button');
+  function setRate(r){ rate=r; sb.forEach(function(x){x.classList.toggle('act',parseFloat(x.dataset.r)===r)}); audio.playbackRate=r; tts.playbackRate=r; try{localStorage.setItem('pronRate',r)}catch(e){} }
+  sb.forEach(function(x){ x.addEventListener('click',function(){ setRate(parseFloat(x.dataset.r)) }) });
+  setRate(rate);
+})();
+</script>
+</body>
+</html>

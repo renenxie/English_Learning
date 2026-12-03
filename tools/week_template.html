@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>多益 __ID__｜__TITLE__</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1f2328;--mute:#6a6f76;--line:#e4e2dc;--acc:#2c5d8f;--acc-soft:#e8f0f8;--ok:#2f6f5e;--ok-soft:#e6f1ed;--bad:#b5532c;--bad-soft:#fbece5;--hl:#fff3c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:28px 20px 90px}
+.crumb{font-size:13px;margin-bottom:6px}.crumb a{color:var(--acc);text-decoration:none}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:18px}
+header .tag{font-size:13px;color:var(--mute)}
+h1{margin:4px 0 6px;font-size:27px}
+.meta{font-size:14px;color:var(--mute)}
+nav{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;border-bottom:1px solid var(--line);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:6px}
+nav a{font-size:13px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+nav a.done{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+h2{font-size:21px;margin:38px 0 12px;padding-left:10px;border-left:4px solid var(--acc);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h2 label{font-size:13px;font-weight:400;color:var(--mute);margin-left:auto;cursor:pointer;display:flex;align-items:center;gap:4px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:12px}
+.en{font-family:Georgia,"Times New Roman",serif;font-size:17px;font-style:normal}
+.hl{background:var(--hl);font-weight:700;padding:0 2px;border-radius:3px}
+.zh{color:var(--mute);font-size:14px}
+.spk{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin-left:6px;border:1px solid var(--line);border-radius:50%;background:#fff;cursor:pointer;font-size:13px;vertical-align:middle;padding:0;line-height:1}
+.spk:hover{border-color:var(--acc);background:var(--acc-soft)}
+.spk.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.keylist div{padding:6px 0;border-bottom:1px dashed var(--line)}
+.keylist div:last-child{border:0}
+.photoq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;align-items:start}
+@media(max-width:720px){.photoq{grid-template-columns:1fr}}
+.photoq img{width:100%;border-radius:6px;border:1px solid var(--line)}
+.opts button.opt{display:flex;gap:8px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:6px 0;cursor:pointer;font:inherit}
+.opts button.opt:hover{border-color:var(--acc)}
+.opts .letter{font-weight:700;color:var(--acc);min-width:24px}
+.opts.listen .txt{filter:blur(6px);user-select:none}
+.opts.answered .txt{filter:none}
+.opts button.opt.right{background:var(--ok-soft);border-color:var(--ok)!important}
+.opts button.opt.wrong{background:var(--bad-soft);border-color:var(--bad)!important}
+.exp{display:none;margin-top:8px;font-size:15px;background:#faf9f5;border-left:3px solid var(--acc);padding:8px 12px;border-radius:0 6px 6px 0}
+.answered .exp,.exp.show{display:block}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}
+.btn{font:inherit;font-size:13px;border:1px solid var(--acc);color:var(--acc);background:#fff;border-radius:999px;padding:4px 12px;cursor:pointer}
+.btn:hover{background:var(--acc-soft)}
+.btn.solid{background:var(--acc);color:#fff}
+.tf{display:flex;align-items:flex-start;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.tf:last-child{border:0}
+.tf .l{font-weight:700;color:var(--acc);min-width:28px}
+.tf .s{flex:1}
+.tf .pick{display:flex;gap:4px}
+.tf .pick button{width:34px;height:28px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;font-size:15px}
+.tf .pick button.sel{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tf.r{background:var(--ok-soft)} .tf.w{background:var(--bad-soft)}
+.tf .why{display:none;font-size:14px;color:var(--mute);margin-top:2px}
+.checked .tf .why{display:block}
+.drill.listen .tf .s .en{filter:blur(6px)}
+.drill.checked .tf .s .en{filter:none}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:720px){.vgrid{grid-template-columns:1fr}}
+.v{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.v .w{font:700 18px Georgia,serif}
+.v .pos{font-size:13px;color:var(--acc);margin-left:6px}
+.v .mean{margin:2px 0}
+.v .syn{font-size:13px;color:var(--ok)}
+.v .ex{font-family:Georgia,serif;font-size:15.5px;margin-top:6px}
+.v .exzh{font-size:14px;color:var(--mute)}
+.v .note{font-size:12px;color:var(--bad)}
+.hidezh .v .mean,.hidezh .v .exzh{filter:blur(5px);cursor:pointer}
+.hidezh .v.peek .mean,.hidezh .v.peek .exzh{filter:none}
+h3.group{font-size:16px;color:var(--mute);margin:20px 0 8px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+.q .stem{font-family:Georgia,serif;font-size:16.5px}
+.q .num{font-weight:700;color:var(--acc);margin-right:6px;font-family:-apple-system,sans-serif}
+.score{font-weight:700;color:var(--ok)}
+.passage{background:#faf9f5;border:1px solid var(--line);border-radius:8px;padding:12px 16px;font-family:Georgia,serif;font-size:16px;margin-bottom:12px}
+.small{font-size:13px;color:var(--mute)}
+.ob{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;margin-left:4px;border:1px solid #c9a227;border-radius:13px;background:#fffaf0;cursor:pointer;font-size:13px;vertical-align:middle;padding:0 6px;line-height:1;font-family:inherit}
+.box.now,.q.now{box-shadow:0 0 0 3px #c9a227}
+.cont{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fffaf0;border:1px solid #e8d9a8;border-radius:10px;padding:8px 14px;margin-bottom:12px;font-size:14px}
+.ob:hover{background:#fdf0c8}.ob.on{background:#c9a227;color:#fff}
+.strat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+@media(max-width:720px){.strat{grid-template-columns:1fr}}
+.strat div{background:var(--acc-soft);border-radius:8px;padding:8px 12px;font-size:15px}
+.strat b{display:block;color:var(--acc);font-size:13px}
+table.pat{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table.pat td,table.pat th{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.pat th{background:#efede7;font-size:13px;color:var(--mute)}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:14px}
+.v .syn2{font-size:13px;color:var(--mute)}
+.v .note{font-size:13.5px;color:#7a5b00;background:#fdf8e6;border-radius:4px;padding:3px 8px;margin-top:6px}
+.v .ex2{font-family:Georgia,serif;font-size:15px;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
+.v .ex2 .lb,.notes .lb{font:12px -apple-system,sans-serif;color:var(--mute);margin-right:4px}
+.notes{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
+.notes .t{font-size:13px;font-weight:700;color:var(--mute);margin-bottom:2px}
+.notes .n{padding:5px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.notes .n:last-child{border:0}
+.notes .w{font-weight:700;font-family:Georgia,serif;font-size:15.5px}
+.notes .s{color:var(--ok);font-size:13px}
+.notes .e{font-family:Georgia,serif;font-size:15px;color:#333}
+.speed{position:fixed;right:16px;bottom:16px;background:var(--ink);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;z-index:20;display:flex;gap:8px;align-items:center}
+.speed button{background:transparent;color:#aaa;border:0;cursor:pointer;font-size:13px}
+.speed button.act{color:#fff;font-weight:700;text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../index.html">← 英語學習主頁</a></div>
+<header>
+  <div class="tag">多益．第 __WEEK__ 週</div>
+  <h1 id="title"></h1>
+  <div class="meta" id="meta"></div>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+</div>
+<div class="speed">🔊 速度 <button data-r="0.6">0.6×</button><button data-r="0.8">0.8×</button><button data-r="1" class="act">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button></div>
+
+<script>
+var D=__DATA__;
+var TTS=__TTS__;
+var KEY='eng:toeic:'+D.id+':';
+function ls(k,v){try{if(v===undefined){var x=localStorage.getItem(KEY+k);return x?JSON.parse(x):null}localStorage.setItem(KEY+k,JSON.stringify(v))}catch(e){return null}}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function norm(t){return t.replace(/[\[\]]/g,'').replace(/\s+/g,' ').trim()}
+var rate=1; try{rate=parseFloat(localStorage.getItem('pronRate'))||1}catch(e){}
+var player=new Audio(), curBtn=null, queue=[];
+var orig=new Audio(), origEnd=null;
+var origDone=null, listTimer=null;
+function origFinish(){orig.pause(); origEnd=null; var d=origDone; origDone=null; if(d) d(); else if(curBtn){curBtn.classList.remove('on');curBtn=null}}
+orig.addEventListener('timeupdate',function(){if(origEnd!==null&&orig.currentTime>=origEnd) origFinish()});
+orig.addEventListener('ended',origFinish);
+function loadPlay(o,done){origDone=done||null;
+  var go=function(){orig.currentTime=o.s||0; origEnd=(o.e&&o.e<90)?o.e:null; orig.playbackRate=rate; orig.play().catch(function(){origFinish()})};
+  if(orig.getAttribute('src')!==o.f){orig.src=o.f; orig.addEventListener('loadedmetadata',go,{once:true}); orig.load()} else go();}
+function playOrig(o,btn){var same=(curBtn===btn); stopAll(); if(same)return; curBtn=btn; btn.classList.add('on'); loadPlay(o,null)}
+// 連續播放：依序播放多段原音，每題之間留作答時間
+var GAP=5000;
+function playList(items,btn){var same=(curBtn===btn); stopAll(); if(same)return; curBtn=btn; btn.classList.add('on'); var i=0;
+  (function next(){ if(curBtn!==btn) return; if(i>=items.length){btn.classList.remove('on'); curBtn=null; return}
+    var it=items[i++]; if(it.el){it.el.scrollIntoView({behavior:'smooth',block:'center'}); it.el.classList.add('now'); setTimeout(function(){it.el.classList.remove('now')},1500)}
+    loadPlay(it.o,function(){ if(curBtn!==btn) return; listTimer=setTimeout(next, i<items.length?GAP:0) }) })();
+}
+function ob(o,label){return '<button class="ob" type="button" data-o=\''+JSON.stringify(o)+'\' title="原版音檔">'+(label||'🎧')+'</button>'}
+document.addEventListener('click',function(e){var b=e.target.closest('.ob'); if(b&&b.dataset.o){e.preventDefault(); playOrig(JSON.parse(b.dataset.o),b)}});
+function stopAll(){player.pause(); if(typeof orig!=='undefined'){origDone=null; orig.pause(); origEnd=null; clearTimeout(listTimer)} queue=[]; if('speechSynthesis' in window) speechSynthesis.cancel(); if(curBtn){curBtn.classList.remove('on');curBtn=null}}
+function playOne(text,done){
+  var f=TTS[norm(text)];
+  if(f){player.src='audio/'+f; player.playbackRate=rate; player.onended=done; player.onerror=done; player.play().catch(done); return}
+  if(!('speechSynthesis' in window)){done();return}
+  var u=new SpeechSynthesisUtterance(norm(text)); u.lang='en-US'; u.rate=rate; u.onend=u.onerror=done; speechSynthesis.speak(u);
+}
+function playSeq(texts,btn){
+  var same=(curBtn===btn); stopAll(); if(same) return;
+  curBtn=btn; btn.classList.add('on'); queue=texts.slice();
+  (function next(){ if(!queue.length){ if(curBtn===btn){btn.classList.remove('on');curBtn=null} return } var t=queue.shift(); playOne(t,function(){ setTimeout(next, t.length<4?250:700) }) })();
+}
+function spk(text){return '<button class="spk" type="button" data-say="'+esc(text).replace(/"/g,'&quot;')+'" title="播放">🔊</button>'}
+document.addEventListener('click',function(e){var b=e.target.closest('.spk'); if(b){e.preventDefault(); playSeq([b.dataset.say],b)}});
+var L='ABCDEFGH';
+
+var secs=[];
+function section(id,title,html,checkable){
+  secs.push({id:id,title:title});
+  var done=ls('sec:'+id);
+  return '<section id="'+id+'"><h2>'+title+(checkable?'<label><input type="checkbox" class="secdone" data-id="'+id+'"'+(done?' checked':'')+'> 已完成</label>':'')+'</h2>'+html+'</section>';
+}
+function notesHtml(q){
+  var h='';
+  if(q.on&&q.on.length){h+='<div class="notes"><div class="t">各選項補充</div>'+q.on.map(function(v,i){return '<div class="n"><span class="lb">('+L[i]+')</span><span class="w">'+esc(v.word)+'</span>　'+v.zh+(v.syn?' <span class="s">≈ '+esc(v.syn)+'</span>':'')+(v.ex?'<div class="e">'+esc(v.ex)+spk(v.ex)+'</div>':'')+'</div>'}).join('')+'</div>'}
+  if(q.vn&&q.vn.length){h+='<div class="notes"><div class="t">重點字彙</div>'+q.vn.map(function(v){return '<div class="n"><span class="w">'+esc(v.word)+'</span>　'+v.note+(v.ex?'<div class="e">'+esc(v.ex)+spk(v.ex)+'</div>':'')+'</div>'}).join('')+'</div>'}
+  return h;
+}
+function vcard(w){return '<div class="v"><div><span class="w">'+esc(w.w)+'</span>'+spk(w.w)+'<span class="pos">'+w.pos+'</span></div><div class="mean">'+w.zh+'</div>'+(w.syn?'<div class="syn">'+esc(w.syn)+'</div>':'')+(w.syn2?'<div class="syn2">≈ '+esc(w.syn2)+'</div>':'')+'<div class="ex">'+esc(w.ex)+spk(w.ex)+'</div><div class="exzh">'+w.exzh+'</div>'+(w.ex2?'<div class="ex2"><span class="lb">補充例句</span>'+esc(w.ex2)+spk(w.ex2)+'<div class="exzh">'+(w.ex2zh||'')+'</div></div>':'')+(w.note?'<div class="note">💡 '+esc(w.note)+'</div>':'')+'</div>'}
+function mcBlock(q,idx,opts){
+  // q: {img?, stem?, o:[], a, e}
+  opts=opts||{};
+  var h='<div class="q mc" data-a="'+q.a+'" data-store="'+(opts.store||'')+'" data-i="'+idx+'">';
+  if(q.img) h+='<div class="photoq"><img src="'+q.img+'" alt="photo"><div>';
+  if(q.stem) h+='<div class="stem"><span class="num">'+(opts.num||'')+'</span>'+q.stem+'</div>';
+  if(opts.listen) h+='<div class="tools">'+(q.orig?ob(q.orig,'▶ 播放原版音檔'):'')+'<button class="btn'+(q.orig?'':' solid')+' playall" type="button">'+(q.orig?'AI 語音':'▶ 播放 (A)–(D)')+'</button><button class="btn reveal" type="button">顯示文字</button></div>';
+  h+='<div class="opts'+(opts.listen?' listen':'')+'">';
+  q.o.forEach(function(o,i){h+='<button class="opt" type="button" data-i="'+i+'"><span class="letter">('+L[i]+')</span><span class="txt'+(opts.en?' en':'')+'">'+esc(o)+'</span></button>'});
+  h+='<div class="exp">'+(opts.listen?'<div>'+q.o.map(function(o,i){return '('+L[i]+') <span class="en">'+esc(o)+'</span>'+spk(o)}).join('<br>')+'</div><hr style="border:0;border-top:1px solid var(--line)">':'')+'<b>答案 ('+L[q.a]+')</b>　'+q.e+notesHtml(q)+'</div></div>';
+  if(q.img) h+='</div></div>';
+  return h+'</div>';
+}
+
+var P=D.part1, html='';
+document.getElementById('title').textContent='Week '+D.week+'　'+D.title;
+document.getElementById('meta').textContent=D.course+'｜'+D.pages;
+
+// 1. Part 1 字彙
+var h1='<div class="box"><p style="margin:0 0 8px">'+P.intro+'</p><h3 class="group" style="margin-top:4px">講義例句</h3><div class="keylist">';
+P.key.forEach(function(k){var s=esc(k.en).replace(k.hl,'<span class="hl">'+k.hl+'</span>'); h1+='<div><span class="en">'+s+'</span>'+spk(k.en)+(k.orig?ob(k.orig):'')+' <span class="zh">'+k.hl+'＝'+k.zh+'</span></div>'});
+h1+='</div></div>';
+if(P.strategies){h1+='<h3 class="group">解題策略</h3><div class="strat">'+P.strategies.map(function(s,i){return '<div><b>策略 '+(i+1)+'．'+s.t+'</b>'+esc(s.d)+'</div>'}).join('')+'</div>'}
+if(P.patterns){h1+='<h3 class="group">Part 1 高頻句型</h3><table class="pat"><tr><th>句型</th><th>結構</th><th>例句</th></tr>'+P.patterns.map(function(p){return '<tr><td><b>'+p.n+'</b><div class="small">'+p.d+'</div></td><td class="mono">'+esc(p.f)+'</td><td><span class="en" style="font-size:15.5px">'+esc(p.ex)+'</span>'+spk(p.ex)+'</td></tr>'}).join('')+'</table>'}
+if(P.scenes){h1+='<h3 class="group">高頻單字場景速查</h3><table class="pat">'+P.scenes.map(function(s){return '<tr><td style="width:90px"><b>'+s.n+'</b></td><td>'+esc(s.w)+'</td></tr>'}).join('')+'</table>'}
+if(D.phrases){h1+='<h3 class="group">重要單字片語</h3><div class="vgrid">'+D.phrases.map(vcard).join('')+'</div>'}
+h1+='<h3 class="group">例題</h3>'+mcBlock({img:P.example.img,o:P.example.opts,a:P.example.ans,e:P.example.exp,orig:P.example.orig},0,{listen:true,en:true,store:'ex'});
+html+=section('p1','① Part 1 照片題：生活物件字彙',h1,true);
+
+// 2. 加強練習
+var h2='<p class="small">🎧 是課程的原版音檔，🔊 是 AI 語音。看照片、聽每一句，判斷 ✓ 正確或 ✗ 錯誤。預設遮住文字，先用聽的。答案依講義的粗體選項。</p>';
+P.drill.forEach(function(d,di){
+  h2+='<div class="box drill listen" data-di="'+di+'"><div class="photoq"><img src="'+d.img+'" alt="photo"><div><div class="tools">'+(d.orig?ob(d.orig,'▶ 播放原版音檔'):'')+'<button class="btn playall2" type="button">AI 語音</button><button class="btn reveal2" type="button">顯示文字</button><button class="btn check2" type="button">對答案</button></div>';
+  d.items.forEach(function(it,i){h2+='<div class="tf" data-ok="'+(it.ok?1:0)+'"><span class="l">('+L[i]+')</span><div class="s"><span class="en">'+esc(it.en)+'</span>'+spk(it.en)+(it.orig?ob(it.orig):'')+'<div class="why">'+(it.ok?'✓ ':'✗ ')+it.why+'</div></div><div class="pick"><button type="button" data-v="1">✓</button><button type="button" data-v="0">✗</button></div></div>'});
+  h2+='<div class="small res"></div></div></div></div>';
+});
+html+=section('p2','② 加強練習：聽敘述判斷對錯',h2,true);
+
+// 3. 實戰
+var h3='<p class="small">模擬 Part 1：先按「播放」只用聽的作答，選完會顯示原文和解析。</p>';
+P.practice.forEach(function(q,i){h3+=mcBlock({img:q.img,o:q.opts,a:q.ans,e:q.exp,stem:'',orig:q.orig},i,{listen:true,en:true,store:'pr',num:''})});
+h3+='<div class="small" id="pr-score"></div>';
+html+=section('p3','③ 實戰演練 Part 1',h3,true);
+
+// 4. 字彙
+var h4='<div class="tools"><button class="btn" id="hidezh" type="button">遮住中文（自我測驗）</button><button class="btn" id="playwords" type="button">▶ 連續播放全部單字</button></div><div id="vwrap">';
+D.vocab.forEach(function(g){
+  h4+='<h3 class="group">'+g.group+'</h3><div class="vgrid">';
+  g.words.forEach(function(w){h4+=vcard(w)});
+  h4+='</div>';
+});
+h4+='</div>';
+html+=section('vocab','④ 主題字彙：公司部門與組織',h4,true);
+
+// 5. quizzes
+D.quizzes.forEach(function(z){
+  var hz=(z.passage?'<div class="passage">'+z.passage+'</div>':'');
+  z.qs.forEach(function(q,i){hz+=mcBlock({stem:esc(q.q),o:q.o,a:q.a,e:q.e,on:q.on,vn:q.vn},i,{store:z.id,num:(z.id==='p6'?'':(i+1)+'.'),en:true})});
+  hz+='<div class="tools"><span class="score" id="score-'+z.id+'"></span><button class="btn redo" data-z="'+z.id+'" type="button">重做這一節</button></div>';
+  html+=section(z.id,'⑤ '+z.title,hz,true);
+});
+document.getElementById('main').innerHTML=html;
+(function(){
+  function addCont(secId,items,label){ if(items.length<2) return; var sec=document.getElementById(secId), h2=sec.querySelector('h2');
+    var d=document.createElement('div'); d.className='cont'; d.innerHTML='<button class="ob" type="button" style="padding:0 12px;height:30px">▶ '+label+'</button><span class="small">依序播放 '+items.length+' 段原版音檔，每段之間停 5 秒作答；再按一次停止。</span>';
+    h2.insertAdjacentElement('afterend',d); d.querySelector('button').addEventListener('click',function(e){e.stopPropagation(); playList(items,this)}, true); }
+  var dr=[].map.call(document.querySelectorAll('#p2 .drill'),function(el,i){return {o:P.drill[i].orig,el:el}}).filter(function(x){return x.o});
+  addCont('p2',dr,'連續播放全部（照片 1→2）');
+  var pr=[].map.call(document.querySelectorAll('#p3 .mc'),function(el,i){return {o:P.practice[i].orig,el:el}}).filter(function(x){return x.o});
+  addCont('p3',pr,'連續播放全部（第 1→'+pr.length+' 題）');
+})();
+document.getElementById('nav').innerHTML=secs.map(function(s){return '<a href="#'+s.id+'" data-id="'+s.id+'"'+(ls('sec:'+s.id)?' class="done"':'')+'>'+s.title.replace(/^[①-⑤]\s*/,'')+'</a>'}).join('');
+
+// section done
+document.querySelectorAll('.secdone').forEach(function(c){c.addEventListener('change',function(){ls('sec:'+c.dataset.id,c.checked); document.querySelector('nav a[data-id="'+c.dataset.id+'"]').classList.toggle('done',c.checked); ls('progress',{done:document.querySelectorAll('.secdone:checked').length,total:secs.length,updated:new Date().toISOString().slice(0,10)})})});
+
+// MC
+function scoreOf(store){var qs=document.querySelectorAll('.mc[data-store="'+store+'"]'),r=0,n=0;qs.forEach(function(q){if(q.classList.contains('answered')){n++; if(q.dataset.ok==='1')r++}});return {r:r,n:n,t:qs.length}}
+function updScore(store){var s=scoreOf(store); var el=document.getElementById('score-'+store)||(store==='pr'?document.getElementById('pr-score'):null); if(el) el.textContent=s.n?('已作答 '+s.n+'/'+s.t+'，答對 '+s.r+' 題'):''; if(s.n===s.t&&s.t) ls('quiz:'+store,{score:s.r,total:s.t,date:new Date().toISOString().slice(0,10)}); var saved={};document.querySelectorAll('.mc[data-store="'+store+'"]').forEach(function(q){if(q.dataset.pick!==undefined)saved[q.dataset.i]=+q.dataset.pick}); ls('ans:'+store,saved)}
+function answer(q,i,silent){
+  if(q.classList.contains('answered')) return;
+  var a=+q.dataset.a; q.dataset.pick=i; q.dataset.ok=(i===a)?'1':'0';
+  q.querySelectorAll('.opt').forEach(function(b){var bi=+b.dataset.i; if(bi===a)b.classList.add('right'); else if(bi===i)b.classList.add('wrong')});
+  q.classList.add('answered'); q.querySelector('.opts').classList.add('answered');
+  if(!silent) updScore(q.dataset.store);
+}
+document.querySelectorAll('.mc').forEach(function(q){
+  q.querySelectorAll('.opt').forEach(function(b){b.addEventListener('click',function(){answer(q,+b.dataset.i)})});
+  var pa=q.querySelector('.playall'); if(pa) pa.addEventListener('click',function(){var t=[];[].forEach.call(q.querySelectorAll('.opt .txt'),function(x,i){t.push(L[i]+'.');t.push(x.textContent)});playSeq(t,pa)});
+  var rv=q.querySelector('.reveal'); if(rv) rv.addEventListener('click',function(){q.querySelector('.opts').classList.toggle('listen')});
+});
+['ex','pr','vq','p5','p6'].forEach(function(s){var sv=ls('ans:'+s); if(sv){Object.keys(sv).forEach(function(i){var q=document.querySelector('.mc[data-store="'+s+'"][data-i="'+i+'"]'); if(q) answer(q,sv[i],true)}); updScore(s)}});
+document.querySelectorAll('.redo').forEach(function(b){b.addEventListener('click',function(){ls('ans:'+b.dataset.z,{}); location.hash=b.dataset.z; location.reload()})});
+
+// drill
+document.querySelectorAll('.drill').forEach(function(d){
+  d.querySelectorAll('.tf').forEach(function(t){t.querySelectorAll('.pick button').forEach(function(b){b.addEventListener('click',function(){t.querySelectorAll('.pick button').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');t.dataset.v=b.dataset.v})})});
+  d.querySelector('.playall2').addEventListener('click',function(){var t=[];d.querySelectorAll('.tf').forEach(function(x,i){t.push(L[i]+'.');t.push(x.querySelector('.en').textContent)});playSeq(t,this)});
+  d.querySelector('.reveal2').addEventListener('click',function(){d.classList.toggle('listen')});
+  d.querySelector('.check2').addEventListener('click',function(){var r=0,n=0;d.querySelectorAll('.tf').forEach(function(t){n++;t.classList.remove('r','w');if(t.dataset.v===undefined)return;var ok=t.dataset.v===t.dataset.ok;if(ok)r++;t.classList.add(ok?'r':'w')});d.classList.add('checked');d.querySelector('.res').textContent='答對 '+r+' / '+n})
+});
+
+// vocab
+document.getElementById('hidezh').addEventListener('click',function(){document.getElementById('vwrap').classList.toggle('hidezh');this.classList.toggle('solid')});
+document.getElementById('vwrap').addEventListener('click',function(e){var v=e.target.closest('.v'); if(v&&!e.target.closest('.spk')) v.classList.toggle('peek')});
+document.getElementById('playwords').addEventListener('click',function(){var t=[];D.vocab.forEach(function(g){g.words.forEach(function(w){t.push(w.w)})});playSeq(t,this)});
+
+// speed
+var sb=document.querySelectorAll('.speed button');
+function setRate(r){rate=r; if(typeof orig!=='undefined') orig.playbackRate=r;sb.forEach(function(x){x.classList.toggle('act',parseFloat(x.dataset.r)===r)});player.playbackRate=r;try{localStorage.setItem('pronRate',r)}catch(e){}}
+sb.forEach(function(x){x.addEventListener('click',function(){setRate(parseFloat(x.dataset.r))})});
+setRate(rate);
+if(location.hash){var el=document.querySelector(location.hash); if(el) el.scrollIntoView()}
+</script>
+</body>
+</html>
