@@ -1,0 +1,268 @@
+[
+ {
+  "id": "sp:E26110217:step out of one's comfort zone",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "step out of one's comfort zone",
+  "back": "走出舒適圈",
+  "ex": "He's always pushing himself to step out of his comfort zone.",
+  "audio": "口說/分析報告/audio/fa98c66a09d7.mp3",
+  "exAudio": "口說/分析報告/audio/b11f12144fcf.mp3"
+ },
+ {
+  "id": "sp:E26110217:tunnel",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "tunnel",
+  "back": "隧道",
+  "ex": "The signal drops when you drive through a tunnel.",
+  "audio": "口說/分析報告/audio/13621569c04c.mp3",
+  "exAudio": "口說/分析報告/audio/c8633d77c52e.mp3"
+ },
+ {
+  "id": "sp:E26110217:tune in to",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "tune in to",
+  "back": "轉到（頻道）收聽",
+  "ex": "Drivers are told to tune in to 96.3 FM.",
+  "audio": "口說/分析報告/audio/cb8e3ae1a1ce.mp3",
+  "exAudio": "口說/分析報告/audio/1e25dc476363.mp3"
+ },
+ {
+  "id": "sp:E26110217:transcript",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "transcript",
+  "back": "逐字稿（≠ subtitles 影片字幕）",
+  "ex": "I read the transcript when I can't catch what they're saying.",
+  "audio": "口說/分析報告/audio/8bb2c5206510.mp3",
+  "exAudio": "口說/分析報告/audio/123db13f96d1.mp3"
+ },
+ {
+  "id": "sp:E26110217:feature",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "feature",
+  "back": "（App 的）功能",
+  "ex": "The app has a feature that…",
+  "audio": "口說/分析報告/audio/518a4861e5be.mp3",
+  "exAudio": "口說/分析報告/audio/5b8b2dc3433c.mp3"
+ },
+ {
+  "id": "sp:E26110217:distracting",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "distracting",
+  "back": "讓人分心的",
+  "ex": "Podcasts are too distracting when I'm studying.",
+  "audio": "口說/分析報告/audio/2755b47903bc.mp3",
+  "exAudio": "口說/分析報告/audio/121aa70704a1.mp3"
+ },
+ {
+  "id": "sp:E26110217:current affairs",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "current affairs",
+  "back": "時事",
+  "ex": "I listen to a podcast about current affairs in Taiwan.",
+  "audio": "口說/分析報告/audio/0b0e0d5f8c1c.mp3",
+  "exAudio": "口說/分析報告/audio/648d8a136733.mp3"
+ },
+ {
+  "id": "sp:E26110217:international relations",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "international relations",
+  "back": "國際關係",
+  "ex": "They often discuss cross-strait and international relations.",
+  "audio": "口說/分析報告/audio/e7fafd57133d.mp3",
+  "exAudio": "口說/分析報告/audio/ce55c7e9d3af.mp3"
+ },
+ {
+  "id": "sp:E26110217:hard to follow",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "hard to follow",
+  "back": "很難跟上／聽懂",
+  "ex": "The NYT podcasts are hard to follow for me.",
+  "audio": "口說/分析報告/audio/9b5e8f1c228d.mp3",
+  "exAudio": "口說/分析報告/audio/4a5d1cb78b40.mp3"
+ },
+ {
+  "id": "sp:E26110217:far removed from",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "far removed from",
+  "back": "跟…距離很遠、無關",
+  "ex": "American politics feels far removed from my daily life.",
+  "audio": "口說/分析報告/audio/cee52e1555c7.mp3",
+  "exAudio": "口說/分析報告/audio/47b3115f55f4.mp3"
+ },
+ {
+  "id": "sp:E26110217:a nobody / unknown creator",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "a nobody / unknown creator",
+  "back": "沒沒無聞的人（沒有 unfamous 這個字）",
+  "ex": "Even if you're a nobody, YouTube can help you get discovered.",
+  "audio": "口說/分析報告/audio/0f7ae415466b.mp3",
+  "exAudio": "口說/分析報告/audio/2595db6bf238.mp3"
+ },
+ {
+  "id": "sp:E26110217:background play",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "background play",
+  "back": "背景播放",
+  "ex": "YouTube Premium lets you use background play.",
+  "audio": "口說/分析報告/audio/a3a61d020e82.mp3",
+  "exAudio": "口說/分析報告/audio/1a1005f87531.mp3"
+ },
+ {
+  "id": "sp:E26110217:multitask",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "multitask",
+  "back": "一心多用",
+  "ex": "Podcasts are great because you can multitask.",
+  "audio": "口說/分析報告/audio/b568ef297c57.mp3",
+  "exAudio": "口說/分析報告/audio/72c8e1fd0668.mp3"
+ },
+ {
+  "id": "sp:E26110217:societal / social issues",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "societal / social issues",
+  "back": "社會議題",
+  "ex": "I'm into podcasts about social issues.",
+  "audio": "口說/分析報告/audio/78267b88e2ab.mp3",
+  "exAudio": "口說/分析報告/audio/38573f8c9b72.mp3"
+ },
+ {
+  "id": "sp:E26110217:traffic updates",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "traffic updates",
+  "back": "路況報導",
+  "ex": "Radio is still useful for traffic updates.",
+  "audio": "口說/分析報告/audio/f392db9bc9cf.mp3",
+  "exAudio": "口說/分析報告/audio/3ad2630a394b.mp3"
+ },
+ {
+  "id": "sp:E26110217:no plans as yet",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "no plans as yet",
+  "back": "還沒有計畫",
+  "ex": "No plans as yet — maybe I'll just relax.",
+  "audio": "口說/分析報告/audio/b7c96253191f.mp3",
+  "exAudio": "口說/分析報告/audio/c9e2a67a12fa.mp3"
+ },
+ {
+  "id": "sp:E26110217:episode",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "episode",
+  "back": "一集",
+  "ex": "A new episode comes out every Monday.",
+  "audio": "口說/分析報告/audio/ec3781968a85.mp3",
+  "exAudio": "口說/分析報告/audio/32e354e196b2.mp3"
+ },
+ {
+  "id": "sp:E26110217:on demand",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "on demand",
+  "back": "隨選、隨時可聽",
+  "ex": "Unlike radio, podcasts are available on demand.",
+  "audio": "口說/分析報告/audio/1937331d1059.mp3",
+  "exAudio": "口說/分析報告/audio/61b3f52f4717.mp3"
+ },
+ {
+  "id": "sp:E26110217:binge-listen",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "binge-listen",
+  "back": "一口氣狂聽",
+  "ex": "I binge-listened to the whole season on a long flight.",
+  "audio": "口說/分析報告/audio/4167cac77738.mp3",
+  "exAudio": "口說/分析報告/audio/5d8da369f62c.mp3"
+ },
+ {
+  "id": "sp:E26110217:discoverability",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "discoverability",
+  "back": "可被發現的程度",
+  "ex": "Discoverability is a big problem for small podcasts.",
+  "audio": "口說/分析報告/audio/ca3a9e6c14c9.mp3",
+  "exAudio": "口說/分析報告/audio/358c51fad379.mp3"
+ },
+ {
+  "id": "sp:E26110217:echo chamber",
+  "type": "word",
+  "src": "口說 E26110217",
+  "front": "echo chamber",
+  "back": "同溫層",
+  "ex": "If you only listen to people you agree with, you end up in an echo chamber.",
+  "audio": "口說/分析報告/audio/afb3b9b5754e.mp3",
+  "exAudio": "口說/分析報告/audio/3a71067f517f.mp3"
+ },
+ {
+  "id": "say:E26110217:I don't have any plans yet.",
+  "type": "say",
+  "src": "口說 E26110217",
+  "front": "我還沒有任何計畫。",
+  "back": "I don't have any plans yet.",
+  "audio": "口說/分析報告/audio/536106daf2bb.mp3"
+ },
+ {
+  "id": "say:E26110217:I listen to a wide variety of podcasts.",
+  "type": "say",
+  "src": "口說 E26110217",
+  "front": "我聽很多不同種類的 podcast。",
+  "back": "I listen to a wide variety of podcasts.",
+  "audio": "口說/分析報告/audio/47bbc931aa72.mp3"
+ },
+ {
+  "id": "say:E26110217:A podcast is basically an on-demand audio show.",
+  "type": "say",
+  "src": "口說 E26110217",
+  "front": "Podcast 基本上就是隨選收聽的音訊節目。",
+  "back": "A podcast is basically an on-demand audio show.",
+  "audio": "口說/分析報告/audio/47c6158fd6a1.mp3"
+ },
+ {
+  "id": "say:E26110217:It's hard to follow because they use a lot of advanced vocabulary.",
+  "type": "say",
+  "src": "口說 E26110217",
+  "front": "很難聽懂，因為他們用很多進階單字。",
+  "back": "It's hard to follow because they use a lot of advanced vocabulary.",
+  "audio": "口說/分析報告/audio/129ad3bb43c1.mp3"
+ },
+ {
+  "id": "say:E26110217:He encourages people to step out of their comfort zone.",
+  "type": "say",
+  "src": "口說 E26110217",
+  "front": "他鼓勵大家走出舒適圈。",
+  "back": "He encourages people to step out of their comfort zone.",
+  "audio": "口說/分析報告/audio/a646682fce70.mp3"
+ },
+ {
+  "id": "say:E26110217:I started listening to podcasts when I started going to the gym.",
+  "type": "say",
+  "src": "口說 E26110217",
+  "front": "我開始上健身房的時候，就開始聽 podcast 了。",
+  "back": "I started listening to podcasts when I started going to the gym.",
+  "audio": "口說/分析報告/audio/e32387e08790.mp3"
+ },
+ {
+  "id": "say:E26110217:I tried listening to podcasts while studying, but it was way too distracting.",
+  "type": "say",
+  "src": "口說 E26110217",
+  "front": "我念書時試過聽 podcast，但太讓人分心了。",
+  "back": "I tried listening to podcasts while studying, but it was way too distracting.",
+  "audio": "口說/分析報告/audio/678a8e72d89c.mp3"
+ }
+]
