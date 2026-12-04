@@ -29,6 +29,28 @@ for z in D.get('quizzes', []):
     for q in z['qs']:
         texts += [v['ex'] for v in q.get('on', []) + q.get('vn', []) if v.get('ex')]
 texts += [c + '.' for c in 'ABCDEFGH']
+for sec in D.get('sections', []):
+    for b in sec.get('blocks', []):
+        t = b.get('type')
+        if t == 'list':
+            texts += [i['en'] for i in b['items']]
+        elif t == 'qa':
+            for i in b['items']:
+                texts += [i['q']] + [(a['en'] if isinstance(a, dict) else a) for a in i.get('as', [])]
+        elif t == 'cards':
+            for w in b['items']:
+                texts += [w['w'], w['ex']] + ([w['ex2']] if w.get('ex2') else [])
+        elif t in ('mc', 'set', 'passage'):
+            qs = b.get('qs') or [q for st in b.get('sets', []) for q in st['qs']]
+            for q in qs:
+                if b.get('listen') or t == 'mc':
+                    texts += q['o']
+                if q.get('stemEn'):
+                    texts.append(q['stemEn'])
+                texts += [v['ex'] for v in q.get('on', []) + q.get('vn', []) if v.get('ex')]
+        elif t == 'tf':
+            for d in b['sets']:
+                texts += ([d['q']] if d.get('q') else []) + [i['en'] for i in d['items']]
 
 man = synth(texts, os.path.join(outdir, 'audio'))
 html = open(tpl, encoding='utf8').read()

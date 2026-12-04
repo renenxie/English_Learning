@@ -1,0 +1,1660 @@
+{
+ "week": 6,
+ "id": "W06",
+ "title": "簡短談話題搶分關鍵 ＋ 行動、購物結帳",
+ "course": "新多益實力衝刺 New TOEIC Test: Advanced Course（Len Wang）",
+ "pages": "戴爾英文(w1-w12).pdf 第 123–147 頁",
+ "sections": [
+  {
+   "id": "l1",
+   "title": "① 瞬間抓住換句話說題型",
+   "intro": "<p>Part 4 的正確選項幾乎都是<b>換句話說</b>：談話裡用具體的說法，選項換成比較抽象、概括的字（home address → residence、hired partners → new employees）。聽的時候先在腦中把聽到的內容濃縮成一句話，再去對選項。</p>",
+   "blocks": [
+    {
+     "h": "例題 (038)",
+     "type": "set",
+     "sets": [
+      {
+       "title": "Question 1",
+       "orig": {
+        "f": "orig/TOEIC900_038.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "Where does Ms. Tanaka wish to have the requested item sent?",
+         "o": [
+          "To her office",
+          "To her residence",
+          "To her e-mail account",
+          "To her client"
+         ],
+         "a": 1,
+         "e": "她請對方用隔夜快遞寄到 my home address（住家地址）→ To her residence (B)，home address 換成 residence。(A) 她提到 office 的配色，但沒有要寄到辦公室；(C) 沒提到 e-mail；(D) 她自己就是客戶。"
+        }
+       ],
+       "script": [
+        "Hi, Mark, this is Joyce Tanaka from OPQ Insurance.",
+        "Thank you for sending me the information packet regarding your office furniture.",
+        "I requested a catalog for your Modern line of furniture, but unfortunately I only received the Classic line catalog.",
+        "Our office has a very carefully coordinated layout, and it requires the specific colors found in your Modern line.",
+        "Could you have the Modern catalog sent by overnight mail to my home address?",
+        "The address is on the back of the business card I gave you last week.",
+        "Thanks."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "練習：用一句話重新表述",
+     "type": "list",
+     "items": [
+      {
+       "en": "The first applicant's resume was quite impressive, but I'm not sure he's experienced enough for the position.",
+       "zh": "→ A candidate's eligibility（應徵者的資格）｜resume impressive → 有潛力；but not sure experienced enough → 資格存疑"
+      },
+      {
+       "en": "I guess we need to have our office building refurbished. All that concerns me is the budget.",
+       "zh": "→ The availability of funds（資金是否充足）｜need to refurbish → 翻新需求；concerns me is the budget → 擔心的是有沒有錢"
+      },
+      {
+       "en": "Kitty Cosmetic Co. has announced their new line of eyeliners will be put on the market in September.",
+       "zh": "→ Launching of the products（產品上市）｜put on the market = launch = 上市"
+      },
+      {
+       "en": "For a limited time only, all our gardening supplies will be 20% off the regular retail price starting this Saturday.",
+       "zh": "→ The discounted items（打折的商品）｜20% off = discounted；gardening supplies = items"
+      },
+      {
+       "en": "Orange Airlines agreed to a merger proposal from Trans-Atlantic Airways, the longtime industry leading company.",
+       "zh": "→ A business alliance（商業聯盟）｜merger = alliance = 合併/聯盟"
+      },
+      {
+       "en": "Sandra Food announced it has seen an upturn in sales by 15% in the last quarter.",
+       "zh": "→ The publication of statistics（統計數據的公布）｜announced = publication；upturn in sales by 15% = statistics"
+      }
+     ]
+    },
+    {
+     "h": "加強練習 (039)",
+     "type": "set",
+     "sets": [
+      {
+       "title": "Questions 1–3",
+       "orig": {
+        "f": "orig/TOEIC900_039.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "What is the purpose of this talk?",
+         "o": [
+          "To inform Ms. Stevens of the agenda",
+          "To assign assistants to Ms. Stevens",
+          "To cover Ms. Stevens' duties",
+          "To recognize Ms. Stevens' good work"
+         ],
+         "a": 2,
+         "e": "說話者安排 Janet 聯絡 Ms. Stevens 本週的約、Jim 代她上明天的訓練課 → 處理她的工作 (C)。(B) 是同事代班，不是派助理給她；(A) agenda 只是開頭提到「在進入議程前」。"
+        },
+        {
+         "stem": "Why is Ms. Stevens not at work?",
+         "o": [
+          "Personal reasons",
+          "Vacation",
+          "Traveling on business",
+          "Feeling ill"
+         ],
+         "a": 0,
+         "e": "Ms. Stevens has had a family emergency → Personal reasons (A)。(D) Feeling ill 是常見的猜測陷阱，談話裡沒說生病。"
+        },
+        {
+         "stem": "Who are Janet and Jim?",
+         "o": [
+          "Newly hired employees",
+          "Friends of Ms. Stevens",
+          "Clients of Ms. Stevens",
+          "Colleagues of Ms. Stevens"
+         ],
+         "a": 3,
+         "e": "說話者直接分派工作給 Janet 和 Jim，他們是 Ms. Stevens 的同事 → (D)。(C) 被聯絡的是她的客戶，不是 Janet 和 Jim。"
+        }
+       ],
+       "script": [
+        "Before we get started on the agenda; if you haven't already heard, Ms.",
+        "Stevens has had a family emergency and will be out of the office for a few days.",
+        "Janet, I need you to call everyone she has appointments with this week and ask them if they would like to schedule an appointment with another representative, or reschedule with Ms.",
+        "Stevens when she gets back next week.",
+        "And Jim, if you could step in and conduct the training she has scheduled for tomorrow, that would be great."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "② 攻克高難度的詳細資訊題型",
+   "intro": "<p>細節題有難有易。「下午三點會發生什麼」「會議在哪裡」這種問題，關鍵字很明確，容易鎖定答案。但像「最近做了什麼」這種<b>模糊的問題</b>，要先預測會聽到表示時間的字（recently, this year, last month），聽到時就要抓住。</p><p>開頭的 tax return、accounting services 這類商業背景字，平常遇到就要背起來。</p>",
+   "blocks": [
+    {
+     "h": "例題 (040)",
+     "type": "set",
+     "sets": [
+      {
+       "title": "Question 1",
+       "orig": {
+        "f": "orig/TOEIC900_040.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "What did the firm recently do?",
+         "o": [
+          "Moved to a new office",
+          "Expanded the services it provides",
+          "Hired new employees",
+          "Met its deadline"
+         ],
+         "a": 2,
+         "e": "線索是 this year we have hired five new partners → Hired new employees (C)。(B) 服務項目沒有擴大，只是介紹現有服務；(D) 是報稅截止日「快到了」，不是已經趕上期限；(A) 沒提到搬家。問題問「最近做了什麼」，要留意 this year 這類時間詞。"
+        }
+       ],
+       "script": [
+        "Selmer and Associates offers tax return and accounting services for individual and corporate clients, including one of the world's largest restaurant chains.",
+        "And we can help you, no matter how complicated your taxes are.",
+        "The deadline for filing your taxes is approaching, and this year we have hired five new partners to better serve your needs.",
+        "Please visit our Web site to learn more about our services."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "加強練習 (041)",
+     "type": "set",
+     "sets": [
+      {
+       "title": "Questions 1–3",
+       "orig": {
+        "f": "orig/TOEIC900_041.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "What is the purpose of this talk?",
+         "o": [
+          "To review sales figures",
+          "To congratulate the team",
+          "To evaluate their progress",
+          "To redirect the project"
+         ],
+         "a": 1,
+         "e": "說話者宣布本季創下銷售紀錄、說 Well done everyone → To congratulate the team (B)。(A) 有提到 sales figures，但重點是表揚，不是檢討數字。"
+        },
+        {
+         "stem": "How are the employees being rewarded?",
+         "o": [
+          "With bonuses",
+          "With a free lunch",
+          "With a party",
+          "With some time off"
+         ],
+         "a": 3,
+         "e": "we will finish at lunchtime next Friday ... get an early start on the weekend → 放半天假 (D)。(B) lunchtime 是時間點，不是請吃午餐，是陷阱。"
+        },
+        {
+         "stem": "What is the main reason the sales are up?",
+         "o": [
+          "An improved item",
+          "A larger sales staff",
+          "New leadership in product development",
+          "A growing market"
+         ],
+         "a": 0,
+         "e": "感謝產品開發團隊做出新機型、拿下史上最大的市占率 → An improved item (A)。(C) 提到 product development team，但沒說換了新主管；(D) 是市占率變大，不是市場變大。"
+        }
+       ],
+       "script": [
+        "If I could have everybody's attention for a few minutes, it is with great pride and pleasure that we can announce record sales figures this quarter.",
+        "This is a real team effort in which everyone in the company has played a part.",
+        "I would like to give a nod to the product development team for creating a new model that is taking a bigger market share than we've ever enjoyed!",
+        "Well done everyone!",
+        "As I've said, this is a massive achievement and a strong indication of what we can do in the future.",
+        "By continuing to work together and focus on improving performance, we can have more days like this.",
+        "In recognition of the hard work that everyone's put into this, we will finish at lunchtime next Friday and everyone can get an early start on the weekend."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "③ 實戰演練 (042–045)",
+   "cont": "連續播放 042–045",
+   "intro": "<p>四段簡短談話，每段三題。答案依講義 BDC / DAA / CAB / ADD。</p>",
+   "blocks": [
+    {
+     "type": "set",
+     "sets": [
+      {
+       "title": "Questions 1–3",
+       "orig": {
+        "f": "orig/TOEIC900_042.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "Who most likely are the listeners?",
+         "o": [
+          "Company employees",
+          "Company shareholders",
+          "Customers",
+          "Store owners"
+         ],
+         "a": 1,
+         "e": "說話者說 As shareholders in our company → Company shareholders (B)。(A) 員工是他後面提到的另一群人。"
+        },
+        {
+         "stem": "What industry is this company in?",
+         "o": [
+          "Home appliances",
+          "Education",
+          "Medical equipment",
+          "Entertainment"
+         ],
+         "a": 3,
+         "e": "今年夏天上映三部動作片、DVD 和隨選影片熱賣 → Entertainment (D)。"
+        },
+        {
+         "stem": "What does the speaker say about next year?",
+         "o": [
+          "New employees will be hired.",
+          "Profits will likely decrease.",
+          "Competition will be intense.",
+          "New business partnerships will be launched."
+         ],
+         "a": 2,
+         "e": "同業正在注意他們的成功、計畫下一步 → 明年競爭會很激烈 (C)。(B) 他說會更努力享受更大的成功，不是獲利會下降。"
+        }
+       ],
+       "script": [
+        "Thank you all for coming today.",
+        "First of all, I'm very proud to tell you that this past year has been the best in our forty-year history.",
+        "As shareholders in our company, I'm sure you have been keeping a close eye on our performance.",
+        "So let me remind you that we achieved the whole year's sales target in just six months.",
+        "The phenomenal success of the three action movies we released in theaters this summer, as well as a boom in sales of DVDs and on-demand home video, have led to profits well beyond our expectations.",
+        "However, be aware that our competitors in the industry are watching our success and planning their next moves.",
+        "My employees and I will be working extra hard to stay on top and enjoy even greater success next year."
+       ],
+       "nums": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "title": "Questions 4–6",
+       "orig": {
+        "f": "orig/TOEIC900_043.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "What is the purpose of this talk?",
+         "o": [
+          "To describe a new product",
+          "To say goodbye to an employee",
+          "To announce a new company department",
+          "To introduce a new executive"
+         ],
+         "a": 3,
+         "e": "介紹 Ms. Vivian Wu 接任研發副總 → To introduce a new executive (D)。(B) John Moran 要離開只是背景，不是談話目的。"
+        },
+        {
+         "stem": "Who is Linda Cortas?",
+         "o": [
+          "A company president",
+          "A university professor",
+          "A doctor",
+          "A politician"
+         ],
+         "a": 0,
+         "e": "Linda Cortas 當時是 NM Pharma 的 CEO → A company president (A)。(B) 讀大學的是 Ms. Wu，是陷阱。"
+        },
+        {
+         "stem": "What will listeners see next?",
+         "o": [
+          "A video about Ms. Wu's past achievements",
+          "An interview with Ms. Wu",
+          "A lecture from an instructor",
+          "A demonstration of a product"
+         ],
+         "a": 0,
+         "e": "「她上台之前，先請大家看一段介紹她職涯中驚人發現的短片」→ A video about Ms. Wu's past achievements (A)。(B) 她等一下才上台，但沒有說要訪問她。"
+        }
+       ],
+       "script": [
+        "It gives me great pleasure to introduce Ms.",
+        "Vivian Wu, who will be taking over the position of vice president of research and development when John Moran leaves at the end of January.",
+        "Ms.",
+        "Wu joins our firm with over 15 years of experience in the pharmaceutical industry.",
+        "She began in the field of marketing, working directly under Linda Cortas when she was the CEO of NM Pharma in Israel.",
+        "Then she became determined to further her career, so she went to university in London and earned her master's degree in biology.",
+        "She'll join me on stage in a moment, but first enjoy this short film that describes some of the amazing discoveries she has made in her career."
+       ],
+       "nums": [
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "title": "Questions 7–9",
+       "orig": {
+        "f": "orig/TOEIC900_044.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "Where does Ms. Andrews most likely work?",
+         "o": [
+          "At a hotel",
+          "At a travel agency",
+          "At a school",
+          "At a hospital"
+         ],
+         "a": 2,
+         "e": "留言給 Ms. Andrews，她為教師大會訂房，提到 you and your fellow educators → 她在學校工作 (C)。(A) 打電話的人才是在旅館 (Westwood Inn) 工作。"
+        },
+        {
+         "stem": "What does Mr. Singh say about his facility?",
+         "o": [
+          "Smoking is no longer allowed.",
+          "Bookings are not available for the weekend.",
+          "Its pamphlets have been redesigned.",
+          "It has a new restaurant."
+         ],
+         "a": 0,
+         "e": "從上個月起所有房間都禁菸 → Smoking is no longer allowed (A)。(C) 是說手冊上沒寫，不是手冊改版；(D) 有吸菸區的是對面的餐廳，不是新開的。"
+        },
+        {
+         "stem": "What will Mr. Singh do for Ms. Andrews tomorrow?",
+         "o": [
+          "Visit her office",
+          "Give her a tour of his facility",
+          "Interview her",
+          "Take her out for dinner"
+         ],
+         "a": 1,
+         "e": "她想看會議室，明天隨時都可以來，到櫃台找他 → 帶她參觀設施 (B)。(A) 是她去他那裡，不是他去她辦公室。"
+        }
+       ],
+       "script": [
+        "Hi, this is Vijay Singh from the Westwood Inn calling with a message for Ms.",
+        "Andrews.",
+        "I'd just like to confirm the lodging for the Teacher's Convention you have booked with us for the weekend of June 25 and 26.",
+        "You and your fellow educators will surely enjoy the rooms we have picked out for you.",
+        "There's just one issue that has come up.",
+        "You have listed a preference for a smoking room for one of the teachers, but as of last month all of our rooms are now smoke-free.",
+        "I'm sorry this was not listed on the pamphlet you used to make your reservation.",
+        "However, I do believe that the restaurant across the street still has a smoking section.",
+        "Also, you mentioned that you would like to take a look at our meeting rooms this week.",
+        "Anytime tomorrow is fine, so just stop by and ask for me at the front desk.",
+        "Thank you."
+       ],
+       "nums": [
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "title": "Questions 10–12",
+       "orig": {
+        "f": "orig/TOEIC900_045.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "What kind of company does the speaker work for?",
+         "o": [
+          "Furniture assembly",
+          "Heavy goods deliveries",
+          "Moving services",
+          "Building construction"
+         ],
+         "a": 0,
+         "e": "他們要來組裝剛送到的衣櫃 (set up your recently delivered closet) → Furniture assembly (A)。(B)(C) 衣櫃已經送到了，送貨不是他們的工作；(D) construction 在這裡是「組裝」的意思，不是蓋房子。"
+        },
+        {
+         "stem": "What does the man mean when he says, \"we've made good progress this morning\"?",
+         "o": [
+          "They have had a lot of customers.",
+          "He and his colleagues are getting along well.",
+          "Their work was of a high standard.",
+          "They have finished work ahead of schedule."
+         ],
+         "a": 3,
+         "e": "「今天早上進度很好」，所以想把時間提前到中午 → 比預定進度快 (D)。(C) 是說工作品質好，沒有這個意思。"
+        },
+        {
+         "stem": "What will Mrs. Carson probably do next?",
+         "o": [
+          "Arrange a delivery service",
+          "Buy a product from Breston Services",
+          "Wait another thirty minutes",
+          "Cover the floor in a room"
+         ],
+         "a": 3,
+         "e": "最後請她先鋪一層布保護地板 → Cover the floor in a room (D)。(C) 半小時是等她回電的時限；(A) 不用再安排送貨。"
+        }
+       ],
+       "script": [
+        "Hi, Mrs.",
+        "Carson.",
+        "This is Peter Adams from Breston Services.",
+        "We'd arranged to come by between one and three p.m. today to set up your recently delivered closet, but as we've made good progress this morning, I was wondering if we could move it forward to noon.",
+        "I know you're not at home right now, but if it looks possible, can you call me on this number and let me know?",
+        "If I don't hear from you within half an hour, we'll leave the arrangements as originally planned.",
+        "By the way, would you mind laying down some sheeting in advance?",
+        "We'll be using several heavy tools during construction, so it's important to protect your flooring."
+       ],
+       "nums": [
+        10,
+        11,
+        12
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "④ 額外練習（含圖表題）",
+   "cont": "連續播放全部談話",
+   "intro": "<p>出題來源：公式 Listening &amp; Reading 問題集 9 – Test 1。每組有「談話」和「題目」兩個原版音檔；圖表題請先看圖。</p>",
+   "blocks": [
+    {
+     "type": "set",
+     "sets": [
+      {
+       "title": "Questions 80–82",
+       "orig": {
+        "f": "orig/x80_talk.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "What department does the speaker work in?",
+         "o": [
+          "Human resources",
+          "Customer service",
+          "Research",
+          "Marketing"
+         ],
+         "a": 3,
+         "e": "Nancy Baxter's retirement from our marketing department → 說話者在行銷部 (D)。"
+        },
+        {
+         "stem": "What does the speaker say he did yesterday?",
+         "o": [
+          "He bought a gift.",
+          "He sent an invitation.",
+          "He contacted a caterer.",
+          "He spoke with a client."
+         ],
+         "a": 0,
+         "e": "昨天去店裡買她最喜歡的巧克力，要在餐會上送她 → He bought a gift (A)。"
+        },
+        {
+         "stem": "What does the speaker imply when he says, \"you've worked with her the most\"?",
+         "o": [
+          "The listener may be promoted.",
+          "A cost should be shared.",
+          "The listener should give a speech.",
+          "A staffing decision was unfair."
+         ],
+         "a": 2,
+         "e": "前一句說需要有人上台講她職涯的亮點，接著說「你和她合作最多」→ 暗示請對方致詞 (C)。"
+        }
+       ],
+       "script": [
+        "Hi, Li Na.",
+        "This is Youssef.",
+        "I'm planning the luncheon to celebrate Nancy Baxter's retirement from our marketing department.",
+        "I went to the store yesterday to purchase her favorite chocolates for us to give to her at the luncheon.",
+        "Now, we need someone who can speak about some highlights of her career.",
+        "Of course, many people have worked with Nancy on successful ad campaigns over the years, but you've worked with her the most."
+       ],
+       "nums": [
+        80,
+        81,
+        82
+       ],
+       "origQ": {
+        "f": "orig/x80_q.mp3",
+        "s": 0,
+        "e": 999
+       }
+      },
+      {
+       "title": "Questions 86–88",
+       "orig": {
+        "f": "orig/x86_talk.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "What type of food is the speaker discussing?",
+         "o": [
+          "Bread",
+          "Yogurt",
+          "Breakfast cereal",
+          "Fruit juice"
+         ],
+         "a": 2,
+         "e": "議題是更新早餐穀片 (breakfast cereals) 的包裝 → (C)。"
+        },
+        {
+         "stem": "What does the speaker imply when he says, \"that remains a very popular brand\"?",
+         "o": [
+          "A new recipe has not affected sales.",
+          "A product package should not be changed.",
+          "The listeners should try a product.",
+          "A marketing campaign has been successful."
+         ],
+         "a": 1,
+         "e": "其他穀片需要新包裝，但 Purple Berry Crunch 仍然很受歡迎 → 這款的包裝不用改 (B)。"
+        },
+        {
+         "stem": "What does the speaker say he will do next?",
+         "o": [
+          "Present some slides",
+          "Pass out some samples",
+          "Share a personal story",
+          "Invite a colleague to speak"
+         ],
+         "a": 0,
+         "e": "「我每個產品都準備了幾張投影片，現在分享給大家」→ Present some slides (A)。"
+        }
+       ],
+       "script": [
+        "Next on the management team agenda is a proposal to update the packaging for our breakfast cereals.",
+        "Some of our cereals have lost popularity in recent years and could definitely use a new look.",
+        "But, as for Purple Berry Crunch, that remains a very popular brand.",
+        "It's still on the breakfast table of many homes across the country.",
+        "So, I suggest we start by looking at our other cereal boxes one at a time.",
+        "I've prepared a few slides on each product.",
+        "I'll share those with the group now."
+       ],
+       "nums": [
+        86,
+        87,
+        88
+       ],
+       "origQ": {
+        "f": "orig/x86_q.mp3",
+        "s": 0,
+        "e": 999
+       }
+      },
+      {
+       "title": "Questions 89–91",
+       "orig": {
+        "f": "orig/x89_talk.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "Why did the speaker miss an episode last week?",
+         "o": [
+          "She was on vacation.",
+          "She moved to a new city.",
+          "She attended a conference.",
+          "She had a project deadline."
+         ],
+         "a": 0,
+         "e": "和家人去義大利放鬆旅行 → She was on vacation (A)。"
+        },
+        {
+         "stem": "Who is Isamu Sato?",
+         "o": [
+          "A best-selling author",
+          "A university professor",
+          "A manager of an electronics store",
+          "An owner of a technology company"
+         ],
+         "a": 3,
+         "e": "Isamu owns one of the country's largest technology companies → (D)。"
+        },
+        {
+         "stem": "What does the speaker mean when she says, \"we only have an hour\"?",
+         "o": [
+          "Not all questions will be answered.",
+          "A process is difficult to understand.",
+          "There is some confusion about a schedule.",
+          "A guest speaker has another appointment."
+         ],
+         "a": 0,
+         "e": "聽眾交了很多問題，但只有一小時 → 不是每個問題都能回答 (A)。"
+        }
+       ],
+       "script": [
+        "Thanks for listening to the podcast Best in Business.",
+        "I'm sorry there was no episode last week.",
+        "I took a relaxing trip to Italy with my family, and we had a wonderful time.",
+        "But it's great to be back, and I'd like to start by welcoming today's guest, Isamu Sato.",
+        "Isamu owns one of the country's largest technology companies, which he started just five years ago.",
+        "Before today's session, I asked you to submit questions for Isamu to answer.",
+        "I'm very happy that there's so much interest in this interview, but we only have an hour."
+       ],
+       "nums": [
+        89,
+        90,
+        91
+       ],
+       "origQ": {
+        "f": "orig/x89_q.mp3",
+        "s": 0,
+        "e": 999
+       }
+      },
+      {
+       "title": "Questions 95–97",
+       "orig": {
+        "f": "orig/x95_talk.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "Why has a tour been delayed?",
+         "o": [
+          "A ticket reader is not working.",
+          "A bus is being repaired.",
+          "Some members of the group are late.",
+          "Some bad weather is passing through."
+         ],
+         "a": 2,
+         "e": "有些團員住在城市另一頭的旅館，隨時會到 → 有團員遲到 (C)。"
+        },
+        {
+         "stem": "What are the listeners asked to do?",
+         "o": [
+          "Show a confirmation e-mail",
+          "Form a line",
+          "Buy a ticket",
+          "Choose a meal"
+         ],
+         "a": 1,
+         "e": "please start lining up single file → Form a line (B)。"
+        },
+        {
+         "stem": "Look at the graphic. Which number does the speaker refer to?",
+         "o": [
+          "23",
+          "1092",
+          "252",
+          "4"
+         ],
+         "a": 3,
+         "e": "有人問票上的 group number 是什麼，說話者說不用管 → 看圖 Group #: 4 (D)。"
+        }
+       ],
+       "script": [
+        "Good morning, everyone.",
+        "I'm sorry our tour's getting off to a late start.",
+        "We have some tour group members staying at hotels on the other side of town, and they'll be arriving at any moment.",
+        "To help speed everything along, please start lining up single file so we can board the bus as soon as everyone arrives.",
+        "Oh, and someone asked what the group number on the tickets means.",
+        "You can disregard that-it's part of an old system of ours."
+       ],
+       "nums": [
+        95,
+        96,
+        97
+       ],
+       "origQ": {
+        "f": "orig/x95_q.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "img": "img/x95.jpg"
+      },
+      {
+       "title": "Questions 98–100",
+       "orig": {
+        "f": "orig/x98_talk.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "qs": [
+        {
+         "stem": "Who most likely are the listeners?",
+         "o": [
+          "New employees at Nexflight Labs",
+          "Board members for Nexflight Labs",
+          "City council members at a public meeting",
+          "Attendees at an industry conference"
+         ],
+         "a": 3,
+         "e": "「我每年都參加這個研討會，今年終於能主持一場」→ 聽眾是業界研討會的與會者 (D)。"
+        },
+        {
+         "stem": "What has the speaker's team been tasked with?",
+         "o": [
+          "Making a more lightweight vehicle",
+          "Making a more comfortable vehicle",
+          "Making a faster vehicle",
+          "Making a quieter vehicle"
+         ],
+         "a": 0,
+         "e": "My team ensures that the vehicles ... are as light as possible → 更輕的飛行器 (A)。"
+        },
+        {
+         "stem": "Look at the graphic. According to the speaker, which model is Nexflight Labs most proud of?",
+         "o": [
+          "AT-01",
+          "AT-02",
+          "ZF-12",
+          "PR-34"
+         ],
+         "a": 2,
+         "e": "最自豪的是能載六名乘客的機型，25 公里的航程不長但是好的開始 → 看表 ZF-12 (C)。"
+        }
+       ],
+       "script": [
+        "I'm excited to give this presentation on behalf of Nexflight Labs.",
+        "I enjoy attending this conference every year, and this year, I get to lead a session!",
+        "Today, I'll be sharing the research on flying vehicles that Nexflight has done.",
+        "My team ensures that the vehicles our company designs are as light as possible.",
+        "This is important because vehicles that weigh less require less energy to operate.",
+        "Over the past decade, our company has developed four prototypes.",
+        "Of these, Nexflight is most proud of the model that can accommodate six passengers.",
+        "Granted, 25 kilometers isn't a long flight range, but it is a great start."
+       ],
+       "nums": [
+        98,
+        99,
+        100
+       ],
+       "origQ": {
+        "f": "orig/x98_q.mp3",
+        "s": 0,
+        "e": 999
+       },
+       "img": "img/x98.jpg"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "vocabTitle": "⑤ 主題字彙：行動、購物結帳",
+ "vocab": [
+  {
+   "group": "主題字彙 (11) 行動",
+   "words": [
+    {
+     "w": "make one's way",
+     "pos": "v. phr.",
+     "zh": "出發；前往；靠努力往上爬",
+     "syn2": "head to, proceed, work one's way up",
+     "note": "(1) 出發/前往：make your way toward the exit = 前往出口；(2) 比喻：make one's way in the world = 靠自己努力在世上闖蕩",
+     "ex": "Passengers, please make your way toward the exit in an orderly fashion.",
+     "exzh": "各位旅客，請有序地前往出口。",
+     "ex2": "After college, she set out to make her way in the world as a lawyer.",
+     "ex2zh": "大學畢業後，她立志要靠自己的努力成為一位律師。"
+    },
+    {
+     "w": "run an errand",
+     "pos": "v. phr.",
+     "zh": "跑腿；辦雜事",
+     "syn2": "do an errand, take care of something",
+     "note": "run errands（複數）= 跑腿辦多件事；errand (n.) 差事/跑腿任務；errand boy = 跑腿的人",
+     "ex": "She went to run an errand, but she should be back shortly.",
+     "exzh": "她出門辦些雜事，不過她應該很快就回來了。",
+     "ex2": "Could you run a quick errand for me and pick up some coffee on your way back?",
+     "ex2zh": "你能幫我跑個腿，回來的路上順便買點咖啡嗎？"
+    },
+    {
+     "w": "run late",
+     "pos": "v. phr.",
+     "zh": "遲到；落後進度",
+     "syn2": "be behind schedule, be delayed, run behind",
+     "note": "run late = be running late（進行式更常用）；run on time = 準時；run ahead of schedule = 超前進度",
+     "ex": "Haley was running late on her first day of college.",
+     "exzh": "Haley上大學的第一天就遲到了。",
+     "ex2": "Sorry, the meeting is running late. We'll start in about ten minutes.",
+     "ex2zh": "抱歉，會議進行得比預期晚。我們大約十分鐘後開始。"
+    },
+    {
+     "w": "set off for / set out for",
+     "pos": "v. phr.",
+     "zh": "出發前往",
+     "syn2": "head off to, depart for, leave for",
+     "note": "set off = set out（兩者同義）；後接地點：set off for Paris = 出發去巴黎；set out (for somewhere) = 出發去某地",
+     "ex": "My friend set off for Paris a few days ago, which inspired me to plan out my trip.",
+     "exzh": "我朋友幾天前才出發去巴黎，這讓我也很想來規劃一個旅行。",
+     "ex2": "The expedition team set out for the summit at dawn.",
+     "ex2zh": "探險隊在黎明時分出發前往山頂。"
+    },
+    {
+     "w": "set out",
+     "pos": "v. phr.",
+     "zh": "出發；著手進行；立志成為",
+     "syn2": "depart / begin, undertake / aspire to be",
+     "note": "三種用法：(1) 出發：set out for somewhere (2) 著手進行：set out to do sth (3) 立志成為：set out to be a lawyer",
+     "ex": "We set out to create the best product on the market three years ago. I think we did it.",
+     "exzh": "我們三年前開始著手打造市面上最好的產品，我認為我們成功了。",
+     "ex2": "She set out to be an industrial designer after graduating from university.",
+     "ex2zh": "大學畢業後，她立志成為一名工業設計師。"
+    },
+    {
+     "w": "stick around",
+     "pos": "v. phr.",
+     "zh": "停留；逗留；留在原地",
+     "syn2": "stay, hang around, remain nearby",
+     "note": "口語常用；stick around for a bit = 多待一會兒；= stay nearby（在附近等候）",
+     "ex": "Hey, would you mind sticking around for a bit longer? I need to talk to you.",
+     "exzh": "嘿，你介意多待一會兒嗎？我有話要和你說。",
+     "ex2": "Could you stick around after the meeting? I have a quick question.",
+     "ex2zh": "會議後你可以留一下嗎？我有個快速的問題。"
+    },
+    {
+     "w": "run down to",
+     "pos": "v. phr.",
+     "zh": "快速前往某地；跑去",
+     "syn2": "pop down to, head over to, dash to",
+     "note": "= quickly go to；run down to the store = 快去商店一下；口語，表示快速去某個地方",
+     "ex": "Mark, could you run down to the convenience store and pick up a bag of ice?",
+     "exzh": "Mark，你可以去便利商店買一袋冰塊嗎？",
+     "ex2": "I'll run down to the post office and send this package before noon.",
+     "ex2zh": "我午前快去一趟郵局把這個包裹寄出去。"
+    }
+   ]
+  },
+  {
+   "group": "主題字彙 (12) 購物、結帳",
+   "words": [
+    {
+     "w": "cash register",
+     "pos": "n.",
+     "zh": "收銀機",
+     "syn2": "till (英式), checkout, register",
+     "note": "= till（英式）；ring up the sale on the cash register = 在收銀機結帳；cashier (n.) = 收銀員",
+     "ex": "I recently started volunteering behind the till at a charity shop.",
+     "exzh": "我最近開始在一家慈善商店當志工，負責操作收銀機。",
+     "ex2": "There were long queues at every cash register in the store.",
+     "ex2zh": "商店裡每台收銀機前都大排長龍。"
+    },
+    {
+     "w": "pick up",
+     "pos": "v. phr.",
+     "zh": "取餐/取貨；去接人；順便買；學會",
+     "syn2": "collect, grab, fetch / learn naturally",
+     "note": "10種用法：(1)撿起 (2)取餐 (3)取貨 (4)順便買 (5)去接人 (6)接電話 (7)自然學會語言/技能 (8)把話說完 (9)搭訕 (10)加速",
+     "ex": "People can now order meals via food delivery apps. The courier will pick up meals at restaurants.",
+     "exzh": "人們現在可以通過外送平台訂購餐點，外送員將去餐廳取餐。",
+     "ex2": "If you want to pick up a new language, the best way is to live in the country.",
+     "ex2zh": "如果你想自然學會一種新語言，最好的方式就是住在那個國家。"
+    },
+    {
+     "w": "ring up",
+     "pos": "v. phr.",
+     "zh": "結帳；把...輸入收銀機",
+     "syn2": "process a sale, check out, charge",
+     "note": "ring up the sale/purchase = 結帳；ring up the wrong amount = 輸錯金額；ring sb up（英式）= 打電話給某人",
+     "ex": "Just when I realized I didn't have enough money, the cashier had already rung up the sale.",
+     "exzh": "正當我意識到我錢不夠的時候，收銀員已經幫我結帳了。",
+     "ex2": "The gentleman over there can ring you up on the second register.",
+     "ex2zh": "站在那邊的先生可以幫您在2號收銀機結帳。"
+    },
+    {
+     "w": "sell out",
+     "pos": "v. phr.",
+     "zh": "賣光；銷售一空",
+     "syn2": "be sold out, run out of stock, be depleted",
+     "note": "sell out = 動詞片語；sold out = 形容詞（賣光的）；sold-out show = 場場爆滿的演出；back-ordered = 斷貨/延遲交貨",
+     "ex": "The yoga pants have sold out in stores and are back-ordered online.",
+     "exzh": "瑜伽褲在商店都已經銷售一空，網路商店也斷貨中。",
+     "ex2": "Tickets for the premiere on Friday are completely sold out.",
+     "ex2zh": "週五首映會的門票已全數售罄。"
+    },
+    {
+     "w": "back order",
+     "pos": "n./v.",
+     "zh": "延期交貨訂單；斷貨訂單",
+     "syn2": "delayed order, outstanding order",
+     "note": "on back order = 斷貨中（需等候補貨）；back-ordered (adj.) = 斷貨的；the automaker has 10,000 back orders = 有1萬張待交貨訂單",
+     "ex": "The book I want to buy is currently back-ordered and won't be shipped for another two weeks.",
+     "exzh": "我想買的書目前斷貨中，兩週內不會發貨。",
+     "ex2": "The new gaming console has over 500,000 back orders due to high demand.",
+     "ex2zh": "由於需求量大，這款新遊戲機已有超過50萬張延期交貨訂單。"
+    },
+    {
+     "w": "gift-wrap",
+     "pos": "v.",
+     "zh": "包裝禮物",
+     "syn2": "wrap as a gift, package as a present",
+     "note": "gift-wrap an item = 包裝禮物；gift wrapping = 禮品包裝服務；Would you like it gift-wrapped? = 需要禮物包裝嗎？",
+     "ex": "Online retailers such as Amazon will gift-wrap items as requested.",
+     "exzh": "Amazon等網路零售商會根據要求包裝商品。",
+     "ex2": "Could you gift-wrap this watch? It's a birthday present for my mother.",
+     "ex2zh": "可以幫我把這個手錶禮物包裝嗎？這是我媽媽的生日禮物。"
+    },
+    {
+     "w": "on order",
+     "pos": "phr.",
+     "zh": "已經（向供應商）進貨中；訂購中",
+     "syn2": "on its way, ordered, incoming",
+     "note": "on order = 已下訂單但尚未到貨；on its way = 在途中；in stock = 有現貨；out of stock = 缺貨",
+     "ex": "The latest collection of sneakers is on order and is due to be in our stores next week.",
+     "exzh": "我們已進貨最新款球鞋系列，將於下週在我們的商店上架。",
+     "ex2": "The replacement parts are on order and should arrive within three business days.",
+     "ex2zh": "替換零件已在訂購中，應在三個工作天內到貨。"
+    }
+   ]
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "vq",
+   "prefix": "⑥ ",
+   "title": "高分字彙練習",
+   "qs": [
+    {
+     "q": "Because Thorton Industries had built a _______ reputation with its local customer base, it was easy for it to expand into adjacent markets.",
+     "o": [
+      "valid",
+      "qualified",
+      "comprehensive",
+      "solid"
+     ],
+     "a": 3,
+     "e": "(D) solid（穩固的；良好的）形容詞。a solid reputation = 良好穩固的聲譽，多益高頻搭配。(A) valid 有效的；(B) qualified 有資格的；(C) comprehensive 全面的，均不自然。",
+     "on": [
+      {
+       "word": "valid",
+       "zh": "有效的；合法的；站得住腳的",
+       "syn": "legitimate, authorized, acceptable",
+       "ex": "Your membership card is valid for one year from the date of issue."
+      },
+      {
+       "word": "qualified",
+       "zh": "有資格的；合格的",
+       "syn": "eligible, competent, certified",
+       "ex": "Only qualified technicians should attempt to repair this equipment."
+      },
+      {
+       "word": "comprehensive",
+       "zh": "全面的；綜合的；廣泛的",
+       "syn": "thorough, complete, extensive",
+       "ex": "The report provides a comprehensive analysis of market trends."
+      },
+      {
+       "word": "solid",
+       "zh": "穩固的；良好的；可靠的",
+       "syn": "strong, firm, reliable, established",
+       "ex": "She built a solid career in finance over twenty years."
+      }
+     ]
+    },
+    {
+     "q": "Verizon Logistics normally requires customers to pay a $10 delivery charge, but the company made a special _______ because of the delayed shipment.",
+     "o": [
+      "addition",
+      "exception",
+      "acknowledgement",
+      "distinction"
+     ],
+     "a": 1,
+     "e": "(B) exception（例外；特別待遇）名詞。make an exception = 破例，多益超高頻搭配。(A) addition 補充；(C) acknowledgement 確認/感謝；(D) distinction 區別/差異，均不符。",
+     "on": [
+      {
+       "word": "addition",
+       "zh": "加法；補充；增加",
+       "syn": "supplement, extra, increase",
+       "ex": "In addition to the base salary, employees receive quarterly bonuses."
+      },
+      {
+       "word": "exception",
+       "zh": "例外；除外情況",
+       "syn": "special case, exclusion",
+       "ex": "We rarely make exceptions, but given the circumstances, we will this time."
+      },
+      {
+       "word": "acknowledgement",
+       "zh": "確認收到；感謝；承認",
+       "syn": "confirmation, recognition, admission",
+       "ex": "Please send an acknowledgement when you receive this email."
+      },
+      {
+       "word": "distinction",
+       "zh": "區別；差異；卓越",
+       "syn": "difference, honor, excellence",
+       "ex": "There is an important distinction between these two approaches."
+      }
+     ]
+    },
+    {
+     "q": "Tour group participants are requested to arrive _______ for the excursion, or risk losing their seat to someone on the waiting list.",
+     "o": [
+      "late",
+      "punctually",
+      "accordingly",
+      "firmly"
+     ],
+     "a": 1,
+     "e": "(B) punctually（準時地）副詞。arrive punctually = 準時到達，語意最合（否則失去座位）。(A) late 晚（語意相反）；(C) accordingly 相應地；(D) firmly 堅定地，均不符。",
+     "on": [
+      {
+       "word": "late",
+       "zh": "遲的；晚的",
+       "syn": "delayed, tardy, overdue",
+       "ex": "The flight arrived late due to bad weather."
+      },
+      {
+       "word": "punctually",
+       "zh": "準時地；精確地",
+       "syn": "on time, promptly, without delay",
+       "ex": "Please arrive punctually, as the tour will begin exactly at 9 A.M."
+      },
+      {
+       "word": "accordingly",
+       "zh": "因此；相應地",
+       "syn": "therefore, consequently, as a result",
+       "ex": "Costs have increased; we have raised our prices accordingly."
+      },
+      {
+       "word": "firmly",
+       "zh": "堅定地；牢固地",
+       "syn": "resolutely, strongly, steadily",
+       "ex": "She firmly declined the offer without further explanation."
+      }
+     ]
+    },
+    {
+     "q": "The belongings of visitors to the factory will be _______ inspected when they leave in order to prevent theft of important information.",
+     "o": [
+      "precisely",
+      "thoroughly",
+      "cordially",
+      "subtly"
+     ],
+     "a": 1,
+     "e": "(B) thoroughly（徹底地；仔細地）副詞。thoroughly inspected = 徹底地檢查，語意最合（防止資訊外洩）。(A) precisely 精確地（程度副詞，不修飾 inspected）；(C) cordially 熱情地；(D) subtly 微妙地，均不符。",
+     "on": [
+      {
+       "word": "precisely",
+       "zh": "精確地；確切地",
+       "syn": "exactly, accurately, specifically",
+       "ex": "The instructions must be followed precisely."
+      },
+      {
+       "word": "thoroughly",
+       "zh": "徹底地；完全地；仔細地",
+       "syn": "completely, exhaustively, carefully",
+       "ex": "All applications will be thoroughly reviewed before a decision is made."
+      },
+      {
+       "word": "cordially",
+       "zh": "熱情地；誠摯地",
+       "syn": "warmly, sincerely, graciously",
+       "ex": "Guests were cordially welcomed at the entrance to the hall."
+      },
+      {
+       "word": "subtly",
+       "zh": "微妙地；隱約地",
+       "syn": "delicately, indirectly, imperceptibly",
+       "ex": "The design has been subtly updated to appeal to younger consumers."
+      }
+     ]
+    },
+    {
+     "q": "The increase _______ price of the bank stock is largely attributable to the strong recommendation of the leading securities house.",
+     "o": [
+      "by",
+      "for",
+      "in",
+      "with"
+     ],
+     "a": 2,
+     "e": "(C) in（在...方面）介詞。increase in price = 價格的增加，固定搭配。類似：increase/decrease/rise/fall + in + 名詞。(A) increase by = 增加了多少（幅度）；(B) for；(D) with，均不符此用法。",
+     "vn": [
+      {
+       "word": "increase in + N",
+       "note": "...方面的增加；increase/decrease/rise/fall in price/sales/demand = 價格/銷量/需求的增加/下降",
+       "ex": "There has been a significant increase in demand for electric vehicles."
+      },
+      {
+       "word": "attributable to",
+       "note": "歸因於；可歸咎於；= due to；largely/mainly attributable to = 主要歸因於",
+       "ex": "The success is largely attributable to the team's hard work."
+      }
+     ]
+    },
+    {
+     "q": "The president of the major publishing company _______ a statement that beginning next year, the company would enter the electronic book market.",
+     "o": [
+      "subscribed",
+      "retained",
+      "emphasized",
+      "issued"
+     ],
+     "a": 3,
+     "e": "(D) issued（發表；發出）動詞。issue a statement = 發表聲明，多益超高頻搭配。(A) subscribed 訂閱；(B) retained 保留；(C) emphasized 強調（不接 a statement），均不符。",
+     "on": [
+      {
+       "word": "subscribe",
+       "zh": "訂閱；認同（搭配 to）",
+       "syn": "sign up for, take out a subscription",
+       "ex": "I subscribe to three online news services."
+      },
+      {
+       "word": "retain",
+       "zh": "保留；維持；留住",
+       "syn": "keep, maintain, preserve",
+       "ex": "The company retained its top employees despite the economic downturn."
+      },
+      {
+       "word": "emphasize",
+       "zh": "強調；著重",
+       "syn": "stress, highlight, underline",
+       "ex": "The manager emphasized the importance of meeting the deadline."
+      },
+      {
+       "word": "issue",
+       "zh": "發行；發出；發表（聲明）",
+       "syn": "release, put out, make public",
+       "ex": "The government issued a statement clarifying its position on the matter."
+      }
+     ]
+    },
+    {
+     "q": "As a result of the extremely high _______ for BCom's computer console, retailers sold out their stock within 15 minutes on the day of its release.",
+     "o": [
+      "appraisal",
+      "desire",
+      "demand",
+      "promotion"
+     ],
+     "a": 2,
+     "e": "(C) demand（需求；需要量）名詞。high demand = 高需求量，商業英文核心詞。(A) appraisal 評估/估價；(B) desire 慾望（較個人化）；(D) promotion 促銷/升遷，均不如 demand 精確。",
+     "on": [
+      {
+       "word": "appraisal",
+       "zh": "評估；估價；績效考核",
+       "syn": "assessment, evaluation, valuation",
+       "ex": "Her annual appraisal highlighted her leadership skills."
+      },
+      {
+       "word": "desire",
+       "zh": "慾望；渴望；願望",
+       "syn": "wish, want, yearning",
+       "ex": "She expressed a strong desire to move into management."
+      },
+      {
+       "word": "demand",
+       "zh": "需求；需要量；要求",
+       "syn": "need, requirement, call for",
+       "ex": "There is a growing demand for sustainable packaging in the industry."
+      },
+      {
+       "word": "promotion",
+       "zh": "促銷；晉升；推廣",
+       "syn": "sale, advancement / marketing campaign",
+       "ex": "She earned a promotion after three years of outstanding performance."
+      }
+     ]
+    },
+    {
+     "q": "The automobile company decided to streamline the production line in order to increase the _______ of the plant.",
+     "o": [
+      "composition",
+      "harvest",
+      "produce",
+      "output"
+     ],
+     "a": 3,
+     "e": "(D) output（產量；輸出量）名詞。increase the output of the plant = 提高工廠的產量，多益工業/製造業高頻搭配。(A) composition 構成/作文；(B) harvest 收穫/農收；(C) produce 農產品（名詞），均不符工廠語境。",
+     "on": [
+      {
+       "word": "composition",
+       "zh": "構成；作文；成分",
+       "syn": "makeup, structure, essay",
+       "ex": "The composition of the board has changed significantly this year."
+      },
+      {
+       "word": "harvest",
+       "zh": "收穫；農收；成果",
+       "syn": "crop, yield, reap",
+       "ex": "The harvest was abundant due to the unusually warm spring."
+      },
+      {
+       "word": "produce",
+       "zh": "（n.）農產品 /（v.）生產；製造",
+       "syn": "agricultural products / manufacture, make",
+       "ex": "Fresh produce is delivered to the store every morning."
+      },
+      {
+       "word": "output",
+       "zh": "產量；輸出量；成果",
+       "syn": "production, yield, volume",
+       "ex": "The factory increased its daily output by 20% after upgrading the equipment."
+      }
+     ]
+    },
+    {
+     "q": "Paying into a private insurance retirement plan is _______ more rewarding than contributing the government pension plan.",
+     "o": [
+      "further",
+      "ever",
+      "much",
+      "like"
+     ],
+     "a": 2,
+     "e": "(C) much（...得多）副詞。much more rewarding = 有益得多，much 修飾比較級強調程度差異。(A) further 更遠地/進一步（不修飾 more rewarding）；(B) ever 曾經；(D) like 像，均不符。",
+     "vn": [
+      {
+       "word": "much + 比較級",
+       "note": "...得多；much better/more/faster/larger = 好得多/多得多/快得多/大得多；= far + 比較級",
+       "ex": "The new system is much more efficient than the old one."
+      }
+     ]
+    },
+    {
+     "q": "The author submitted the final draft of his novel before the deadline, _______ fulfilling the terms of the contract.",
+     "o": [
+      "nevertheless",
+      "constantly",
+      "thereby",
+      "adversely"
+     ],
+     "a": 2,
+     "e": "(C) thereby（因此；從而；藉此）副詞。submitted before deadline, thereby fulfilling = 在截止日前提交，從而履行了合約條款，因果關係。(A) nevertheless 儘管如此；(B) constantly 不斷地；(D) adversely 負面地，均不符。",
+     "on": [
+      {
+       "word": "nevertheless",
+       "zh": "儘管如此；然而",
+       "syn": "however, nonetheless, even so",
+       "ex": "The project was challenging. Nevertheless, the team delivered excellent results."
+      },
+      {
+       "word": "constantly",
+       "zh": "不斷地；持續地",
+       "syn": "continuously, always, perpetually",
+       "ex": "The market is constantly changing, so we must adapt quickly."
+      },
+      {
+       "word": "thereby",
+       "zh": "因此；從而；藉此",
+       "syn": "thus, as a result, consequently",
+       "ex": "She completed all requirements on time, thereby ensuring her graduation."
+      },
+      {
+       "word": "adversely",
+       "zh": "負面地；不利地",
+       "syn": "negatively, harmfully",
+       "ex": "The drought adversely affected crop yields across the region."
+      }
+     ]
+    },
+    {
+     "q": "After suffering six _______ quarters of declining sales, Coleman Textiles was able to turn itself around by releasing a new line of water-resistant fabrics.",
+     "o": [
+      "alternative",
+      "consecutive",
+      "mutual",
+      "tentative"
+     ],
+     "a": 1,
+     "e": "(B) consecutive（連續的；接連的）形容詞。six consecutive quarters = 連續六季，多益高頻搭配。(A) alternative 替代的；(C) mutual 相互的；(D) tentative 試驗性的/暫定的，均不符。",
+     "on": [
+      {
+       "word": "alternative",
+       "zh": "替代的；可選擇的 / 替代方案",
+       "syn": "other, substitute, different option",
+       "ex": "If the flight is cancelled, the airline will provide an alternative route."
+      },
+      {
+       "word": "consecutive",
+       "zh": "連續的；接連的",
+       "syn": "successive, sequential, in a row",
+       "ex": "The team won the championship for three consecutive years."
+      },
+      {
+       "word": "mutual",
+       "zh": "相互的；共同的",
+       "syn": "shared, common, reciprocal",
+       "ex": "The deal was signed to their mutual benefit."
+      },
+      {
+       "word": "tentative",
+       "zh": "試驗性的；暫定的；猶豫的",
+       "syn": "provisional, preliminary, uncertain",
+       "ex": "We have made a tentative booking, subject to confirmation."
+      }
+     ]
+    },
+    {
+     "q": "Although the company spokesperson admitted to being positive about the results of _______ trials, she said further tests would be needed.",
+     "o": [
+      "prominent",
+      "extensive",
+      "following",
+      "preliminary"
+     ],
+     "a": 3,
+     "e": "(D) preliminary（初步的；預備的）形容詞。preliminary trials = 初步試驗，語意最合（初步結果樂觀但仍需進一步測試）。(A) prominent 顯著的；(B) extensive 廣泛的（extensive trials 不自然）；(C) following 接下來的，均不符。",
+     "on": [
+      {
+       "word": "prominent",
+       "zh": "顯著的；重要的；傑出的",
+       "syn": "notable, distinguished, leading",
+       "ex": "She is a prominent figure in the field of biotechnology."
+      },
+      {
+       "word": "extensive",
+       "zh": "廣泛的；大量的；廣大的",
+       "syn": "broad, wide, large-scale",
+       "ex": "The project required extensive research before it could begin."
+      },
+      {
+       "word": "following",
+       "zh": "接下來的；下列的；跟隨",
+       "syn": "next, subsequent, ensuing",
+       "ex": "Please read the following instructions carefully."
+      },
+      {
+       "word": "preliminary",
+       "zh": "初步的；預備的；預賽的",
+       "syn": "initial, early-stage, preparatory",
+       "ex": "Preliminary results suggest the new drug is effective with minimal side effects."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "prefix": "⑦ ",
+   "title": "閱讀小考 Part 5",
+   "qs": [
+    {
+     "q": "The inspector noted that the library will need a new roof _______ the next five years.",
+     "o": [
+      "about",
+      "beneath",
+      "within",
+      "above"
+     ],
+     "a": 2,
+     "e": "(C) within（在...之內；不超過）介詞。within the next five years = 在接下來的五年內，多益高頻搭配。(A) about 大約（副詞）；(B) beneath 在...下方（位置）；(D) above 在...上方，均不符時間語境。",
+     "vn": [
+      {
+       "word": "within + 時間",
+       "note": "在...之內；within five years / within 24 hours / within budget",
+       "ex": "The repairs must be completed within the next six months."
+      }
+     ]
+    },
+    {
+     "q": "Veloque Ltd. has hired a communications specialist to _______ its social media content.",
+     "o": [
+      "expect",
+      "occupy",
+      "manage",
+      "pronounce"
+     ],
+     "a": 2,
+     "e": "(C) manage（管理；負責）動詞。manage social media content = 管理社群媒體內容，語意最合。(A) expect 期待；(B) occupy 佔據/使忙碌；(D) pronounce 發音/宣告，均不符。",
+     "on": [
+      {
+       "word": "expect",
+       "zh": "期待；預期；要求",
+       "syn": "anticipate, predict, require",
+       "ex": "We expect the project to be completed by the end of the month."
+      },
+      {
+       "word": "occupy",
+       "zh": "佔用；使忙碌；佔領",
+       "syn": "take up, fill, engage",
+       "ex": "The renovations occupied the entire third floor for two months."
+      },
+      {
+       "word": "manage",
+       "zh": "管理；負責；設法做到",
+       "syn": "oversee, handle, run, be in charge of",
+       "ex": "She manages a team of fifteen marketing professionals."
+      },
+      {
+       "word": "pronounce",
+       "zh": "發音；宣告；宣判",
+       "syn": "articulate, declare, proclaim",
+       "ex": "The judge pronounced a verdict of not guilty."
+      }
+     ]
+    },
+    {
+     "q": "A list of _______ for local entrepreneurs was recently published in Bergans Business Journal.",
+     "o": [
+      "resourcefully",
+      "resourceful",
+      "resourced",
+      "resources"
+     ],
+     "a": 3,
+     "e": "(D) resources（資源；資料；複數）名詞。a list of resources = 一份資源清單，語意最合。(A) resourcefully 足智多謀地（副詞）；(B) resourceful 足智多謀的（形容詞）；(C) resourced 無此字義，均不符。",
+     "vn": [
+      {
+       "word": "resources (n.)",
+       "note": "資源；資料；複數形；human resources = 人力資源；natural resources = 自然資源",
+       "ex": "The company has limited financial resources available for expansion."
+      },
+      {
+       "word": "resourceful (adj.)",
+       "note": "足智多謀的；善於利用資源的；resourcefulness (n.)",
+       "ex": "A resourceful manager can solve problems even with limited budgets."
+      }
+     ]
+    },
+    {
+     "q": "At Jespersen Tailors, measurements are taken twice to ensure _______ sizing.",
+     "o": [
+      "efficient",
+      "probable",
+      "remarkable",
+      "accurate"
+     ],
+     "a": 3,
+     "e": "(D) accurate（精確的；準確的）形容詞。accurate sizing = 精確的尺寸，語意最合（量兩次確保精確）。(A) efficient 有效率的；(B) probable 可能的；(C) remarkable 卓越的，均不如 accurate 精確。",
+     "on": [
+      {
+       "word": "efficient",
+       "zh": "有效率的；高效的",
+       "syn": "productive, streamlined, effective",
+       "ex": "The new software makes data entry much more efficient."
+      },
+      {
+       "word": "probable",
+       "zh": "可能的；大概的",
+       "syn": "likely, possible, expected",
+       "ex": "A probable cause of the decline is the shift in consumer preferences."
+      },
+      {
+       "word": "remarkable",
+       "zh": "卓越的；非凡的；值得注意的",
+       "syn": "extraordinary, outstanding, notable",
+       "ex": "She made remarkable progress in just six months."
+      },
+      {
+       "word": "accurate",
+       "zh": "精確的；準確的；正確的",
+       "syn": "precise, exact, correct",
+       "ex": "The weather forecast was remarkably accurate for the entire week."
+      }
+     ]
+    },
+    {
+     "q": "McLane-Winn is a major textile distributor with offices in more than thirty _______.",
+     "o": [
+      "situations",
+      "locations",
+      "connections",
+      "professions"
+     ],
+     "a": 1,
+     "e": "(B) locations（地點；據點；複數）名詞。offices in more than thirty locations = 在超過三十個地點設有辦公室，多益高頻搭配。(A) situations 情況；(C) connections 連接/人脈；(D) professions 職業，均不符。",
+     "vn": [
+      {
+       "word": "location (n.)",
+       "note": "地點；位置；分支機構；in over thirty locations = 在超過30個地點；on location = 在外景拍攝",
+       "ex": "The company has opened two new locations in Asia this year."
+      }
+     ]
+    },
+    {
+     "q": "Effective writers often _______ their sentence structure to maintain the reader's interest.",
+     "o": [
+      "were varied",
+      "varying",
+      "vary",
+      "to be varied"
+     ],
+     "a": 2,
+     "e": "(C) vary（使變化；改變）動詞原形。助動詞 often 後接動詞原形，主詞 writers 是複數，vary 為原形。(A) were varied 過去被動；(B) varying 現在分詞（缺助動詞）；(D) to be varied 不定詞被動，均不符。",
+     "vn": [
+      {
+       "word": "vary (v.)",
+       "note": "使變化；各不相同；vary one's sentence structure = 變化句子結構；varied (adj.) = 多樣的",
+       "ex": "Good speakers vary their tone and pace to keep the audience engaged."
+      }
+     ]
+    },
+    {
+     "q": "Octipro CEO Leora Han presented _______ of the retiring employees with a special gift.",
+     "o": [
+      "whatever",
+      "ours",
+      "this",
+      "each"
+     ],
+     "a": 3,
+     "e": "(D) each（每一個；各個）代名詞。presented each of the retiring employees = 向每位退休員工贈禮，each of + 複數名詞，固定搭配。(A) whatever 無論什麼；(B) ours 我們的；(C) this 這個（單數指示代名詞），均不符。",
+     "vn": [
+      {
+       "word": "each of + 複數名詞",
+       "note": "每一個...；each of the employees/participants/members；後接單數動詞",
+       "ex": "Each of the new employees was given a welcome kit on their first day."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "prefix": "⑧ ",
+   "title": "閱讀小考 Part 6",
+   "passageImg": "img/p6.jpg",
+   "nums": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "qs": [
+    {
+     "q": "The San Pedro Society of Photographic Artists invites you to its _______ retreat at Rio Bayas Conference Center.",
+     "o": [
+      "initial",
+      "monthly",
+      "early",
+      "annual"
+     ],
+     "a": 3,
+     "e": "(D) annual（年度的；每年的）形容詞。its annual retreat = 年度靜修活動，前文說 \"each year\"，呼應 annual。(A) initial 初步的；(B) monthly 每月的；(C) early 早期的，均不符。",
+     "vn": [
+      {
+       "word": "annual (adj.)",
+       "note": "年度的；每年的；annual meeting/report/retreat = 年會/年報/年度靜修；annually (adv.) = 每年",
+       "ex": "The annual shareholders meeting will be held in March."
+      }
+     ]
+    },
+    {
+     "q": "This event is an opportunity for serious photographers to meet and share _______ work.",
+     "o": [
+      "they",
+      "their",
+      "them",
+      "themselves"
+     ],
+     "a": 1,
+     "e": "(B) their（他們的）所有格代名詞。share their work = 分享他們的作品，需要所有格修飾 work。(A) they 主格；(C) them 受格；(D) themselves 反身代名詞，均不符。",
+     "vn": [
+      {
+       "word": "所有格代名詞 their",
+       "note": "their + 名詞 = 他們的...；they / their / them / themselves 四種形式",
+       "ex": "Each participant will share their portfolio during the session."
+      }
+     ]
+    },
+    {
+     "q": "_______ are asked to bring several prints or digital files of work to introduce at each of the sessions.",
+     "o": [
+      "Participants",
+      "Organizers",
+      "Candidates",
+      "Supervisors"
+     ],
+     "a": 0,
+     "e": "(A) Participants（參加者；與會者）名詞。前文說是攝影師的靜修活動，被要求帶作品來的當然是「參加者」。(B) Organizers 主辦單位；(C) Candidates 候選人；(D) Supervisors 監督者，均不符。",
+     "vn": [
+      {
+       "word": "participant (n.)",
+       "note": "參加者；與會者；= attendee；participate (v.) 參加；participation (n.) 參與",
+       "ex": "All participants are required to register online before the event."
+      }
+     ]
+    },
+    {
+     "q": "選擇最適合插入的句子（\"The cost of the retreat is $800 and includes room, meals, and gratuities. _______ .\"）",
+     "o": [
+      "The conference center hosts many exhibitions.",
+      "Nonmembers are asked to pay an additional $25 program fee.",
+      "The society accepts photo submission requests via e-mail only.",
+      "Most of our members prefer to use lightweight digital cameras."
+     ],
+     "a": 1,
+     "e": "(B) Nonmembers are asked to pay an additional $25 program fee.（非會員需額外支付25美元的計劃費用。）前句說費用是$800，(B) 補充說非會員需要多付$25，與費用說明的語境最連貫，提供完整的費用資訊。(A)(C)(D) 均與費用說明無關。",
+     "vn": [
+      {
+       "word": "nonmember (n.)",
+       "note": "非會員；non- 前綴 = 非...；nonmember fee = 非會員費",
+       "ex": "Nonmembers may attend the event for an additional entrance fee."
+      },
+      {
+       "word": "gratuity (n.)",
+       "note": "小費；感謝金；gratuities = 小費（複數）；= tip",
+       "ex": "The package price includes all taxes and gratuities."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

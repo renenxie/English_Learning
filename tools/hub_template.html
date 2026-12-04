@@ -230,7 +230,7 @@ document.addEventListener('keydown',function(e){if(!document.getElementById('rv'
 
 // ---------- TOEIC progress ----------
 var SECS=['p1','p2','p3','vocab','vq','p5','p6'];
-function wkProgress(w){if(!w.page)return null; var n=0; SECS.forEach(function(s){if(ls('toeic:'+w.id+':sec:'+s))n++}); return {done:n,total:w.sections}}
+function wkProgress(w){if(!w.page)return null; var S=w.secs||SECS, n=0; S.forEach(function(s){if(ls('toeic:'+w.id+':sec:'+s))n++}); return {done:n,total:S.length}}
 function renderToeic(){
   var ready=H.toeic.filter(function(w){return w.page}).length, fin=0;
   document.getElementById('toeic').innerHTML=H.toeic.map(function(w){

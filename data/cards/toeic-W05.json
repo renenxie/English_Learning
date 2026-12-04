@@ -1,0 +1,222 @@
+[
+{
+"id": "toeic:W05:allowance",
+"type": "word",
+"src": "多益 W05",
+"front": "allowance",
+"back": "n. 津貼；限額；零用錢｜subsidy, stipend, benefit",
+"ex": "The perks of the job include a company pension and a generous travel allowance.",
+"exzh": "這份工作的特殊待遇包括公司退休金計劃和豐厚的差旅補助。",
+"audio": "多益/W05/audio/6508daf87f38.mp3",
+"exAudio": "多益/W05/audio/26206cf1b897.mp3"
+},
+{
+"id": "toeic:W05:bonus",
+"type": "word",
+"src": "多益 W05",
+"front": "bonus",
+"back": "n. 獎金；紅利；額外好處｜incentive, reward, perk",
+"ex": "Annual compensation for our employees includes salary and bonus under our incentive plan.",
+"exzh": "我們的員工獲得的年度報酬包括工資以及按獎勵計劃發放的獎金。",
+"audio": "多益/W05/audio/78056ebb02cf.mp3",
+"exAudio": "多益/W05/audio/edcf01dd2083.mp3"
+},
+{
+"id": "toeic:W05:commission",
+"type": "word",
+"src": "多益 W05",
+"front": "commission",
+"back": "n. 佣金；委員會｜fee, cut, percentage / committee, board",
+"ex": "His base salary is low, but he gets a 20% commission on every machine he sells.",
+"exzh": "雖然他的底薪很低，但他每賣出一台機器就拿到20%的佣金。",
+"audio": "多益/W05/audio/2fbf858aea52.mp3",
+"exAudio": "多益/W05/audio/a3e4fe2dec47.mp3"
+},
+{
+"id": "toeic:W05:outing",
+"type": "word",
+"src": "多益 W05",
+"front": "outing",
+"back": "n. 短途旅遊；遠足；外出活動｜excursion, trip, day out",
+"ex": "We have no budget allowance for company outings this year.",
+"exzh": "我們今年沒有員工旅遊這項預算補助。",
+"audio": "多益/W05/audio/a16128d35e11.mp3",
+"exAudio": "多益/W05/audio/d1c1dab8359f.mp3"
+},
+{
+"id": "toeic:W05:commensurate",
+"type": "word",
+"src": "多益 W05",
+"front": "commensurate",
+"back": "adj. 成比例的；相稱的（搭配 with）｜proportional, in line with, commensurate with",
+"ex": "Generally, the first year's salary is commensurate with experience and education level.",
+"exzh": "一般來說，第一年的薪水與經驗和教育水平相稱。",
+"audio": "多益/W05/audio/436eb52a5252.mp3",
+"exAudio": "多益/W05/audio/e395395e0139.mp3"
+},
+{
+"id": "toeic:W05:company retreat",
+"type": "word",
+"src": "多益 W05",
+"front": "company retreat",
+"back": "n. 教育訓練之旅；員工靜修活動｜team-building trip, offsite, corporate retreat",
+"ex": "Taking employees to a company retreat is a good way to get them out of the office.",
+"exzh": "帶員工參加教育訓練之旅是讓他們離開辦公室並擺脫工作壓力的好方法。",
+"audio": "多益/W05/audio/abdf33abc22d.mp3",
+"exAudio": "多益/W05/audio/054276791ed2.mp3"
+},
+{
+"id": "toeic:W05:compensation",
+"type": "word",
+"src": "多益 W05",
+"front": "compensation",
+"back": "n. 報酬（薪資+福利總和）；賠償金｜remuneration, pay, salary and benefits / damages",
+"ex": "Annual compensation for our employees includes salary and bonus under our incentive plan.",
+"exzh": "我們的員工獲得的年度報酬包括工資以及按獎勵計劃發放的獎金。",
+"audio": "多益/W05/audio/0afc2f168dd6.mp3",
+"exAudio": "多益/W05/audio/edcf01dd2083.mp3"
+},
+{
+"id": "toeic:W05:onboarding",
+"type": "word",
+"src": "多益 W05",
+"front": "onboarding",
+"back": "n. （新雇員）入職培訓期｜induction, orientation, training period",
+"ex": "Companies usually put new hires through onboarding until they become familiar with their job duties.",
+"exzh": "公司通常讓新員工完成入職培訓，直到他們熟悉自己的工作職責。",
+"audio": "多益/W05/audio/5dac94ca6635.mp3",
+"exAudio": "多益/W05/audio/2853d41eb78f.mp3"
+},
+{
+"id": "toeic:W05:orientation",
+"type": "word",
+"src": "多益 W05",
+"front": "orientation",
+"back": "n. 新進員工導覽會；新生迎新；定位；取向｜induction, introduction, welcome session",
+"ex": "New employee orientation often includes an introduction to each department in the company.",
+"exzh": "新員工入職培訓通常包括對公司每個部門的介紹。",
+"audio": "多益/W05/audio/da1639422ad8.mp3",
+"exAudio": "多益/W05/audio/4cc6315096a3.mp3"
+},
+{
+"id": "toeic:W05:probation",
+"type": "word",
+"src": "多益 W05",
+"front": "probation",
+"back": "n. 試用期｜trial period, probationary period",
+"ex": "Once your probation period is successfully completed, you will be offered a full-time position.",
+"exzh": "一旦您通過試用期，您將獲得一個全職的職位。",
+"audio": "多益/W05/audio/a24a20e90a93.mp3",
+"exAudio": "多益/W05/audio/22edfce65af5.mp3"
+},
+{
+"id": "toeic:W05:remuneration",
+"type": "word",
+"src": "多益 W05",
+"front": "remuneration",
+"back": "n. 工作或服務的報酬（較正式）｜payment, pay, compensation, salary",
+"ex": "Consultants are paid good remuneration generally.",
+"exzh": "顧問通常獲得豐厚的報酬。",
+"audio": "多益/W05/audio/93d507b76c66.mp3",
+"exAudio": "多益/W05/audio/28c408d7b507.mp3"
+},
+{
+"id": "toeic:W05:break up",
+"type": "word",
+"src": "多益 W05",
+"front": "break up",
+"back": "v. phr. （電話）聲音斷斷續續；聽不清楚｜cut out, lose signal",
+"ex": "Sorry, you are breaking up. Could you call me back?",
+"exzh": "抱歉，您的聲音斷斷續續的。您能再打給我嗎？",
+"audio": "多益/W05/audio/bff2be322104.mp3",
+"exAudio": "多益/W05/audio/fe71bf71427a.mp3"
+},
+{
+"id": "toeic:W05:call sb back",
+"type": "word",
+"src": "多益 W05",
+"front": "call sb back",
+"back": "v. phr. 回電；回撥｜return a call, get back to sb",
+"ex": "Hello, I am returning your call, which came in while I was out.",
+"exzh": "您好，剛才我不在的時候您打來，我現在回電給您。",
+"audio": "多益/W05/audio/0f12a5a3477a.mp3",
+"exAudio": "多益/W05/audio/534d4b5a426f.mp3"
+},
+{
+"id": "toeic:W05:cut off",
+"type": "word",
+"src": "多益 W05",
+"front": "cut off",
+"back": "v. phr. （電話）斷線；切斷（服務）｜disconnect, lose the connection",
+"ex": "If you don't pay your mobile phone bill, your mobile service provider could cut your phone off.",
+"exzh": "如果你不付手機帳單，你的通訊服務業者可能會切斷你的電話。",
+"audio": "多益/W05/audio/cc64e77e65d2.mp3",
+"exAudio": "多益/W05/audio/d264052783eb.mp3"
+},
+{
+"id": "toeic:W05:on another line",
+"type": "word",
+"src": "多益 W05",
+"front": "on another line",
+"back": "phr. 在講另一通電話｜on the other line, taking another call",
+"ex": "I'm sorry. Mr. White is on another line at the moment. Can you call back later?",
+"exzh": "抱歉，White先生在講另一通電話。您可以晚點再打來嗎？",
+"audio": "多益/W05/audio/dcc51c820770.mp3",
+"exAudio": "多益/W05/audio/41f24d6e6685.mp3"
+},
+{
+"id": "toeic:W05:put sb on hold",
+"type": "word",
+"src": "多益 W05",
+"front": "put sb on hold",
+"back": "v. phr. 讓某人在（電話）線上稍等｜ask to hold, keep waiting",
+"ex": "May I put you on hold for a moment? I will be back in a minute.",
+"exzh": "我可以讓你稍等片刻嗎？我會在一分鐘內回來。",
+"audio": "多益/W05/audio/f9e0af539a8c.mp3",
+"exAudio": "多益/W05/audio/9975cbc11c93.mp3"
+},
+{
+"id": "toeic:W05:put sb through",
+"type": "word",
+"src": "多益 W05",
+"front": "put sb through",
+"back": "v. phr. （電話）轉接；使某人經歷不愉快｜transfer, connect, redirect",
+"ex": "Could you put me through to the Accounting Department, please?",
+"exzh": "可以幫我轉接到會計部門嗎？",
+"audio": "多益/W05/audio/9a71177cdf98.mp3",
+"exAudio": "多益/W05/audio/62f9e0de1a74.mp3"
+},
+{
+"id": "toeic:W05:take a message",
+"type": "word",
+"src": "多益 W05",
+"front": "take a message",
+"back": "v. phr. 留訊息；記下留言｜leave a message, record a message",
+"ex": "Ava is not at the office right now. May I take a message for you?",
+"exzh": "Ava現在不在辦公室。您要留言給她嗎？",
+"audio": "多益/W05/audio/11e665321ebe.mp3",
+"exAudio": "多益/W05/audio/3ae240a76b2c.mp3"
+},
+{
+"id": "toeic:W05:take the call",
+"type": "word",
+"src": "多益 W05",
+"front": "take the call",
+"back": "v. phr. 接電話｜pick up, answer the phone",
+"ex": "Please hold. Someone will take your call shortly.",
+"exzh": "請稍候。即將有人接聽您的來電。",
+"audio": "多益/W05/audio/a24b4c5b099d.mp3",
+"exAudio": "多益/W05/audio/e2cd563b536d.mp3"
+},
+{
+"id": "toeic:W05:dial",
+"type": "word",
+"src": "多益 W05",
+"front": "dial",
+"back": "v./n. （v.）撥號 /（n.）旋鈕；錶盤；儀表板｜call, phone / knob, face",
+"ex": "Please dial 0 to speak to a customer service representative.",
+"exzh": "請撥0以聯繫客服代表。",
+"audio": "多益/W05/audio/6de514dbc026.mp3",
+"exAudio": "多益/W05/audio/bfa29ac63981.mp3"
+}
+]

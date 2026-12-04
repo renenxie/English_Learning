@@ -1,0 +1,211 @@
+[
+{
+"id": "toeic:W02:between jobs",
+"type": "word",
+"src": "多益 W02",
+"front": "between jobs",
+"back": "phr. 待業中｜unemployed, out of work, job hunting",
+"ex": "Many recent college graduates are essentially between jobs.",
+"exzh": "許多剛畢業的大學生可以說是在待業中。",
+"audio": "多益/W02/audio/2b144e200858.mp3",
+"exAudio": "多益/W02/audio/1502d42d23e9.mp3"
+},
+{
+"id": "toeic:W02:jobless",
+"type": "word",
+"src": "多益 W02",
+"front": "jobless",
+"back": "adj. 失業的；沒有工作的｜unemployed, out of work",
+"ex": "The economic downturn has left many people jobless.",
+"exzh": "經濟衰退導致許多人失業。",
+"audio": "多益/W02/audio/f1481466f2d6.mp3",
+"exAudio": "多益/W02/audio/64d13735b160.mp3"
+},
+{
+"id": "toeic:W02:lay off",
+"type": "word",
+"src": "多益 W02",
+"front": "lay off",
+"back": "v. phr. 解雇；裁員（因公司因素）｜cut jobs, let go, downsize",
+"ex": "The company will probably begin to lay off some workers this year.",
+"exzh": "公司今年可能會開始裁員。",
+"audio": "多益/W02/audio/5d27f539a2a8.mp3",
+"exAudio": "多益/W02/audio/ceec55e0e718.mp3"
+},
+{
+"id": "toeic:W02:out of work",
+"type": "word",
+"src": "多益 W02",
+"front": "out of work",
+"back": "phr. 失業；沒有工作｜unemployed, jobless, between jobs",
+"ex": "Many people are struggling to find jobs because they are out of work.",
+"exzh": "許多人因失業而努力找工作。",
+"audio": "多益/W02/audio/c3c2d8a855e4.mp3",
+"exAudio": "多益/W02/audio/c8e6fda83b91.mp3"
+},
+{
+"id": "toeic:W02:unemployed / unemployment",
+"type": "word",
+"src": "多益 W02",
+"front": "unemployed / unemployment",
+"back": "adj. / n. 失業的 / 失業（率）｜jobless, out of work ↔ employed",
+"ex": "The Ministry of Labor is providing subsidies to foreigners who are unemployed.",
+"exzh": "勞工部正在向失業的外國人提供補貼。",
+"audio": "多益/W02/audio/41b59dd25f1c.mp3",
+"exAudio": "多益/W02/audio/72f6413edb22.mp3"
+},
+{
+"id": "toeic:W02:workforce",
+"type": "word",
+"src": "多益 W02",
+"front": "workforce",
+"back": "n. 勞動力；勞動人口；員工（集合）｜labor force, staff, employees, manpower",
+"ex": "Much of the workforce in the banking sector is/are affected by the new legislation.",
+"exzh": "在銀行部門工作的大多數勞工都被新的立法所影響。",
+"audio": "多益/W02/audio/4a2125c5934e.mp3",
+"exAudio": "多益/W02/audio/77c92042e2fb.mp3"
+},
+{
+"id": "toeic:W02:ax jobs",
+"type": "word",
+"src": "多益 W02",
+"front": "ax jobs",
+"back": "v. 裁員；削減職位｜cut jobs, shed jobs, slash jobs",
+"ex": "The company will ax about 1,600 jobs across the country to slash costs.",
+"exzh": "該公司將在全國裁員約1,600名員工以削減成本。",
+"audio": "多益/W02/audio/c319cf6de777.mp3",
+"exAudio": "多益/W02/audio/fb1425219d61.mp3"
+},
+{
+"id": "toeic:W02:be made redundant",
+"type": "word",
+"src": "多益 W02",
+"front": "be made redundant",
+"back": "v. phr. 被裁員；被解雇（因職位取消）｜be let go, be laid off ↔ be sacked（因犯錯）",
+"ex": "Stacy's husband was made redundant last year and now works part-time as an Uber driver.",
+"exzh": "Stacy的先生去年被裁員，現在兼差當Uber司機。",
+"audio": "多益/W02/audio/47aa2503b238.mp3",
+"exAudio": "多益/W02/audio/bc86f05d18fb.mp3"
+},
+{
+"id": "toeic:W02:downsize",
+"type": "word",
+"src": "多益 W02",
+"front": "downsize",
+"back": "v. 縮編人員；精簡規模｜cut back, reduce staff, restructure",
+"ex": "The plight of the economy is forcing businesses to downsize.",
+"exzh": "經濟困境迫使企業縮編人員。",
+"audio": "多益/W02/audio/b37bc3910d3d.mp3",
+"exAudio": "多益/W02/audio/3b06b45973f6.mp3"
+},
+{
+"id": "toeic:W02:notice",
+"type": "word",
+"src": "多益 W02",
+"front": "notice",
+"back": "n. 通知；預告；離職通知｜advance warning, notification",
+"ex": "Providing two weeks' notice is customary and maintains positive professional relationships.",
+"exzh": "提前兩週通知是慣例，也是維持良好職業關係的方式。",
+"audio": "多益/W02/audio/efd2af60c850.mp3",
+"exAudio": "多益/W02/audio/1f5703bb0cee.mp3"
+},
+{
+"id": "toeic:W02:hand in notice / resignation",
+"type": "word",
+"src": "多益 W02",
+"front": "hand in notice / resignation",
+"back": "v. phr. 遞出辭呈｜submit resignation, resign, quit",
+"ex": "He decided to hand in his resignation after fifteen years with the company.",
+"exzh": "他決定在公司工作十五年後遞出辭呈。",
+"audio": "多益/W02/audio/a8ded8c3b25a.mp3",
+"exAudio": "多益/W02/audio/1480095f2c46.mp3"
+},
+{
+"id": "toeic:W02:resign",
+"type": "word",
+"src": "多益 W02",
+"front": "resign",
+"back": "v. 辭職；辭去｜quit, step down, leave",
+"ex": "He resigned from the company in order to take a more challenging job.",
+"exzh": "他從公司辭職，以便從事更具挑戰性的工作。",
+"audio": "多益/W02/audio/f2b4898ef404.mp3",
+"exAudio": "多益/W02/audio/54f1605591b2.mp3"
+},
+{
+"id": "toeic:W02:retire",
+"type": "word",
+"src": "多益 W02",
+"front": "retire",
+"back": "v. 退休；退役｜step down, leave the workforce",
+"ex": "FIRE stands for financial independence, retire early — a movement encouraging people to invest toward early retirement.",
+"exzh": "FIRE代表財務獨立、提早退休，是一項鼓勵人們投資以提前退休的運動。",
+"audio": "多益/W02/audio/c2868173d237.mp3",
+"exAudio": "多益/W02/audio/2ae4d5888d2e.mp3"
+},
+{
+"id": "toeic:W02:appoint",
+"type": "word",
+"src": "多益 W02",
+"front": "appoint",
+"back": "v. 任命；委派｜designate, assign, nominate",
+"ex": "A commission has just been appointed to investigate fraud claims.",
+"exzh": "剛剛任命了一個委員會來調查欺詐索賠。",
+"audio": "多益/W02/audio/7d8e1de4afe4.mp3",
+"exAudio": "多益/W02/audio/dcaac5a93008.mp3"
+},
+{
+"id": "toeic:W02:pension",
+"type": "word",
+"src": "多益 W02",
+"front": "pension",
+"back": "n. 退休金；養老金｜retirement fund, annuity",
+"ex": "He won't be able to draw his pension until he's 65.",
+"exzh": "在他65歲之前，他將無法提取退休金。",
+"audio": "多益/W02/audio/a37c4e010f74.mp3",
+"exAudio": "多益/W02/audio/647ad4b80d21.mp3"
+},
+{
+"id": "toeic:W02:relocate",
+"type": "word",
+"src": "多益 W02",
+"front": "relocate",
+"back": "v. 搬遷；調派（至另一地）｜move, transfer, redeploy",
+"ex": "The couple relocated to Florida after retirement.",
+"exzh": "這對夫婦退休後搬到了佛羅里達。",
+"audio": "多益/W02/audio/39df1c41c2a1.mp3",
+"exAudio": "多益/W02/audio/1230b0935c8f.mp3"
+},
+{
+"id": "toeic:W02:seniority",
+"type": "word",
+"src": "多益 W02",
+"front": "seniority",
+"back": "n. 資歷；年資｜years of service, tenure, experience",
+"ex": "In future, promotion will be based on merit not seniority.",
+"exzh": "以後晉升要看業績而非資歷。",
+"audio": "多益/W02/audio/27baef80c729.mp3",
+"exAudio": "多益/W02/audio/da5771b7b67d.mp3"
+},
+{
+"id": "toeic:W02:severance (pay)",
+"type": "word",
+"src": "多益 W02",
+"front": "severance (pay)",
+"back": "n. 遣散費；資遣費｜redundancy pay, termination pay",
+"ex": "The management offered employees one week's severance pay for each six months they worked.",
+"exzh": "資方向雇員提供遣散費，標準是每六個月工齡可獲得一星期工資。",
+"audio": "多益/W02/audio/2e42549ddecd.mp3",
+"exAudio": "多益/W02/audio/5953bcee8b46.mp3"
+},
+{
+"id": "toeic:W02:step down / step aside",
+"type": "word",
+"src": "多益 W02",
+"front": "step down / step aside",
+"back": "v. phr. 退位；讓位；辭去職務｜resign, retire, abdicate",
+"ex": "He is unwilling to step aside in favor of a younger person.",
+"exzh": "他不願意讓位給一個比他年輕的人。",
+"audio": "多益/W02/audio/fb1182098c05.mp3",
+"exAudio": "多益/W02/audio/ba2e6ebbc408.mp3"
+}
+]

@@ -1,0 +1,2446 @@
+{
+ "week": 3,
+ "id": "W03",
+ "title": "文法字彙破解：詞性、介系詞、假設語氣 ＋ 班表與招募",
+ "course": "新多益實力衝刺 New TOEIC Test: Advanced Course（Len Wang）",
+ "pages": "戴爾英文(w1-w12).pdf 第 37–69 頁",
+ "sections": [
+  {
+   "id": "u1",
+   "title": "① 詞性題",
+   "intro": "<p>詞性題先看空格在句子裡的位置：冠詞／所有格後面、介系詞後面要名詞；be 動詞後面多半是形容詞；修飾動詞、形容詞、整句要副詞。<b>但有些字尾看起來像形容詞，其實是名詞</b>，是多益愛考的陷阱。</p>",
+   "blocks": [
+    {
+     "h": "例題",
+     "type": "mc",
+     "qs": [
+      {
+       "stem": "As part of the benefits package, Omega Bank offers special interest rates to its ________.",
+       "o": [
+        "personnel",
+        "personal",
+        "personality",
+        "personate"
+       ],
+       "a": 0,
+       "e": "所有格 its 後面要名詞，而且要指「員工」：personnel（全體員工、人事）。(B) personal 是形容詞「個人的」，字形很像，是最常見的陷阱；(C) personality 個性；(D) personate 動詞「扮演」。講義沒有標這題的答案，依文法判斷。",
+       "vn": [
+        {
+         "word": "benefits package",
+         "note": "福利方案（保險、休假、退休金等的總稱）",
+         "ex": "The company offers a competitive salary and benefits package."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "策略 (1) -ing：動名詞當名詞用",
+     "type": "list",
+     "items": [
+      {
+       "en": "The government is planning drastic cuts in public spending.",
+       "hl": "spending",
+       "zh": "spending 支出（名詞）"
+      },
+      {
+       "en": "More funding is required to launch the sales campaign effectively.",
+       "hl": "funding",
+       "zh": "funding 資金（名詞）"
+      }
+     ]
+    },
+    {
+     "h": "策略 (2) -ive：看起來像形容詞，其實是名詞",
+     "type": "list",
+     "items": [
+      {
+       "en": "Who should we ask to take the initiative in carrying out the plan?",
+       "hl": "initiative",
+       "zh": "initiative 主動權；新計畫"
+      },
+      {
+       "en": "Our objective is to increase sales by 15%.",
+       "hl": "objective",
+       "zh": "objective 目標"
+      },
+      {
+       "en": "There is no alternative but to lower labor costs.",
+       "hl": "alternative",
+       "zh": "alternative 替代方案"
+      }
+     ]
+    },
+    {
+     "h": "策略 (3) -al：看起來像形容詞，其實是名詞",
+     "type": "list",
+     "items": [
+      {
+       "en": "Since you seem stressed out, you should consult with a professional.",
+       "hl": "professional",
+       "zh": "professional 專業人士"
+      },
+      {
+       "en": "The training is aimed at maximizing each employee's potential.",
+       "hl": "potential",
+       "zh": "potential 潛力"
+      }
+     ]
+    },
+    {
+     "h": "與人有關的字尾",
+     "type": "table",
+     "head": [
+      "字尾",
+      "意義",
+      "例字"
+     ],
+     "rows": [
+      [
+       "-er/-or",
+       "從事...的人、印表機等物品",
+       "singer 歌手 / printer 印表機 / director 導演"
+      ],
+      [
+       "-an/-ian",
+       "同類或同族群的人",
+       "American 美國人 / custodian 管理人"
+      ],
+      [
+       "-ant/-ent",
+       "從事...的人",
+       "assistant 助理 / accountant 會計師 / president 總統"
+      ],
+      [
+       "-ate",
+       "執行職務的人",
+       "delegate 代表 / candidate 候選人 / graduate 畢業生"
+      ],
+      [
+       "-ee",
+       "被...的人",
+       "employee 受雇者 / trainee 受訓者"
+      ],
+      [
+       "-eer",
+       "從事...的人",
+       "volunteer 志工 / auctioneer 拍賣商"
+      ],
+      [
+       "-ist",
+       "從事職業/研究的人",
+       "artist 藝術家 / dentist 牙醫"
+      ],
+      [
+       "-ician",
+       "精通...的高手",
+       "musician 音樂家 / technician 技術人員"
+      ]
+     ]
+    },
+    {
+     "h": "名詞字尾",
+     "type": "table",
+     "head": [
+      "字尾",
+      "意義",
+      "例字"
+     ],
+     "rows": [
+      [
+       "-al",
+       "狀態、行為、動作",
+       "arrival 到達 / proposal 提案 / appraisal 評估"
+      ],
+      [
+       "-ance/-ence",
+       "狀態、性質",
+       "attendance 出席 / difference 不同處"
+      ],
+      [
+       "-ment",
+       "行為的過程或結果",
+       "development 發展 / movement 運動 / government 政府"
+      ],
+      [
+       "-ness",
+       "性質、情況（抽象）",
+       "kindness 仁慈 / happiness 快樂 / business 生意"
+      ],
+      [
+       "-tion/-sion",
+       "行為的過程或結果",
+       "competition 比賽 / attention 注意 / expansion 擴張"
+      ],
+      [
+       "-ship",
+       "身分、關係",
+       "membership 會員 / leadership 領導地位 / scholarship 獎學金"
+      ],
+      [
+       "-ity/-ty",
+       "狀態、性質",
+       "curiosity 好奇心 / identity 身分"
+      ],
+      [
+       "-ism",
+       "主義、行為",
+       "terrorism 恐怖主義 / journalism 新聞業"
+      ],
+      [
+       "-ure/-ture",
+       "行為的狀態或結果",
+       "failure 失敗 / pressure 壓力 / mixture 混合"
+      ]
+     ]
+    },
+    {
+     "h": "動詞字尾",
+     "type": "table",
+     "head": [
+      "字尾",
+      "意義",
+      "例字"
+     ],
+     "rows": [
+      [
+       "-ate",
+       "使變成",
+       "evaluate 評估 / elevate 使上升"
+      ],
+      [
+       "-en",
+       "使變成",
+       "shorten 使變短 / widen 使變寬 / enlighten 啟蒙"
+      ],
+      [
+       "-ify/-fy",
+       "使...化",
+       "satisfy 使滿足 / simplify 簡化"
+      ],
+      [
+       "-ize/-ise",
+       "使成為、...化",
+       "organize 規劃 / memorize 記住 / advertise 做廣告"
+      ]
+     ]
+    },
+    {
+     "h": "形容詞字尾",
+     "type": "table",
+     "head": [
+      "字尾",
+      "意義",
+      "例字"
+     ],
+     "rows": [
+      [
+       "-able/-ible",
+       "能夠...的",
+       "suitable 適合的 / flexible 彈性的 / possible 可能的"
+      ],
+      [
+       "-al",
+       "關於...的",
+       "natural 自然的 / personal 個人的 / emotional 情感的"
+      ],
+      [
+       "-ful",
+       "充滿...的",
+       "useful 有用的 / helpful 有幫助的 / beautiful 漂亮的"
+      ],
+      [
+       "-less",
+       "沒有...的",
+       "useless 無用的 / helpless 無助的 / homeless 無家的"
+      ],
+      [
+       "-ive",
+       "有...性質的",
+       "impressive 令人印象深刻的 / active 主動的"
+      ],
+      [
+       "-ous",
+       "充滿...的",
+       "curious 好奇的 / famous 有名的"
+      ],
+      [
+       "-ic/-ical",
+       "屬於...的",
+       "basic 基本的 / historical 歷史的 / economical 節省的"
+      ],
+      [
+       "-ary",
+       "關於...的",
+       "imaginary 虛構的 / contrary 相反的"
+      ]
+     ]
+    },
+    {
+     "h": "加強練習（25 題）",
+     "type": "mc",
+     "note": "答案依講義「詞性問題練習解答」。第 20 題舊筆記原本寫 (C)，已依講義改為 (B) 並重寫解析。",
+     "qs": [
+      {
+       "stem": "Residents were concerned about increased traffic and _______ so, considering the size of the housing project approved for their suburb.",
+       "o": [
+        "understood",
+        "understandable",
+        "understandably",
+        "understanding"
+       ],
+       "a": 2,
+       "e": "(C) understandably（可以理解地）副詞。空格修飾形容詞 so（如此），需要副詞。understandably so = 這樣做是可以理解的，固定搭配。(A) 動詞；(B)(D) 形容詞/名詞，均不符。",
+       "vn": [
+        {
+         "word": "understandably (adv.)",
+         "note": "可以理解地；情有可原地；understandable (adj.) 可以理解的",
+         "ex": "She was understandably upset about the sudden cancellation."
+        }
+       ]
+      },
+      {
+       "stem": "Any information about the impending merger with Sakura First Bank should be kept strictly _______.",
+       "o": [
+        "confide",
+        "confides",
+        "confidential",
+        "confidentially"
+       ],
+       "a": 2,
+       "e": "(C) confidential（機密的）形容詞。kept + 形容詞作受詞補語：be kept confidential = 保持機密。(A)(B) 動詞；(D) confidentially 副詞，不作受詞補語。",
+       "vn": [
+        {
+         "word": "confidential (adj.)",
+         "note": "機密的；保密的；名詞：confidentiality；副詞：confidentially",
+         "ex": "All client information must be kept strictly confidential."
+        }
+       ]
+      },
+      {
+       "stem": "The Archeological Museum of New York is an inexpensive attraction that is not listed in major guidebooks but well _______ a visit.",
+       "o": [
+        "worth",
+        "worthy",
+        "worthwhile",
+        "worthless"
+       ],
+       "a": 0,
+       "e": "(A) worth（值得）介詞/形容詞。固定搭配：be worth + N/V-ing。well worth a visit = 非常值得一遊。(B) worthy of；(C) worthwhile = 值得的（形容詞，不接名詞）；(D) worthless 無價值的。",
+       "vn": [
+        {
+         "word": "worth (prep.)",
+         "note": "值得；be worth + N/V-ing；well worth it = 非常值得",
+         "ex": "The exhibition is well worth a visit."
+        },
+        {
+         "word": "worthy (adj.)",
+         "note": "worthy of + N = 值得...的；worthy cause 值得支持的事業",
+         "ex": "This project is worthy of serious consideration."
+        }
+       ]
+      },
+      {
+       "stem": "_______ the most important invention of the last 60 years, computers are used in almost every aspect of our lives.",
+       "o": [
+        "Argue",
+        "Arguing",
+        "Arguably",
+        "Argument"
+       ],
+       "a": 2,
+       "e": "(C) arguably（可以說是；可以論證地）副詞。修飾整個句子，表示「可以說是...」，是多益高頻副詞。(A) 動詞；(B) 分詞，但此處語意不對；(D) 名詞，不能放在此位置。",
+       "vn": [
+        {
+         "word": "arguably (adv.)",
+         "note": "可以說是；可以論證地；表示「雖有爭議，但可論證的」",
+         "ex": "She is arguably the most talented athlete of her generation."
+        }
+       ]
+      },
+      {
+       "stem": "_______ with this letter is a survey, which should be returned using the self-addressed envelope also supplied.",
+       "o": [
+        "Enclosed",
+        "Enclose",
+        "Enclosing",
+        "Enclosure"
+       ],
+       "a": 0,
+       "e": "(A) Enclosed（附上的）過去分詞。句型：Enclosed with this letter is a survey = 隨函附上的是一份問卷。倒裝句，分詞作主語補語。(B) 原形；(C) 現在分詞（主動，語意不符）；(D) 名詞。",
+       "vn": [
+        {
+         "word": "enclose (v.)",
+         "note": "附上；隨函附寄；enclosed (adj.) 附上的；enclosure (n.) 附件",
+         "ex": "Please find the completed form enclosed with this letter."
+        }
+       ]
+      },
+      {
+       "stem": "The Green Scholars Program offers students who have a _______ interest in environmental issues an opportunity to attend the Oslo Green Forum.",
+       "o": [
+        "demonstrate",
+        "demonstrated",
+        "demonstrating",
+        "demonstration"
+       ],
+       "a": 1,
+       "e": "(B) demonstrated（已被證明的）過去分詞作形容詞。a demonstrated interest = 有憑有據的興趣/已展現的興趣。(A) 動詞原形；(C) 現在分詞；(D) 名詞，均不能修飾名詞 interest。",
+       "vn": [
+        {
+         "word": "demonstrated (adj.)",
+         "note": "已被證明的；有憑有據的；demonstrate (v.) 展示；證明",
+         "ex": "The candidate has a demonstrated ability to lead large teams."
+        }
+       ]
+      },
+      {
+       "stem": "The ideal candidate for the position will require at least 10 years of work experience in human resources at a _______ level.",
+       "o": [
+        "manage",
+        "manageable",
+        "manageably",
+        "managerial"
+       ],
+       "a": 3,
+       "e": "(D) managerial（管理的；經營的）形容詞。at a managerial level = 在管理階層，修飾名詞 level。(A) 動詞；(B) manageable = 可管理的（語意不符）；(C) 副詞。",
+       "vn": [
+        {
+         "word": "managerial (adj.)",
+         "note": "管理的；經營的；managerial skills = 管理技能；managerial level = 管理階層",
+         "ex": "She was promoted to a managerial position after five years."
+        }
+       ]
+      },
+      {
+       "stem": "To ventilate your home during the summer, windows and internal doors should be left _______ overnight in a secure manner.",
+       "o": [
+        "open",
+        "opening",
+        "opener",
+        "opens"
+       ],
+       "a": 0,
+       "e": "(A) open（開著的）形容詞。be left + 形容詞 = 保持...的狀態。leave sth open = 讓某物保持開著。(B) 分詞；(C) 名詞；(D) 動詞，均不作受詞補語形容詞。",
+       "vn": [
+        {
+         "word": "leave + O + adj.",
+         "note": "使某物保持某狀態；leave the door open / leave the lights on / leave sb waiting",
+         "ex": "Please leave the window open for ventilation."
+        }
+       ]
+      },
+      {
+       "stem": "Scientists at Warsaw's Central Laboratory have been trying to find cleaner ways of _______ coal.",
+       "o": [
+        "burn",
+        "burned",
+        "burning",
+        "burns"
+       ],
+       "a": 2,
+       "e": "(C) burning（燃燒）動名詞。ways of + V-ing = ...的方式，介詞 of 後接動名詞。(A) 原形；(B) 過去式；(D) 第三人稱單數，均不能接在介詞後。",
+       "vn": [
+        {
+         "word": "ways of + V-ing",
+         "note": "...的方式；固定搭配：ways of doing sth = 做某事的方法",
+         "ex": "Scientists are exploring new ways of generating clean energy."
+        }
+       ]
+      },
+      {
+       "stem": "All _______ must be picked up from the storage room at least one hour before the store opens.",
+       "o": [
+        "delivery",
+        "deliveries",
+        "delivers",
+        "delivering"
+       ],
+       "a": 1,
+       "e": "(B) deliveries（貨物；送貨；複數）名詞複數。all + 複數名詞；deliveries = delivery 的複數。(A) 單數；(C) 動詞；(D) 現在分詞，均不符。",
+       "vn": [
+        {
+         "word": "delivery (n.)",
+         "note": "送貨；交付；生產；複數：deliveries；delivery time 送貨時間",
+         "ex": "All deliveries must be signed for upon arrival."
+        }
+       ]
+      },
+      {
+       "stem": "A survey shows that only an _______ 30 percent of the workforce in the textile industry is female.",
+       "o": [
+        "estimate",
+        "estimates",
+        "estimated",
+        "estimating"
+       ],
+       "a": 2,
+       "e": "(C) estimated（估計的）過去分詞作形容詞。an estimated 30 percent = 估計約30%，固定搭配。(A)(B) 名詞/動詞；(D) 現在分詞，均不能修飾數字。",
+       "vn": [
+        {
+         "word": "estimated (adj.)",
+         "note": "估計的；an estimated + 數字 = 約...（多益超高頻）",
+         "ex": "An estimated 2,000 people attended the conference."
+        }
+       ]
+      },
+      {
+       "stem": "Standard Corporation has been acquired by Blue Ocean Electronics in a deal _______ at 1 billion yen.",
+       "o": [
+        "value",
+        "valued",
+        "valuation",
+        "values"
+       ],
+       "a": 1,
+       "e": "(B) valued（估值為...的）過去分詞作後位修飾語。a deal valued at 1 billion yen = 一筆估值10億日圓的交易。(A) 動詞原形；(C) 名詞；(D) 動詞三單，均不符。",
+       "vn": [
+        {
+         "word": "valued at + 金額",
+         "note": "估值為...；price tag = 價格標籤；名詞：valuation 估值",
+         "ex": "The startup was acquired in a deal valued at $50 million."
+        }
+       ]
+      },
+      {
+       "stem": "The rules _______ employee use of company-owned mobile phones are outlined in the employee handbook.",
+       "o": [
+        "concerning",
+        "concern",
+        "concerns",
+        "concerned"
+       ],
+       "a": 0,
+       "e": "(A) concerning（關於）介詞。rules concerning sth = 關於某事的規定，concerning 作介詞修飾 rules。(B)(C) 動詞；(D) concerned = 擔心的/有關的（語境不同）。",
+       "vn": [
+        {
+         "word": "concerning (prep.)",
+         "note": "關於；有關（= about, regarding, with regard to）",
+         "ex": "We received several inquiries concerning the new policy."
+        },
+        {
+         "word": "concerned (adj.)",
+         "note": "擔心的；有關的；as far as X is concerned = 就X而言",
+         "ex": "The concerned parties must sign the agreement."
+        }
+       ]
+      },
+      {
+       "stem": "Factory workers were _______ of the company for its failure to keep them informed about the shutdown plans.",
+       "o": [
+        "critical",
+        "critic",
+        "criticized",
+        "criticism"
+       ],
+       "a": 0,
+       "e": "(A) critical（批評的；挑剔的）形容詞。be critical of = 對...批評，固定搭配。(B) critic 名詞；(C) criticized 被批評（被動，主詞應是公司）；(D) criticism 名詞。",
+       "vn": [
+        {
+         "word": "be critical of",
+         "note": "對...提出批評；critical (adj.) 批評的；關鍵的；危急的",
+         "ex": "The report was highly critical of the government's response."
+        },
+        {
+         "word": "keep sb informed",
+         "note": "讓某人及時了解情況；keep sb updated = 隨時更新資訊給某人",
+         "ex": "Please keep us informed of any changes to the schedule."
+        }
+       ]
+      },
+      {
+       "stem": "FastLine Computers opened 10 call centers last year and plans to add another 10 this year as part of its growth _______.",
+       "o": [
+        "initial",
+        "initially",
+        "initiative",
+        "initialization"
+       ],
+       "a": 2,
+       "e": "(C) initiative（倡議；主動行動；計劃）名詞。growth initiative = 成長計劃/倡議，商業英文核心詞。(A) initial 形容詞；(B) initially 副詞；(D) initialization 初始化（電腦術語）。",
+       "vn": [
+        {
+         "word": "initiative (n.)",
+         "note": "倡議；計劃；主動性；take the initiative = 採取主動；growth initiative = 成長計劃",
+         "ex": "The company launched a new customer service initiative this quarter."
+        }
+       ]
+      },
+      {
+       "stem": "_______ to the state from Europe consist of food and beverages despite the large farming industry that exists here.",
+       "o": [
+        "Imports",
+        "Importing",
+        "Importers",
+        "Imported"
+       ],
+       "a": 0,
+       "e": "(A) Imports（進口品；進口貨）名詞複數作主詞。Imports to the state from Europe = 從歐洲進口到該州的貨物，consist of（由...組成）。(B) 動名詞；(C) Importers 進口商（人，非物品）；(D) 過去分詞。",
+       "vn": [
+        {
+         "word": "import (n./v.)",
+         "note": "(n.) 進口品（複數 imports）；(v.) 進口；export ↔ import",
+         "ex": "Imports from China account for 20% of total trade."
+        }
+       ]
+      },
+      {
+       "stem": "Only applications from candidates who meet all eligibility _______ will be replied to.",
+       "o": [
+        "require",
+        "requirement",
+        "requirements",
+        "requires"
+       ],
+       "a": 2,
+       "e": "(C) requirements（資格要求；條件；複數）名詞複數。eligibility requirements = 資格條件，多益高頻搭配，通常用複數。(A)(D) 動詞；(B) 單數（all + 複數更自然）。",
+       "vn": [
+        {
+         "word": "requirement (n.)",
+         "note": "要求；條件；需求；eligibility requirements = 資格條件；meet requirements = 符合要求",
+         "ex": "Please ensure you meet all the requirements before applying."
+        }
+       ]
+      },
+      {
+       "stem": "Some industry experts predict that Sunrise Computers will continue to make _______ in computer technology.",
+       "o": [
+        "advance",
+        "advances",
+        "advancing",
+        "advanced"
+       ],
+       "a": 1,
+       "e": "(B) advances（進步；進展；複數）名詞複數。make advances in = 在...方面取得進展，固定搭配。(A) 單數；(C) 現在分詞；(D) 形容詞。",
+       "vn": [
+        {
+         "word": "advance (n.)",
+         "note": "(n.) 進步；進展（複數：advances）；make advances in = 在...方面有進展",
+         "ex": "Recent advances in AI have transformed many industries."
+        }
+       ]
+      },
+      {
+       "stem": "Icon Air confirmed today that it plans to resume aircraft _______ at its factory in Kerrville in January after a five-year absence from the market.",
+       "o": [
+        "product",
+        "produced",
+        "produce",
+        "production"
+       ],
+       "a": 3,
+       "e": "(D) production（生產；製造）名詞。aircraft production = 飛機生產，固定搭配。resume production = 恢復生產。(A) product 產品；(B) 過去分詞；(C) produce 農產品/動詞。",
+       "vn": [
+        {
+         "word": "production (n.)",
+         "note": "生產；製造；production line = 生產線；resume production = 恢復生產",
+         "ex": "The factory resumed production after the two-week shutdown."
+        },
+        {
+         "word": "product (n.)",
+         "note": "產品；成果；product launch = 新品發表",
+         "ex": "The company will launch three new products next quarter."
+        }
+       ]
+      },
+      {
+       "stem": "Furniture _______ made online may be returned for any reason, so long as the packaging has not been removed.",
+       "o": [
+        "purchase",
+        "purchases",
+        "purchased",
+        "purchasing"
+       ],
+       "a": 1,
+       "e": "(B) purchases（購買的東西）名詞複數。Furniture purchases made online = 在網路上購買的家具（furniture purchases 是複合名詞，made online 是過去分詞片語修飾它），也是句子的主詞，配複數的 may be returned。(C) purchased 若當過去分詞，後面又接 made 會變成兩個分詞連用，不合文法；(A) purchase 單數名詞，缺冠詞也和「任何理由都可退」的泛指語意不合；(D) purchasing 動名詞，不能和 made online 搭配。",
+       "vn": [
+        {
+         "word": "purchase (n./v.)",
+         "note": "(n.) 購買；購買的東西（可數）；make a purchase = 購買；(v.) 購買",
+         "ex": "All purchases made after 5 P.M. will be shipped the next day."
+        }
+       ]
+      },
+      {
+       "stem": "Prospective students are required to complete the introductory course prior to _______ for Advanced Programming Theory.",
+       "o": [
+        "register",
+        "registered",
+        "registering",
+        "registrar"
+       ],
+       "a": 2,
+       "e": "(C) registering（報名）動名詞。prior to + V-ing = 在...之前，介詞 to 後接動名詞。(A) 原形；(B) 過去式；(D) registrar 教務主任（名詞，語意不符）。",
+       "vn": [
+        {
+         "word": "prior to + V-ing",
+         "note": "在...之前（= before）；prior to joining / registering / submitting",
+         "ex": "Prior to applying, please read all eligibility requirements."
+        },
+        {
+         "word": "prospective (adj.)",
+         "note": "潛在的；預期的；prospective students/customers/employees",
+         "ex": "Prospective buyers are invited to attend the open house."
+        }
+       ]
+      },
+      {
+       "stem": "Far more calls were received from disappointed fans than _______ after the concerts by Jack Chan were canceled.",
+       "o": [
+        "anticipate",
+        "anticipation",
+        "anticipating",
+        "anticipated"
+       ],
+       "a": 3,
+       "e": "(D) anticipated（被預期的）過去分詞。than anticipated = 比預期的（多），是多益高頻省略句型（= than were anticipated）。(A) 動詞原形；(B) 名詞；(C) 現在分詞。",
+       "vn": [
+        {
+         "word": "than anticipated/expected/planned",
+         "note": "比預期的...；省略句型：more than anticipated = more than was anticipated",
+         "ex": "The project cost far more than anticipated."
+        }
+       ]
+      },
+      {
+       "stem": "The Indiana Mineral Association has secured a room rate of $109 per night _______ taxes at the Marion Hotel during the annual convention.",
+       "o": [
+        "exclude",
+        "excluded",
+        "excluding",
+        "excludes"
+       ],
+       "a": 2,
+       "e": "(C) excluding（不含；不包括）介詞/現在分詞。excluding taxes = 不含稅，固定搭配，常見於商業文件。(A) 動詞原形；(B) 過去分詞；(D) 動詞三單，均不符。",
+       "vn": [
+        {
+         "word": "excluding (prep.)",
+         "note": "不含；不包括（= not including）；反義：including 包含",
+         "ex": "The conference fee is $500, excluding accommodation."
+        }
+       ]
+      },
+      {
+       "stem": "Cooper House dental surgery recognizes that all members of the team have a legal and ethical duty to keep patient _______ confidential.",
+       "o": [
+        "informed",
+        "informative",
+        "informatively",
+        "information"
+       ],
+       "a": 3,
+       "e": "(D) information（資訊）名詞。keep patient information confidential = 保持病患資訊的機密性。(A) informed = 被告知的；(B) informative 資訊豐富的；(C) 副詞，均不符。",
+       "vn": [
+        {
+         "word": "information (n.)",
+         "note": "資訊；消息（不可數）；patient information = 病患資訊",
+         "ex": "All personal information must be stored securely."
+        }
+       ]
+      },
+      {
+       "stem": "The amount of traffic the company Web site attracted before the product launch was an _______ sign for the marketing division.",
+       "o": [
+        "encourage",
+        "encouraged",
+        "encouraging",
+        "encourages"
+       ],
+       "a": 2,
+       "e": "(C) encouraging（令人鼓舞的）形容詞。an encouraging sign = 令人鼓舞的跡象，修飾名詞 sign。(A) 動詞原形；(B) 過去分詞（被鼓勵的，修飾人）；(D) 動詞三單。",
+       "vn": [
+        {
+         "word": "encouraging (adj.)",
+         "note": "令人鼓舞的；encouraging results / signs / news；encourage (v.) 鼓勵",
+         "ex": "The early sales figures are very encouraging."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": "② 介系詞",
+   "intro": "<p>介系詞題要看搭配：時間點、地點、比率、價格各有固定介系詞。記「介系詞 ＋ 名詞」的整塊用法，比背中文意思有效。</p>",
+   "blocks": [
+    {
+     "h": "例題",
+     "type": "mc",
+     "qs": [
+      {
+       "stem": "The authority has announced that measles has recently been spreading among young people ________ an alarming rate.",
+       "o": [
+        "on",
+        "in",
+        "with",
+        "at"
+       ],
+       "a": 3,
+       "e": "at a rate of / at an alarming rate = 以…的速度，比率、速度、價格前面用 at。講義沒有標這題的答案，依搭配判斷。",
+       "vn": [
+        {
+         "word": "at an alarming rate",
+         "note": "以驚人的速度；at a rate of + 數字 = 以…的速率",
+         "ex": "Prices are rising at an alarming rate."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "at 主要用法",
+     "type": "list",
+     "items": [
+      {
+       "en": "My sister usually leaves home at 7:40.",
+       "hl": "at 7:40",
+       "zh": "時間點"
+      },
+      {
+       "en": "He founded the company at the age of 28.",
+       "hl": "at the age of",
+       "zh": "年齡"
+      },
+      {
+       "en": "She arrived at the station and took the train.",
+       "hl": "at the station",
+       "zh": "地點（一個點）"
+      },
+      {
+       "en": "I was sitting at the computer when my mother called me.",
+       "hl": "at the computer",
+       "zh": "在某物旁做事"
+      },
+      {
+       "en": "The man is pointing at the graph.",
+       "hl": "pointing at",
+       "zh": "方向、目標"
+      },
+      {
+       "en": "I hear you were driving at a speed of 80 miles an hour.",
+       "hl": "at a speed of",
+       "zh": "速度"
+      },
+      {
+       "en": "We sold our old house at a good price.",
+       "hl": "at a good price",
+       "zh": "價格"
+      },
+      {
+       "en": "Everyone was surprised at the news of his death.",
+       "hl": "surprised at",
+       "zh": "情緒的原因"
+      }
+     ]
+    },
+    {
+     "h": "地方介係詞",
+     "type": "img",
+     "src": "img/prep.jpg",
+     "caption": "講義第 13 頁圖表"
+    },
+    {
+     "h": "加強練習（25 題）",
+     "type": "mc",
+     "note": "答案依講義「介系詞問題練習解答」。",
+     "qs": [
+      {
+       "stem": "Ms. Torres told her team members to submit the progress report on the promotional campaign _______ Thursday afternoon.",
+       "o": [
+        "with",
+        "at",
+        "by",
+        "between"
+       ],
+       "a": 2,
+       "e": "(C) by（在...之前；截止）。by Thursday afternoon = 在週四下午之前，表示截止時間。(A) with 用...；(B) at 在...時間點（特定時刻）；(D) between 在兩者之間。",
+       "vn": [
+        {
+         "word": "by + 時間",
+         "note": "不晚於；截止；by Friday / by noon / by the end of the month",
+         "ex": "All reports must be submitted by 5 P.M. on Friday."
+        }
+       ]
+      },
+      {
+       "stem": "_______ the conclusion of the workshop, Mr. Brown handed out questionnaires to all participants.",
+       "o": [
+        "Through",
+        "Under",
+        "At",
+        "Into"
+       ],
+       "a": 2,
+       "e": "(C) At（在...時候）。at the conclusion of = 在...結束時，固定搭配。類似：at the end of / at the beginning of。(A) Through 穿越；(B) Under 在...下；(D) Into 進入。",
+       "vn": [
+        {
+         "word": "at the conclusion/end/beginning of",
+         "note": "在...結束/開始時；固定介詞搭配",
+         "ex": "At the conclusion of the meeting, everyone was given a summary."
+        }
+       ]
+      },
+      {
+       "stem": "Riley Lee reminded other office staff that _______ the regulations, they were required to keep detailed records of all transactions.",
+       "o": [
+        "over",
+        "up",
+        "under",
+        "into"
+       ],
+       "a": 2,
+       "e": "(C) under（根據；依照）。under the regulations = 依照法規，固定搭配。under + 規定/法律/協議：under the contract / under the law。(A) over；(B) up；(D) into，均不符。",
+       "vn": [
+        {
+         "word": "under (prep.)",
+         "note": "依照；根據；在...之下；under investigation = 正在調查中；under the law = 依法",
+         "ex": "Under the new policy, all employees must clock in by 9 A.M."
+        }
+       ]
+      },
+      {
+       "stem": "_______ the past ten years, Mikan Motors has been serving the automobile repair needs of the Kawasaki area.",
+       "o": [
+        "Over",
+        "Along",
+        "Within",
+        "Still"
+       ],
+       "a": 0,
+       "e": "(A) Over（在...期間；超過）。over the past ten years = 在過去十年間，與現在完成式 has been serving 搭配完美。(B) Along 沿著；(C) Within 在...之內；(D) Still 副詞，不作介詞。",
+       "vn": [
+        {
+         "word": "over the past/last + 時間",
+         "note": "在過去...間；常與現在完成式連用",
+         "ex": "Over the past decade, the company has doubled its revenue."
+        }
+       ]
+      },
+      {
+       "stem": "Canberra Community College offers classes on nutrition _______ both beginners and experts.",
+       "o": [
+        "by",
+        "from",
+        "to",
+        "with"
+       ],
+       "a": 2,
+       "e": "(C) to（對象；給）。offer sth to sb = 提供某物給某人，固定搭配。(A) by 由...；(B) from 從...；(D) with 用...，均不符合 offer...to 的句型。",
+       "vn": [
+        {
+         "word": "offer sth to sb",
+         "note": "提供某物給某人；provide sth for sb / offer sth to sb",
+         "ex": "The program offers financial assistance to low-income students."
+        }
+       ]
+      },
+      {
+       "stem": "The Tokyo Eye is one of the newest landmarks in the capital, and is already _______ the most popular tourist destinations.",
+       "o": [
+        "from",
+        "into",
+        "among",
+        "throughout"
+       ],
+       "a": 2,
+       "e": "(C) among（在...之中；位列）。among the most popular = 在最受歡迎的...之中，三者以上用 among。(A) from；(B) into；(D) throughout 遍及，均不符。",
+       "vn": [
+        {
+         "word": "among (prep.)",
+         "note": "在（三者以上）之中；among the best/top/most popular = 位列最...之中",
+         "ex": "The restaurant is already among the most visited in the city."
+        }
+       ]
+      },
+      {
+       "stem": "Just six months _______ a career with Cooper Advertising, Mr. Harlan was offered the branch manager position.",
+       "o": [
+        "into",
+        "throughout",
+        "since",
+        "over"
+       ],
+       "a": 0,
+       "e": "(A) into（在...之後進入了...多久）。six months into a career = 在職業生涯開始六個月後，into 表示「進入某狀態後的時間」，是多益高頻介詞用法。(B)(C)(D) 均不符此用法。",
+       "vn": [
+        {
+         "word": "X time into + N",
+         "note": "在...開始後X時間；six months into a career = 進入職涯六個月後",
+         "ex": "Three weeks into the project, the team hit a major obstacle."
+        }
+       ]
+      },
+      {
+       "stem": "On the day of the audition, entrants need to arrive at the Northern Star Playhouse _______ 7:00 A.M.",
+       "o": [
+        "early",
+        "ahead",
+        "before",
+        "prior"
+       ],
+       "a": 2,
+       "e": "(C) before（在...之前）介詞，後接時間點。arrive before 7:00 A.M. = 在早上七點前抵達。(A) early 是副詞；(B) ahead 需搭配 of；(D) prior 需搭配 to（prior to 7:00）。",
+       "vn": [
+        {
+         "word": "before (prep./conj.)",
+         "note": "在...之前；作介詞直接接時間點；作連接詞接子句",
+         "ex": "Please arrive before 8:00 A.M. for registration."
+        },
+        {
+         "word": "prior to (prep.)",
+         "note": "在...之前（較正式）= before；prior to + N/V-ing",
+         "ex": "Prior to the meeting, please review the agenda."
+        }
+       ]
+      },
+      {
+       "stem": "Over one hundred guests have been invited to the Royal Hotel _______ the reception after the medical conference next week.",
+       "o": [
+        "on",
+        "from",
+        "for",
+        "across"
+       ],
+       "a": 2,
+       "e": "(C) for（為了；目的）。invited to... for the reception = 被邀請來參加招待會，for 表示目的。(A) on；(B) from；(D) across，均不符。",
+       "vn": [
+        {
+         "word": "for (prep.) 表目的",
+         "note": "為了；表示目的或用途；invited for / gathered for / prepared for",
+         "ex": "The hall has been reserved for the annual awards ceremony."
+        }
+       ]
+      },
+      {
+       "stem": "Because it is a growing company, with sales topping $1 billion last year, Bruno Building always has a construction project _______.",
+       "o": [
+        "on",
+        "from",
+        "during",
+        "in"
+       ],
+       "a": 3,
+       "e": "(A)→實際正解依講義為 (D) in。但查講義解答6~10為 C A C C D，第10題為 D = in。have a project in = 正在進行中的計劃（in progress/development）。on 也常見但此題答案為 in（in the works）。",
+       "vn": [
+        {
+         "word": "in the works",
+         "note": "在進行中；正在籌備中；= under way, in progress",
+         "ex": "The new headquarters has been in the works for over two years."
+        }
+       ]
+      },
+      {
+       "stem": "The National Business Travel Association expects corporate car rental rates to increase _______ two percent this year.",
+       "o": [
+        "in",
+        "by",
+        "on",
+        "with"
+       ],
+       "a": 1,
+       "e": "(B) by（增加了...；差距）。increase/decrease by + 數字 = 增加/減少了多少，是多益超高頻介詞用法。(A) in；(C) on；(D) with，均不符。",
+       "vn": [
+        {
+         "word": "increase/decrease by + 數字",
+         "note": "增加/減少了...（差距）；increase to = 增加到（結果）；increase by = 增加了（幅度）",
+         "ex": "Revenue increased by 15% compared to last year."
+        }
+       ]
+      },
+      {
+       "stem": "E-Marketing Solutions is offering a two-week program for people who want to learn more _______ digital marketing.",
+       "o": [
+        "near",
+        "about",
+        "beyond",
+        "among"
+       ],
+       "a": 1,
+       "e": "(B) about（關於）。learn more about = 進一步了解，固定搭配。(A) near 在附近；(C) beyond 超越；(D) among 在...之中，均不符。",
+       "vn": [
+        {
+         "word": "learn more about",
+         "note": "進一步了解；learn about = 了解/學習關於；find out about = 查明",
+         "ex": "Visit our website to learn more about our services."
+        }
+       ]
+      },
+      {
+       "stem": "At today's press conference, the CEO declined to comment _______ the possibility of a merger.",
+       "o": [
+        "of",
+        "on",
+        "from",
+        "at"
+       ],
+       "a": 1,
+       "e": "(B) on（就...發表評論）。comment on = 評論/就...置評，固定搭配。(A) comment of；(C) comment from；(D) comment at，均非正確搭配。",
+       "vn": [
+        {
+         "word": "comment on",
+         "note": "就...置評；comment on + 話題；decline to comment = 拒絕置評",
+         "ex": "The spokesperson declined to comment on the allegations."
+        }
+       ]
+      },
+      {
+       "stem": "The popular online service is gaining new subscribers _______ the rate of about one million every two months.",
+       "o": [
+        "from",
+        "on",
+        "into",
+        "at"
+       ],
+       "a": 3,
+       "e": "(D) at（以...的速率）。at the rate of = 以...的速率，固定搭配（呼應 Week 3 例題的 at an alarming rate）。(A)(B)(C) 均不與 rate 搭配。",
+       "vn": [
+        {
+         "word": "at the rate of",
+         "note": "以...的速率；at a rate of X per Y = 每Y以X的速度",
+         "ex": "The population is growing at the rate of 2% per year."
+        }
+       ]
+      },
+      {
+       "stem": "All contract documents should be sent to our legal office _______ priority mail.",
+       "o": [
+        "to",
+        "by",
+        "against",
+        "outside"
+       ],
+       "a": 1,
+       "e": "(B) by（以...方式）。by priority mail = 以優先郵件（方式寄送）；by + 交通/傳送方式：by mail / by email / by courier。(A)(C)(D) 均不符。",
+       "vn": [
+        {
+         "word": "by + 傳送/交通方式",
+         "note": "以...方式；by mail / by email / by fax / by courier / by air",
+         "ex": "Please send all invoices by registered mail."
+        }
+       ]
+      },
+      {
+       "stem": "Beaver Creek Resource Management is looking to hire three student interns _______ the summer to work on the Brett Gray Ranch in Colorado.",
+       "o": [
+        "for",
+        "at",
+        "to",
+        "as"
+       ],
+       "a": 0,
+       "e": "(A) for（在...期間；為了）。for the summer = 在整個夏天期間，for + 期間。(B) at；(C) to；(D) as 作為，均不符。",
+       "vn": [
+        {
+         "word": "for + 期間",
+         "note": "在...期間；for the summer / for three months / for the weekend",
+         "ex": "The interns will work at the company for the entire summer."
+        }
+       ]
+      },
+      {
+       "stem": "Due to the forecast of rain, the concert will be held in Joe Louis Arena _______ the outdoor stage at Comerica Park.",
+       "o": [
+        "rather",
+        "despite",
+        "instead of",
+        "aside from"
+       ],
+       "a": 2,
+       "e": "(C) instead of（而非；代替）。instead of the outdoor stage = 而非在戶外舞台，instead of 作介詞接名詞。(A) rather 需搭配 than；(B) despite 儘管；(D) aside from 除了...之外。",
+       "vn": [
+        {
+         "word": "instead of (prep.)",
+         "note": "而非；代替；後接名詞或 V-ing",
+         "ex": "We held the event indoors instead of outdoors due to the rain."
+        },
+        {
+         "word": "aside from (prep.)",
+         "note": "除了...之外（還有）= in addition to；= besides",
+         "ex": "Aside from the delay, everything went smoothly."
+        }
+       ]
+      },
+      {
+       "stem": "There is an extensive library of books on marketing and sales in the office which can be borrowed _______ a monthly basis.",
+       "o": [
+        "at",
+        "in",
+        "on",
+        "with"
+       ],
+       "a": 2,
+       "e": "(C) on（以...為基礎）。on a monthly basis = 以每月為基礎，固定搭配。on a daily/weekly/monthly/annual basis 是多益超高頻表達。(A)(B)(D) 均不符。",
+       "vn": [
+        {
+         "word": "on a ___ basis",
+         "note": "以...為基礎；on a daily/weekly/monthly/annual basis = 每日/週/月/年",
+         "ex": "Performance reviews are conducted on a quarterly basis."
+        }
+       ]
+      },
+      {
+       "stem": "As a token of appreciation _______ her 20 years of hard work, Mary Wilson was given a gold watch as a parting gift.",
+       "o": [
+        "into",
+        "from",
+        "above",
+        "for"
+       ],
+       "a": 3,
+       "e": "(D) for（為了；表示原因）。as a token of appreciation for sth = 作為對...的感謝，for 表示感謝的對象/原因。(A)(B)(C) 均不符。",
+       "vn": [
+        {
+         "word": "as a token of appreciation for",
+         "note": "作為對...的感謝；token (n.) 象徵；表示；a token of gratitude = 感謝的表示",
+         "ex": "As a token of appreciation for your support, we offer a 10% discount."
+        }
+       ]
+      },
+      {
+       "stem": "Miles Smith used a projector set up _______ the conference room to deliver his report on the company's sales performance.",
+       "o": [
+        "on",
+        "to",
+        "in",
+        "of"
+       ],
+       "a": 2,
+       "e": "(C) in（在...裡面）。set up in the conference room = 設置在會議室裡，in 表示在空間內部。(A) on 在...上面；(B) to；(D) of，均不符。",
+       "vn": [
+        {
+         "word": "in vs. on (location)",
+         "note": "in = 在...內部（enclosed space）；on = 在...表面上",
+         "ex": "The whiteboard is set up in the main conference room."
+        }
+       ]
+      },
+      {
+       "stem": "_______ a typical Saturday night, the restaurant serves as many as 300 patrons between the hours of 6 P.M. and 10 P.M.",
+       "o": [
+        "At",
+        "On",
+        "In",
+        "Over"
+       ],
+       "a": 1,
+       "e": "(B) On（在某特定日期/星期）。on a Saturday night = 在週六晚上，星期 / 特定日期用 on。(A) at 用於特定時間點；(C) in 用於月/年；(D) over 在...期間（範圍更廣）。",
+       "vn": [
+        {
+         "word": "時間介系詞三分法",
+         "note": "at + 時間點（7 PM）/ on + 日期/星期（Saturday）/ in + 月份/年份/季節（January）",
+         "ex": "The store opens at 9 A.M. on weekdays and at 10 A.M. on Saturdays."
+        }
+       ]
+      },
+      {
+       "stem": "A snowstorm in New York caused flight delays that prevented Ms. Jimenez _______ arriving until yesterday.",
+       "o": [
+        "from",
+        "on",
+        "into",
+        "at"
+       ],
+       "a": 0,
+       "e": "(A) from（阻止...做某事）。prevent sb from V-ing = 阻止某人做某事，固定搭配。prevent / stop / keep + sb + from + V-ing。(B)(C)(D) 均不符。",
+       "vn": [
+        {
+         "word": "prevent/stop/keep sb from V-ing",
+         "note": "阻止某人做某事；固定句型；prevent from / stop from / keep from",
+         "ex": "The injury prevented him from competing in the championship."
+        }
+       ]
+      },
+      {
+       "stem": "In addition to signing up for our free daily newsletter, be sure to visit our Techinfo blog for updates _______ the day.",
+       "o": [
+        "throughout",
+        "over",
+        "at",
+        "within"
+       ],
+       "a": 0,
+       "e": "(A) throughout（在整個...期間；遍及）。updates throughout the day = 全天的更新，throughout 強調在整個時間段內持續。(B) over 較籠統；(C) at；(D) within 在...之內（範圍），均不如 throughout 精確。",
+       "vn": [
+        {
+         "word": "throughout (prep./adv.)",
+         "note": "在整個...期間；遍及；throughout the day/year/organization",
+         "ex": "The system will be updated throughout the day."
+        }
+       ]
+      },
+      {
+       "stem": "The real-estate developer has decided to construct a large shopping mall _______ the city museum.",
+       "o": [
+        "throughout",
+        "near",
+        "into",
+        "upon"
+       ],
+       "a": 1,
+       "e": "(B) near（在...附近）介詞。construct a mall near the museum = 在博物館附近建購物中心。(A) throughout 遍及；(C) into 進入；(D) upon 在...上，均不符。",
+       "vn": [
+        {
+         "word": "near (prep./adj./adv.)",
+         "note": "在...附近；接近；near here / near the station / nearby (adj./adv.)",
+         "ex": "A new hotel is being built near the international airport."
+        }
+       ]
+      },
+      {
+       "stem": "Advance Telecommunications announced that the cause of yesterday's network disruption is still _______ investigation.",
+       "o": [
+        "over",
+        "with",
+        "among",
+        "under"
+       ],
+       "a": 3,
+       "e": "(D) under（正在進行中；處於...狀態）。under investigation = 正在調查中，固定搭配。類似：under construction 施工中 / under review 審查中 / under development 開發中。(A)(B)(C) 均不符。",
+       "vn": [
+        {
+         "word": "under + 狀態名詞",
+         "note": "正在...中；under investigation/construction/review/development/consideration",
+         "ex": "The proposal is currently under review by the board of directors."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "title": "③ 名詞子句假設語氣",
+   "intro": "<p>表示「建議、要求、必要」的字後面接 that 子句時，子句動詞用<b>原形</b>（前面省略了 should）：S + recommend that + S + <b>(should) V原形</b>。被動就用 <b>be + p.p.</b>。不管主詞是第幾人稱、主要動詞是什麼時態，都一樣用原形。</p>",
+   "blocks": [
+    {
+     "h": "例題",
+     "type": "mc",
+     "qs": [
+      {
+       "stem": "The management recommended that the training program ________ so that customers' complaints could be dealt with more prudently.",
+       "o": [
+        "was improved",
+        "would improve",
+        "be improved",
+        "was improving"
+       ],
+       "a": 2,
+       "e": "recommend that 後面用原形（should 省略），訓練計畫是「被改善」，所以用被動原形 be improved。其他選項都用了過去式，不符合這個句型。講義沒有標這題的答案，依文法判斷。"
+      }
+     ]
+    },
+    {
+     "h": "常見的字（後面 that 子句用原形）",
+     "type": "table",
+     "head": [
+      "詞性",
+      "常見的字",
+      "例句"
+     ],
+     "rows": [
+      [
+       "動詞",
+       "recommend, request, propose, suggest, demand, insist, advise",
+       "Ms. Lee suggested that I <b>speak</b> with the sales manager first thing tomorrow morning."
+      ],
+      [
+       "形容詞",
+       "important, necessary, essential, imperative",
+       "It is imperative that Jeff <b>contact</b> his client immediately."
+      ],
+      [
+       "名詞",
+       "recommendation, request, proposal, suggestion, demand, advice",
+       "The board of directors approved the proposal that the plant in Beijing <b>be reopened</b>."
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Ms. Lee suggested that I speak with the sales manager first thing tomorrow morning."
+      },
+      {
+       "en": "It is imperative that Jeff contact his client immediately."
+      },
+      {
+       "en": "The board of directors approved the proposal that the plant in Beijing be reopened."
+      }
+     ]
+    },
+    {
+     "h": "加強練習（5 題）",
+     "type": "mc",
+     "note": "答案依講義頁尾 BAACC。",
+     "qs": [
+      {
+       "stem": "The euro-zone's ongoing ailing economy is adding to an already unstable business _______, causing credit to continue to tighten.",
+       "o": [
+        "environmentally",
+        "environment",
+        "environments",
+        "environs"
+       ],
+       "a": 1,
+       "e": "(B) environment（環境）名詞單數。business environment = 商業環境，不可數概念通常單數。(A) 副詞；(C) environments 複數（較少用）；(D) environs = 周邊地區（地理詞）。",
+       "vn": [
+        {
+         "word": "business environment",
+         "note": "商業環境；operating environment = 營運環境；work environment = 工作環境",
+         "ex": "The uncertain business environment has made investors cautious."
+        }
+       ]
+      },
+      {
+       "stem": "The latest report indicates it is necessary that the company _______ its operation by the end of the year.",
+       "o": [
+        "downsize",
+        "downsizes",
+        "downsized",
+        "downsizing"
+       ],
+       "a": 0,
+       "e": "(A) downsize（縮編）動詞原形。it is necessary that + S + 動詞原形（假設語氣），不論主詞是否為第三人稱，動詞均用原形。(B) 三單 s；(C) 過去式；(D) 動名詞，均不符假設語氣規則。",
+       "vn": [
+        {
+         "word": "假設語氣核心規則",
+         "note": "it is necessary/important/essential/imperative that + S + V原形（不加 s，不用過去式）",
+         "ex": "It is essential that every employee complete the safety training."
+        }
+       ]
+      },
+      {
+       "stem": "While striving to be an economic power, the emerging country is still _______ to meet its own energy needs.",
+       "o": [
+        "unable",
+        "inability",
+        "enabled",
+        "ability"
+       ],
+       "a": 0,
+       "e": "(A) unable（無法的）形容詞。be unable to do sth = 無法做某事，固定搭配，與 be able to 相反。(B) inability 名詞；(C) enabled = 被啟用的；(D) ability 名詞。",
+       "vn": [
+        {
+         "word": "unable (adj.)",
+         "note": "無法的；be unable to + V；↔ be able to；inability (n.) 無能力",
+         "ex": "The team was unable to meet the deadline due to technical issues."
+        }
+       ]
+      },
+      {
+       "stem": "If public agencies are forced to default on debt, the government must examine the deeper _______ damage to the economy.",
+       "o": [
+        "finance",
+        "financer",
+        "financial",
+        "financially"
+       ],
+       "a": 2,
+       "e": "(C) financial（財務的；金融的）形容詞。修飾名詞 damage，需形容詞。financial damage = 財務損失。(A) 名詞/動詞；(B) financer 出資者（名詞）；(D) 副詞。",
+       "vn": [
+        {
+         "word": "financial (adj.)",
+         "note": "財務的；金融的；financial damage/crisis/report/statement",
+         "ex": "The company suffered significant financial damage during the recession."
+        }
+       ]
+      },
+      {
+       "stem": "It is recommended that a business plan _______ and used as a roadmap to communicate the company's vision.",
+       "o": [
+        "would be developing",
+        "develop",
+        "be developed",
+        "was developed"
+       ],
+       "a": 2,
+       "e": "(C) be developed（被開發；原形被動）。it is recommended that + S + be + p.p.（假設語氣被動），原形動詞 + 被動結構。(A) 不用 would；(B) develop 主動（語意不符）；(D) was developed 用了過去式，不符假設語氣。",
+       "vn": [
+        {
+         "word": "假設語氣被動",
+         "note": "It is recommended/required that S + be + p.p.（不是 is/was）",
+         "ex": "It is required that all reports be submitted electronically."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "vocabTitle": "④ 主題字彙：工作班表、代班、請假、招募、應徵",
+ "vocab": [
+  {
+   "group": "主題字彙 (5) 工作班表、代班、請假",
+   "words": [
+    {
+     "w": "absence",
+     "pos": "n.",
+     "zh": "缺勤；缺少；不在",
+     "syn2": "lack, unavailability",
+     "note": "leave of absence = 請假；in the absence of = 在缺乏...的情況下（= without）；absence from work = 缺勤",
+     "ex": "Sandra is on maternity leave. Who will take her place during her absence?",
+     "exzh": "Sandra 在休產假。在她缺席期間，誰來接替她的位置？",
+     "ex2": "In the absence of clear guidelines, employees made their own decisions.",
+     "ex2zh": "在缺乏明確指引的情況下，員工自行做出決定。"
+    },
+    {
+     "w": "call in sick",
+     "pos": "v. phr.",
+     "zh": "打電話請病假",
+     "syn2": "take a sick day, phone in sick",
+     "note": "call in sick = 打電話告知請病假；fill in for sb = 幫某人代班",
+     "ex": "Bob called in sick, so I need someone to fill in.",
+     "exzh": "Bob 請了病假，所以我需要有人來代班。",
+     "ex2": "She called in sick three times this month.",
+     "ex2zh": "她這個月已經請了三次病假。"
+    },
+    {
+     "w": "clock in / clock out",
+     "pos": "v. phr.",
+     "zh": "打卡上班 / 打卡下班",
+     "syn2": "punch in / punch out",
+     "note": "clock in = to punch in（上班打卡）；clock out = 下班打卡；time card = 打卡卡片",
+     "ex": "I have to clock in by eight.",
+     "exzh": "我八點鐘前得打卡上班。",
+     "ex2": "All employees are required to clock out before leaving the premises.",
+     "ex2zh": "所有員工離開場所前必須打卡下班。"
+    },
+    {
+     "w": "fill in for someone",
+     "pos": "v. phr.",
+     "zh": "幫某人代班",
+     "syn2": "cover for sb, cover sb's shift, take sb's shift, substitute for sb",
+     "note": "四種說法都表示代班：(1) fill in for (2) cover for (3) cover sb's shift (4) take sb's shift",
+     "ex": "I will be on paternity leave for three months. Mark will fill in for me.",
+     "exzh": "我將請三個月的陪產假，Mark 會代我的班。",
+     "ex2": "Could you cover for me on Friday? I have a doctor's appointment.",
+     "ex2zh": "你週五可以幫我代班嗎？我有醫生預約。"
+    },
+    {
+     "w": "fill someone's position",
+     "pos": "v. phr.",
+     "zh": "填補某人的職位",
+     "syn2": "fill a vacancy, fill a vacant position",
+     "note": "和 fill in for sb（暫時代班）不同：fill a position 是正式補上職缺。講義例句寫成 fill in Steve's position，這裡依一般用法寫 fill Steve's position。",
+     "ex": "We have found an adequate candidate to fill Steve's position in terms of skills and availability.",
+     "exzh": "以技能和可上班時間來說，我們已經找到合適的人選來填補 Steve 的職位。",
+     "ex2": "It took us three months to fill the vacant position.",
+     "ex2zh": "我們花了三個月才補上那個空缺。"
+    },
+    {
+     "w": "shift",
+     "pos": "n./v.",
+     "zh": "（n.）輪班；班次 / （v.）改變；轉移",
+     "syn2": "work period, rotation",
+     "note": "日班 day shift / 晚班 evening shift / 大夜班 graveyard shift；work in shifts = 輪班工作；shift (v.) = 轉移/改變",
+     "ex": "Most assembly line workers work in shifts.",
+     "exzh": "多數的生產線工作人員是採輪班工作制度的。",
+     "ex2": "Industry experts argue that a recent shift in consumer awareness is impacting the beauty industry.",
+     "ex2zh": "產業專家表示，近年來消費者意識的轉變正在衝擊美容產業。"
+    },
+    {
+     "w": "roster",
+     "pos": "n.",
+     "zh": "執勤表；班表；名單",
+     "syn2": "schedule, duty roster, rota",
+     "note": "duty roster = 執勤表；on the roster = 在名單上；roster of employees = 員工名單",
+     "ex": "If you look on the duty roster, you'll see when you're working.",
+     "exzh": "你看看勤務簿就知道什麼時候該你上班了。",
+     "ex2": "The manager posted the new roster for the holiday season.",
+     "ex2zh": "主管張貼了假日季節的新班表。"
+    },
+    {
+     "w": "long weekend",
+     "pos": "n.",
+     "zh": "連假；長週末",
+     "syn2": "extended weekend, holiday weekend",
+     "note": "美式英文：long weekend 包含連假的週末；連假也可說 extended holiday",
+     "ex": "Do you have any plans for the long weekend?",
+     "exzh": "連假你有什麼計畫嗎？",
+     "ex2": "Many people travel during the long weekend in October.",
+     "ex2zh": "許多人在十月的連假期間旅遊。"
+    }
+   ]
+  },
+  {
+   "group": "主題字彙 (6) 公司招募、應徵工作",
+   "words": [
+    {
+     "w": "assessment",
+     "pos": "n.",
+     "zh": "評估；估價",
+     "syn2": "appraisal, evaluation",
+     "note": "assess (v.) 評估；performance assessment = 績效評估",
+     "ex": "The specialist's assessment of the patient's condition was consistent with the general practitioner's.",
+     "exzh": "專科醫生對病情的評估和家醫科醫生一致。",
+     "ex2": "The owners claimed the tax assessment on their house was too high.",
+     "ex2zh": "屋主認為他們房子的稅額評估太高。"
+    },
+    {
+     "w": "candidate",
+     "pos": "n.",
+     "zh": "應徵者；候選人",
+     "syn2": "applicant, contender",
+     "note": "常見搭配：ideal / potential / prospective / promising / successful candidate",
+     "ex": "The telephone interview saves employers time and eliminates unsuitable candidates.",
+     "exzh": "電話面試替雇主節省時間，也能淘汰不合適的應徵者。",
+     "ex2": "The ideal candidates are required to have a degree in accounting.",
+     "ex2zh": "理想的應徵者需具備會計學位。"
+    },
+    {
+     "w": "cover letter",
+     "pos": "n.",
+     "zh": "求職信",
+     "syn2": "letter of application",
+     "note": "美式 cover letter；英式也說 covering letter",
+     "ex": "The cover letter can help employers get a better understanding of job candidates' communication and writing skills.",
+     "exzh": "求職信能幫助雇主了解應徵者的溝通和寫作能力。",
+     "ex2": "Please submit your résumé along with a cover letter.",
+     "ex2zh": "請連同求職信一起繳交履歷。"
+    },
+    {
+     "w": "interview",
+     "pos": "n./v.",
+     "zh": "面試",
+     "syn2": "interviewer 面試官, interviewee 受面試者",
+     "note": "interview panel 面試小組；interview question 面試問題",
+     "ex": "I have an interview for an editor position at New York Times Magazine tomorrow.",
+     "exzh": "我明天有一個紐約時報雜誌編輯職位的面試。",
+     "ex2": "The interview panel asked me about my previous projects.",
+     "ex2zh": "面試小組問了我以前做過的專案。"
+    },
+    {
+     "w": "prospect",
+     "pos": "n./adj.",
+     "zh": "（n.）前景；候選人；可能性 / prospective（adj.）潛在的",
+     "syn2": "potential, outlook, possibility",
+     "note": "prospective (adj.) 潛在的；prospective buyers/clients/employees = 潛在買家/客戶/員工",
+     "ex": "You should apply for jobs that have good prospects for the future.",
+     "exzh": "你應該申請未來有良好前景的工作。",
+     "ex2": "Is there any prospect of the weather improving this weekend?",
+     "ex2zh": "這個週末天氣有可能好轉嗎？"
+    },
+    {
+     "w": "qualification",
+     "pos": "n.",
+     "zh": "資歷；條件；資格",
+     "syn2": "credential, requirement, eligibility",
+     "note": "qualifications (複數) = 資歷；qualified (adj.) = 有資格的；meet the qualifications = 符合資格",
+     "ex": "I want this job, but I don't have the qualifications required for it.",
+     "exzh": "我想要這份工作，但我沒有這份工作所要求的資歷。",
+     "ex2": "Fluency in English and good communication skills are important qualifications.",
+     "ex2zh": "流利的英語和良好的溝通技巧是重要的資格條件。"
+    },
+    {
+     "w": "qualified",
+     "pos": "adj.",
+     "zh": "有資格的；勝任的",
+     "syn2": "eligible, competent, certified",
+     "note": "be qualified for = 有資格做；qualified + 職業（a qualified accountant 合格的會計師）",
+     "ex": "It was hard to choose between these two candidates. They were equally qualified.",
+     "exzh": "很難在這兩個求職者之間做出選擇。他們同樣符合資格。",
+     "ex2": "Only qualified engineers may inspect the equipment.",
+     "ex2zh": "只有合格的工程師才能檢查設備。"
+    },
+    {
+     "w": "recruit",
+     "pos": "v./n.",
+     "zh": "（v.）招募 / （n.）新進員工",
+     "syn2": "hire, headhunt, enlist",
+     "note": "recruitment (n.) 招募；recruiter (n.) 招募人員；recruitment drive = 大規模招募活動",
+     "ex": "We need to start looking at recruiting some new staff members over the summer.",
+     "exzh": "我們需要開始考慮在夏天招聘一些新員工。",
+     "ex2": "The company launched a major recruitment drive to fill 200 positions.",
+     "ex2zh": "公司發起了一次大規模招募活動，以填補200個職位。"
+    },
+    {
+     "w": "resume / résumé",
+     "pos": "n./v.",
+     "zh": "（n.）履歷表 / （v.）繼續；恢復",
+     "syn2": "CV (curriculum vitae), work history",
+     "note": "resume (v.) = 恢復/繼續（resume production/operations）；résumé (n.) = 履歷表",
+     "ex": "Having a big-name school on your resume really helps open doors.",
+     "exzh": "在你的履歷放上一所知名學校真的有助於獲得面試機會。",
+     "ex2": "After a pause in Q1, the global economic expansion has resumed in Q2.",
+     "ex2zh": "在第一季暫停後，全球經濟擴張在第二季已恢復。"
+    },
+    {
+     "w": "accomplish / accomplishment",
+     "pos": "v./n.",
+     "zh": "（v.）完成；達成 / （n.）成就",
+     "syn2": "achieve, attain / achievement, feat",
+     "note": "accomplish = 完成（任務）；achievement = 成就（個人）；accomplishment 強調持續努力後的成果",
+     "ex": "This is a difficult task, but I have faith that they will accomplish it.",
+     "exzh": "這是一項艱鉅的任務，但我相信他們能夠完成。",
+     "ex2": "Finishing this marathon was her greatest accomplishment of the year.",
+     "ex2zh": "完成這場馬拉松是她今年最大的成就。"
+    },
+    {
+     "w": "accomplished",
+     "pos": "adj.",
+     "zh": "有造詣的；熟練的",
+     "syn2": "skilled, talented, expert",
+     "note": "注意和 accomplishment (n.) 成就區分",
+     "ex": "Michael is an accomplished classical violinist.",
+     "exzh": "Michael 是一位很有造詣的古典小提琴家。",
+     "ex2": "She is an accomplished public speaker.",
+     "ex2zh": "她是一位很有經驗的演講者。"
+    },
+    {
+     "w": "competency",
+     "pos": "n.",
+     "zh": "能力；勝任程度",
+     "syn2": "competence, capability, skill",
+     "note": "講義沒有例句，這兩句是補充的。core competency = 核心能力",
+     "ex": "The training program focuses on core competencies such as communication and problem-solving.",
+     "exzh": "訓練課程著重溝通、解決問題等核心能力。",
+     "ex2": "Applicants must demonstrate competency in data analysis.",
+     "ex2zh": "應徵者必須展現資料分析的能力。"
+    },
+    {
+     "w": "fill the position",
+     "pos": "v. phr.",
+     "zh": "填補職位",
+     "syn2": "fill a vacancy",
+     "note": "be filled 被動常見：The position has been filled. = 職缺已補滿",
+     "ex": "We are currently looking for a qualified accountant to fill the position immediately.",
+     "exzh": "我們正在找合格的會計師立即補上這個職位。",
+     "ex2": "The position was filled by an internal candidate.",
+     "ex2zh": "這個職位由內部人選補上了。"
+    },
+    {
+     "w": "good fit",
+     "pos": "n.",
+     "zh": "合適人選；合適的東西",
+     "syn2": "suitable match, right person",
+     "note": "面試常用：a good fit for the role / company",
+     "ex": "I think that my skills and experience are a good fit for what you're looking for.",
+     "exzh": "我認為我的技能和經驗很適合您要找的條件。",
+     "ex2": "We don't think she would be a good fit for our team culture.",
+     "ex2zh": "我們覺得她不太適合我們團隊的文化。"
+    },
+    {
+     "w": "prerequisite",
+     "pos": "n.",
+     "zh": "先決條件；必備條件",
+     "syn2": "requirement, precondition, must-have",
+     "note": "= requirement；a prerequisite for = ...的先決條件；prerequisite course = 必修先修課",
+     "ex": "A bachelor's degree in a related field is a prerequisite for this job.",
+     "exzh": "相關領域的學士學位是這份工作的先決條件。",
+     "ex2": "Completion of the introductory course is a prerequisite for the advanced seminar.",
+     "ex2zh": "完成入門課程是參加進階研討會的先決條件。"
+    },
+    {
+     "w": "proficiency / proficient",
+     "pos": "n./adj.",
+     "zh": "（n.）精通；熟練 / （adj.）精通的",
+     "syn2": "fluency, expertise / skilled, competent",
+     "note": "proficient in + 語言/工具；language proficiency = 語言能力；proficiency test = 能力測驗",
+     "ex": "We're looking for someone proficient in Microsoft Office and Adobe Photoshop.",
+     "exzh": "我們正在尋找一位精通 Microsoft Office 和 Adobe Photoshop 的人。",
+     "ex2": "Language proficiency is preferred but not required for this position.",
+     "ex2zh": "具備語言能力為佳，但此職位並非必要條件。"
+    },
+    {
+     "w": "stand out",
+     "pos": "v. phr.",
+     "zh": "突出；脫穎而出",
+     "syn2": "distinguish oneself, excel, be conspicuous",
+     "note": "stand out from = 從...中脫穎而出；stand out from the crowd = 與眾不同；outstanding (adj.) = 傑出的",
+     "ex": "One of the things that stood out about this hotel was its welcoming atmosphere.",
+     "exzh": "讓這家飯店脫穎而出的地方是它真正熱情的氛圍。",
+     "ex2": "Her innovative approach helped her stand out from the other candidates.",
+     "ex2zh": "她的創新方式幫助她從其他應徵者中脫穎而出。"
+    },
+    {
+     "w": "vacancy",
+     "pos": "n.",
+     "zh": "（職位）空缺；（房間）空房",
+     "syn2": "opening, position available",
+     "note": "No Vacancies = 客滿（旅館標誌）；fill a vacancy = 填補空缺；job vacancy = 職缺",
+     "ex": "There is no vacancy for a full-time job at the moment.",
+     "exzh": "現在沒有全職職位的空缺。",
+     "ex2": "The hotel displayed a \"No Vacancies\" sign for the entire holiday weekend.",
+     "ex2zh": "整個假日週末，飯店都掛著「客滿」的牌子。"
+    }
+   ]
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "vq",
+   "prefix": "⑤ ",
+   "title": "高分字彙練習",
+   "qs": [
+    {
+     "q": "_______ this year's increase in sales at Marin Furniture, it is obvious that its new marketing campaign was a big success.",
+     "o": [
+      "Nevertheless",
+      "Along",
+      "So that",
+      "Given"
+     ],
+     "a": 3,
+     "e": "(D) Given（鑑於；考慮到）介詞。Given + N = 鑑於...。(A) Nevertheless 儘管如此；(B) Along 沿著；(C) So that 為了，均不符。",
+     "on": [
+      {
+       "word": "Nevertheless",
+       "zh": "儘管如此；然而",
+       "syn": "however, nonetheless",
+       "ex": "The project was delayed. Nevertheless, the team delivered excellent results."
+      },
+      {
+       "word": "Along",
+       "zh": "沿著；一起",
+       "syn": "beside, alongside",
+       "ex": "We walked along the river for about an hour."
+      },
+      {
+       "word": "So that",
+       "zh": "為了（表目的）",
+       "syn": "in order that",
+       "ex": "She left early so that she could catch the first train."
+      },
+      {
+       "word": "Given",
+       "zh": "鑑於；考慮到（介詞）",
+       "syn": "considering, in light of",
+       "ex": "Given the company's strong performance, a bonus is expected."
+      }
+     ]
+    },
+    {
+     "q": "In order to _______ the Chinese market, the headquarters of the company is now hiring newly graduated Chinese university students.",
+     "o": [
+      "aim",
+      "intend",
+      "pursue",
+      "progress"
+     ],
+     "a": 2,
+     "e": "(C) pursue（追求；積極拓展）。pursue the Chinese market = 積極開拓中國市場。(A) aim at/for；(B) intend to do；(D) progress 不及物，均不如 pursue 精確。",
+     "on": [
+      {
+       "word": "aim",
+       "zh": "瞄準；以...為目標（搭配 at/for）",
+       "syn": "target, intend",
+       "ex": "The campaign aims at attracting younger consumers."
+      },
+      {
+       "word": "intend",
+       "zh": "打算；意圖（搭配 to do）",
+       "syn": "plan, mean to",
+       "ex": "We intend to expand into three new markets next year."
+      },
+      {
+       "word": "pursue",
+       "zh": "追求；從事；拓展",
+       "syn": "seek, chase, go after",
+       "ex": "The company is actively pursuing opportunities in Southeast Asia."
+      },
+      {
+       "word": "progress",
+       "zh": "進步；進展（通常不及物）",
+       "syn": "advance, move forward",
+       "ex": "The negotiations are progressing well."
+      }
+     ]
+    },
+    {
+     "q": "A team of consultants was hired to find a _______ solution to the problem of an unusually high number of defects from the production line.",
+     "o": [
+      "capable",
+      "viable",
+      "limited",
+      "collaborative"
+     ],
+     "a": 1,
+     "e": "(B) viable（可行的；切實可行的）。a viable solution = 一個可行的解決方案。(A) capable 修飾人；(C) limited 有限的；(D) collaborative 合作的，均不符。",
+     "on": [
+      {
+       "word": "capable",
+       "zh": "有能力的；能幹的（通常修飾人）",
+       "syn": "competent, able, skilled",
+       "ex": "We need a capable manager to lead the new division."
+      },
+      {
+       "word": "viable",
+       "zh": "可行的；切實可行的",
+       "syn": "feasible, workable, practicable",
+       "ex": "The team presented three viable options for reducing costs."
+      },
+      {
+       "word": "limited",
+       "zh": "有限的；受限制的",
+       "syn": "restricted, scarce",
+       "ex": "We have limited resources available for this project."
+      },
+      {
+       "word": "collaborative",
+       "zh": "合作的；協作的",
+       "syn": "cooperative, joint",
+       "ex": "A collaborative approach is essential for this cross-departmental project."
+      }
+     ]
+    },
+    {
+     "q": "It is the manager's _______ to ensure that evaluations are submitted by May 31.",
+     "o": [
+      "permission",
+      "expertise",
+      "understanding",
+      "responsibility"
+     ],
+     "a": 3,
+     "e": "(D) responsibility（責任）。it is sb's responsibility to do = 做某事是某人的責任。(A) permission 許可；(B) expertise 專業知識；(C) understanding 理解，均不符。",
+     "on": [
+      {
+       "word": "permission",
+       "zh": "許可；批准",
+       "syn": "authorization, consent",
+       "ex": "You need permission from your supervisor to access those files."
+      },
+      {
+       "word": "expertise",
+       "zh": "專業知識；專長",
+       "syn": "knowledge, skill",
+       "ex": "Her expertise in finance made her the ideal candidate."
+      },
+      {
+       "word": "understanding",
+       "zh": "理解；認識",
+       "syn": "comprehension, grasp",
+       "ex": "She has a thorough understanding of the local market."
+      },
+      {
+       "word": "responsibility",
+       "zh": "責任；義務",
+       "syn": "duty, obligation",
+       "ex": "It is the team leader's responsibility to ensure all deadlines are met."
+      }
+     ]
+    },
+    {
+     "q": "Sales of the new line of wearable devices have been overwhelmingly successful, so the marketing campaign will _______ move forward as planned.",
+     "o": [
+      "frequently",
+      "properly",
+      "therefore",
+      "suitably"
+     ],
+     "a": 2,
+     "e": "(C) therefore（因此）因果連接副詞。前句說銷售非常成功，therefore 引出結果。(A) frequently 頻繁地；(B) properly 適當地；(D) suitably 合適地，均不符邏輯。",
+     "on": [
+      {
+       "word": "frequently",
+       "zh": "頻繁地；經常地",
+       "syn": "often, regularly",
+       "ex": "Customers frequently ask about our return policy."
+      },
+      {
+       "word": "properly",
+       "zh": "適當地；正確地",
+       "syn": "correctly, appropriately",
+       "ex": "Make sure all equipment is properly maintained."
+      },
+      {
+       "word": "therefore",
+       "zh": "因此；所以",
+       "syn": "thus, consequently, as a result",
+       "ex": "The project was delayed; therefore, the deadline was extended."
+      },
+      {
+       "word": "suitably",
+       "zh": "適當地；合適地",
+       "syn": "appropriately, fittingly",
+       "ex": "The candidate was suitably qualified for the senior role."
+      }
+     ]
+    },
+    {
+     "q": "The approval of governmental subsidies was _______ news for farmers who had not been prepared for crop failure caused by inclement weather.",
+     "o": [
+      "prominent",
+      "motivated",
+      "encouraging",
+      "accomplished"
+     ],
+     "a": 2,
+     "e": "(C) encouraging（令人鼓舞的）。encouraging news = 令人振奮的消息。(A) prominent 顯著的；(B) motivated 修飾人；(D) accomplished 修飾人，均不符。",
+     "on": [
+      {
+       "word": "prominent",
+       "zh": "顯著的；重要的",
+       "syn": "notable, distinguished",
+       "ex": "She is a prominent figure in the renewable energy sector."
+      },
+      {
+       "word": "motivated",
+       "zh": "有動力的（修飾人）",
+       "syn": "driven, enthusiastic",
+       "ex": "The team is highly motivated to achieve this quarter's targets."
+      },
+      {
+       "word": "encouraging",
+       "zh": "令人鼓舞的",
+       "syn": "promising, heartening, positive",
+       "ex": "The early trial results are very encouraging."
+      },
+      {
+       "word": "accomplished",
+       "zh": "有造詣的（修飾人）",
+       "syn": "skilled, talented",
+       "ex": "She is an accomplished pianist who has performed internationally."
+      }
+     ]
+    },
+    {
+     "q": "The young executive has devoted much time and effort to increasing sales and has achieved _______ results.",
+     "o": [
+      "preceding",
+      "outstanding",
+      "prestigious",
+      "exterior"
+     ],
+     "a": 1,
+     "e": "(B) outstanding（傑出的）。outstanding results = 傑出的成果。(A) preceding 前面的；(C) prestigious 有聲望的（修飾機構）；(D) exterior 外部的，均不符。",
+     "on": [
+      {
+       "word": "preceding",
+       "zh": "前面的；先前的",
+       "syn": "previous, prior",
+       "ex": "Please review the preceding chapter before the class."
+      },
+      {
+       "word": "outstanding",
+       "zh": "傑出的 / 未付清的",
+       "syn": "exceptional / pending",
+       "ex": "She delivered an outstanding performance this quarter."
+      },
+      {
+       "word": "prestigious",
+       "zh": "有聲望的（修飾機構/獎項）",
+       "syn": "reputable, renowned",
+       "ex": "She won a prestigious award for her research."
+      },
+      {
+       "word": "exterior",
+       "zh": "外部的",
+       "syn": "outer, external",
+       "ex": "The exterior of the building was recently repainted."
+      }
+     ]
+    },
+    {
+     "q": "The company made long-term plans, but was unable to _______ them due to a lack of qualified personnel.",
+     "o": [
+      "succeed",
+      "implement",
+      "specify",
+      "dispatch"
+     ],
+     "a": 1,
+     "e": "(B) implement（實施；執行）。implement plans = 實施計劃。(A) succeed 不及物；(C) specify 指定；(D) dispatch 派遣，均不符。",
+     "on": [
+      {
+       "word": "succeed",
+       "zh": "成功（通常不及物）",
+       "syn": "achieve, accomplish",
+       "ex": "We succeeded in launching the product on time."
+      },
+      {
+       "word": "implement",
+       "zh": "實施；執行；落實",
+       "syn": "carry out, execute",
+       "ex": "The new HR policy will be implemented starting next month."
+      },
+      {
+       "word": "specify",
+       "zh": "指定；說明；詳述",
+       "syn": "state clearly, define",
+       "ex": "Please specify your preferred delivery date on the form."
+      },
+      {
+       "word": "dispatch",
+       "zh": "派遣；發送",
+       "syn": "send, deploy, ship",
+       "ex": "The team was dispatched to the site immediately after the incident."
+      }
+     ]
+    },
+    {
+     "q": "There were many new job _______ at the airline company because several new foreign routes had been added.",
+     "o": [
+      "agencies",
+      "dealings",
+      "undertakings",
+      "openings"
+     ],
+     "a": 3,
+     "e": "(D) openings（職缺；空缺）= vacancies，多益超高頻詞。(A) agencies 機構；(B) dealings 交易；(C) undertakings 事業，均不符。",
+     "on": [
+      {
+       "word": "agency",
+       "zh": "機構；代理商；仲介",
+       "syn": "organization, bureau",
+       "ex": "She found her job through a recruitment agency."
+      },
+      {
+       "word": "dealings",
+       "zh": "交易；往來",
+       "syn": "transactions, business",
+       "ex": "The company has had dealings with clients in over 20 countries."
+      },
+      {
+       "word": "undertaking",
+       "zh": "（承擔的）工作；事業",
+       "syn": "venture, project",
+       "ex": "Building the new bridge was a massive undertaking."
+      },
+      {
+       "word": "opening",
+       "zh": "職缺；空缺",
+       "syn": "vacancy, position",
+       "ex": "We currently have several openings in our customer service department."
+      }
+     ]
+    },
+    {
+     "q": "An unexpected _______ of the research showed that working women under the age of 50 were three times better at coping with stress than their male counterparts.",
+     "o": [
+      "condition",
+      "status",
+      "finding",
+      "belief"
+     ],
+     "a": 2,
+     "e": "(C) finding（研究發現）名詞。findings of a study = 研究結果，多益高頻搭配。(A) condition 狀況；(B) status 狀態；(D) belief 信念，均不符。",
+     "on": [
+      {
+       "word": "condition",
+       "zh": "狀況；條件",
+       "syn": "state, circumstance",
+       "ex": "The equipment is in excellent condition."
+      },
+      {
+       "word": "status",
+       "zh": "狀態；地位",
+       "syn": "position, standing",
+       "ex": "Please check the status of your order online."
+      },
+      {
+       "word": "finding",
+       "zh": "研究發現（常用複數 findings）",
+       "syn": "result, conclusion, discovery",
+       "ex": "The findings of the study were published in a leading journal."
+      },
+      {
+       "word": "belief",
+       "zh": "信念；信仰",
+       "syn": "conviction, opinion",
+       "ex": "It is her firm belief that honesty is the best policy."
+      }
+     ]
+    },
+    {
+     "q": "_______ for travel expenses can be received at the administrative office provided that claims are accompanied by receipts.",
+     "o": [
+      "Reimbursement",
+      "Account",
+      "Booking",
+      "Reward"
+     ],
+     "a": 0,
+     "e": "(A) Reimbursement（報銷；退款）。reimbursement for travel expenses = 差旅費報銷，多益核心詞。(B) Account 帳戶；(C) Booking 預訂；(D) Reward 獎勵，均不符。",
+     "on": [
+      {
+       "word": "reimbursement",
+       "zh": "報銷；退款；補償",
+       "syn": "refund, repayment",
+       "ex": "Submit your receipts to receive reimbursement within 10 business days."
+      },
+      {
+       "word": "account",
+       "zh": "帳戶；帳目",
+       "syn": "record, statement",
+       "ex": "Please send the invoice to the accounts department."
+      },
+      {
+       "word": "booking",
+       "zh": "預訂；預約",
+       "syn": "reservation, appointment",
+       "ex": "All bookings must be made at least 48 hours in advance."
+      },
+      {
+       "word": "reward",
+       "zh": "獎勵；報酬",
+       "syn": "incentive, bonus",
+       "ex": "The company offers rewards for employees who refer successful candidates."
+      }
+     ]
+    },
+    {
+     "q": "Please _______ three business days for one of the trained professionals at Taylor Tax Services to reply to questions sent by e-mail.",
+     "o": [
+      "remind",
+      "adjust",
+      "allow",
+      "regard"
+     ],
+     "a": 2,
+     "e": "(C) allow（請預留）。Please allow + 時間 = 請預留...時間，多益商業英文高頻表達。(A) remind 提醒；(B) adjust 調整；(D) regard 認為，均不符。",
+     "on": [
+      {
+       "word": "remind",
+       "zh": "提醒；使想起",
+       "syn": "alert, notify",
+       "ex": "I'd like to remind everyone that the deadline is this Friday."
+      },
+      {
+       "word": "adjust",
+       "zh": "調整；適應",
+       "syn": "modify, change, adapt",
+       "ex": "Please adjust your schedule to accommodate the new meeting time."
+      },
+      {
+       "word": "allow",
+       "zh": "允許；預留（時間）",
+       "syn": "permit, set aside",
+       "ex": "Please allow 5-7 business days for delivery."
+      },
+      {
+       "word": "regard",
+       "zh": "認為；問候",
+       "syn": "consider, view",
+       "ex": "We regard customer feedback as invaluable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "prefix": "⑥ ",
+   "title": "閱讀小考 Part 5",
+   "qs": [
+    {
+     "q": "Bon-hwa's Knits announced plans _______ this week to move its Highland Springs store to downtown Richmond.",
+     "o": [
+      "toward",
+      "both",
+      "passing",
+      "earlier"
+     ],
+     "a": 3,
+     "e": "(D) earlier（較早前）副詞。plans announced earlier this week = 本週稍早宣布的計劃。(A) toward 朝向；(B) both 兩者；(C) passing 經過的，均不符。",
+     "vn": [
+      {
+       "word": "earlier (adv.)",
+       "note": "較早前；稍早；earlier this week/month = 本週/本月稍早",
+       "ex": "The merger was announced earlier this year."
+      }
+     ]
+    },
+    {
+     "q": "Contractors working on municipal projects must _______ with the city's rules concerning fair hiring practices.",
+     "o": [
+      "suggest",
+      "assume",
+      "comply",
+      "convey"
+     ],
+     "a": 2,
+     "e": "(C) comply（遵守）。comply with = 遵守（法規/規定），多益超高頻搭配。(A) suggest 建議；(B) assume 假設；(D) convey 傳達，均不符。",
+     "vn": [
+      {
+       "word": "comply with",
+       "note": "遵守；符合；comply with rules/regulations/laws；compliance (n.) 合規",
+       "ex": "All suppliers must comply with our environmental standards."
+      }
+     ]
+    },
+    {
+     "q": "Regional farmers have _______ applied the latest technology to this year's crop-growing practices.",
+     "o": [
+      "success",
+      "successes",
+      "successful",
+      "successfully"
+     ],
+     "a": 3,
+     "e": "(D) successfully（成功地）副詞。修飾動詞 applied，需副詞。(A)(B) 名詞；(C) 形容詞，均不修飾動詞。",
+     "vn": [
+      {
+       "word": "successfully (adv.)",
+       "note": "成功地；success → successful → successfully",
+       "ex": "The team successfully completed the project ahead of schedule."
+      }
+     ]
+    },
+    {
+     "q": "The Grovestreet Gazette always publishes corrections as soon as they are brought to our _______.",
+     "o": [
+      "benefit",
+      "belief",
+      "attention",
+      "demand"
+     ],
+     "a": 2,
+     "e": "(C) attention（注意）。bring sth to sb's attention = 讓某人注意到某事，固定搭配。(A) benefit；(B) belief；(D) demand，均不符。",
+     "vn": [
+      {
+       "word": "bring sth to sb's attention",
+       "note": "讓某人注意到某事；draw attention to = 引起注意",
+       "ex": "Thank you for bringing this error to our attention."
+      }
+     ]
+    },
+    {
+     "q": "Furnikor's legal department is staying in contact with _______ authorities to ensure that the new building meets all regulations.",
+     "o": [
+      "location",
+      "locating",
+      "locate",
+      "local"
+     ],
+     "a": 3,
+     "e": "(D) local（當地的）形容詞。修飾名詞 authorities，local authorities = 地方當局。(A) 名詞；(B) 現在分詞；(C) 動詞，均不修飾名詞。",
+     "vn": [
+      {
+       "word": "local authorities",
+       "note": "地方當局；地方政府",
+       "ex": "The project was approved by the local authorities last month."
+      }
+     ]
+    },
+    {
+     "q": "Samantha's Sandwiches was able to find a new manager _______ two weeks of Mr. Han's retirement.",
+     "o": [
+      "since",
+      "except",
+      "during",
+      "within"
+     ],
+     "a": 3,
+     "e": "(D) within（在...之內）。within two weeks of = 在...兩週之內。(A) since 需完成式；(B) except 除了；(C) during 在...期間（後接事件名詞），均不符。",
+     "vn": [
+      {
+       "word": "within (prep.)",
+       "note": "在...之內；不超過；within two weeks / within budget",
+       "ex": "We aim to respond to all inquiries within 24 hours."
+      }
+     ]
+    },
+    {
+     "q": "Reanta Financial Group provides funding to entrepreneurs who do not have _______ to traditional loans.",
+     "o": [
+      "access",
+      "accessibility",
+      "accessible",
+      "accessing"
+     ],
+     "a": 0,
+     "e": "(A) access（使用權；管道）名詞。have access to = 能夠使用/獲得，固定搭配。(B) accessibility 較抽象；(C) 形容詞；(D) 動名詞，均不如 access 精確。",
+     "vn": [
+      {
+       "word": "have access to",
+       "note": "能夠使用；獲得管道；access to loans/information = 獲得...的管道",
+       "ex": "Not all small businesses have easy access to traditional bank loans."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "prefix": "⑦ ",
+   "title": "閱讀小考 Part 6",
+   "passageImg": "img/p6.jpg",
+   "nums": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "qs": [
+    {
+     "q": "Ms. Aham _______ it a point to walk every day, at least for one mile, around her neighborhood.",
+     "o": [
+      "made",
+      "makes",
+      "will make",
+      "had made"
+     ],
+     "a": 1,
+     "e": "(B) makes（現在式）。文章描述習慣性行為，用現在簡單式。make it a point to do sth = 刻意做某事；主詞第三人稱單數需加 s。",
+     "vn": [
+      {
+       "word": "make it a point to do",
+       "note": "刻意；特地；強調有意識地去做某事",
+       "ex": "She makes it a point to reply to all emails within the same day."
+      }
+     ]
+    },
+    {
+     "q": "...now I just walk _______.",
+     "o": [
+      "anything",
+      "something",
+      "everywhere",
+      "elsewhere"
+     ],
+     "a": 2,
+     "e": "(C) everywhere（到處）副詞。她取消健身房、把車留在車道，「到處走路」，呼應步行為主的生活方式。(A) anything；(B) something；(D) elsewhere 在別處，均不符語境。",
+     "vn": [
+      {
+       "word": "everywhere (adv.)",
+       "note": "到處；各處；= all over the place",
+       "ex": "The brand is now sold everywhere from supermarkets to boutiques."
+      }
+     ]
+    },
+    {
+     "q": "選擇最適合插入的句子（\"The natural surroundings inspire me. _______ .\"）",
+     "o": [
+      "I'm always sure to wear a coat.",
+      "It probably won't be this way for long.",
+      "I expect to return to work next month.",
+      "This is especially true in the springtime."
+     ],
+     "a": 3,
+     "e": "(D) This is especially true in the springtime.（春天時尤其如此。）前句說「自然環境啟發我」，(D) 補充「春天時尤其明顯」，語意最連貫。(A)(B)(C) 均與自然環境的語境無關。",
+     "vn": [
+      {
+       "word": "especially (adv.)",
+       "note": "尤其；特別是；especially true = 尤其如此",
+       "ex": "The garden is beautiful, especially in the spring."
+      }
+     ]
+    },
+    {
+     "q": "Ms. Aham _______ feels more confidence in her ideas and is better able to focus on her goals.",
+     "o": [
+      "consequently",
+      "summarily",
+      "adversely",
+      "briefly"
+     ],
+     "a": 0,
+     "e": "(A) consequently（因此；結果）。前文說走路幫助她準備一天、發現創意，consequently 她對想法更有信心。(B) summarily 立即地；(C) adversely 負面地（語意相反）；(D) briefly 簡短地，均不符。",
+     "vn": [
+      {
+       "word": "consequently (adv.)",
+       "note": "因此；作為結果；= as a result, therefore",
+       "ex": "The factory was shut down; consequently, 200 workers lost their jobs."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
