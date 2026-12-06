@@ -261,7 +261,8 @@ rd = {'id': 's4', 'title': '⑤ Reading and speaking　Worlds apart', 'blocks': 
      'ans': [vk_right.index(w) for w in vk_ans_w], 'spkRight': True, 'spkLeft': False},
     {'h': '6. Vocabulary work — the Qus', 'type': 'match', 'left': vq_left, 'right': vq_right,
      'ans': [vq_right.index(w) for w in vq_ans_w], 'spkRight': True, 'spkLeft': False},
-    {'h': 'What do you think?', 'type': 'list', 'items': [{'en': x} for x in
+    {'h': 'What do you think?', 'type': 'img', 'src': 'img/map.jpg', 'caption': '課本 p11 地圖：Kenya 與 China'},
+    {'type': 'list', 'items': [{'en': x} for x in
         ['In what ways are these families typical of their country?', 'What is a typical family in your country? Is there such a thing?', 'Is your family typical? Why/Why not?']]},
 ]}
 
@@ -319,7 +320,7 @@ lq = [('What nationality are Xabier and his parents, Ana and Teo? Which city do 
       ('What does Ana think are the pros and cons of bringing up a family in another country?',
        "Pro: you can take the best things from both cultures. Con: her sons will never feel 100% English because their parents aren't English.", 'T1.8')]
 ls_ = {'id': 's5', 'title': '⑥ Listening and speaking　A world in one family', 'cont': '連續播放 T1.7–T1.8', 'blocks': [
-    {'type': 'text', 'html': '<div class="pimg"><img src="img/xabier.jpg" alt="Xabier, Ana, Teo and James"></div>'
+    {'type': 'text', 'html': '<div class="pimg"><img src="img/flags.jpg" alt="flags" style="max-width:320px"></div><div class="pimg"><img src="img/xabier.jpg" alt="Xabier, Ana, Teo and James"></div>'
                             '<p>1. 你認識和外國人結婚的人嗎？他們有小孩嗎？<br>2. 照片中的家庭有<b>三種</b>國籍，怎麼會這樣？</p>'},
     {'h': '3–4. T1.7 Xabier ／ T1.8 Ana — answer the questions', 'type': 'qa', 'hide': True, 'num': True,
      'note': '先聽 T1.7 回答，答不出來的畫底線，再聽 T1.8 Ana 的訪問補齊。答案後面註明出自哪一段。',

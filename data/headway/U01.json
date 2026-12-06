@@ -1356,6 +1356,11 @@
     },
     {
      "h": "What do you think?",
+     "type": "img",
+     "src": "img/map.jpg",
+     "caption": "課本 p11 地圖：Kenya 與 China"
+    },
+    {
      "type": "list",
      "items": [
       {
@@ -1378,7 +1383,7 @@
    "blocks": [
     {
      "type": "text",
-     "html": "<div class=\"pimg\"><img src=\"img/xabier.jpg\" alt=\"Xabier, Ana, Teo and James\"></div><p>1. 你認識和外國人結婚的人嗎？他們有小孩嗎？<br>2. 照片中的家庭有<b>三種</b>國籍，怎麼會這樣？</p>"
+     "html": "<div class=\"pimg\"><img src=\"img/flags.jpg\" alt=\"flags\" style=\"max-width:320px\"></div><div class=\"pimg\"><img src=\"img/xabier.jpg\" alt=\"Xabier, Ana, Teo and James\"></div><p>1. 你認識和外國人結婚的人嗎？他們有小孩嗎？<br>2. 照片中的家庭有<b>三種</b>國籍，怎麼會這樣？</p>"
     },
     {
      "h": "3–4. T1.7 Xabier ／ T1.8 Ana — answer the questions",
