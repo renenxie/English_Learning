@@ -5,7 +5,7 @@ usage: python3 build_week.py WEEK.json OUT_DIR
   img/ and orig/ (photo crops, teacher's original audio) must already be in OUT_DIR.
 Then copy OUT_DIR to <repo>/多益/<id>/.
 """
-import json, os, sys
+import json, os, re, sys
 here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, here)
 from tts_lib import synth
@@ -48,6 +48,15 @@ for sec in D.get('sections', []):
                 if q.get('stemEn'):
                     texts.append(q['stemEn'])
                 texts += [v['ex'] for v in q.get('on', []) + q.get('vn', []) if v.get('ex')]
+        elif t == 'gap':
+            for i in b['items']:
+                if not b.get('noFull'):
+                    texts.append(i.get('say') or re.sub(r'\[([^\]|]+)[^\]]*\]', r'\1', i['t']))
+        elif t == 'match':
+            if b.get('spkLeft', True):
+                texts += b['left']
+            if b.get('spkRight'):
+                texts += b['right']
         elif t == 'tf':
             for d in b['sets']:
                 texts += ([d['q']] if d.get('q') else []) + [i['en'] for i in d['items']]
@@ -57,7 +66,8 @@ html = open(tpl, encoding='utf8').read()
 html = (html.replace('__DATA__', json.dumps(D, ensure_ascii=False))
             .replace('__TTS__', json.dumps(man, ensure_ascii=False))
             .replace('__ID__', D['id']).replace('__TITLE__', D['title'])
-            .replace('__WEEK__', str(D['week'])))
-name = f'{D["id"]} 多益第{D["week"]}週.html'
+            .replace('__PREFIX__', D.get('prefix', '多益'))
+            .replace('__TAG__', D.get('tag', f'多益．第 {D.get("week")} 週')))
+name = D.get('file') or f'{D["id"]} 多益第{D["week"]}週.html'
 open(os.path.join(outdir, name), 'w', encoding='utf8').write(html)
 print(name, len(man), 'audio clips')

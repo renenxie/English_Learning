@@ -24,4 +24,10 @@ Section types the week template supports (add new ones in `week_template.html`, 
   - `tf {sets:[{q, img, orig, items:[{en, ok, why, orig}]}]}` (✓/✗ statements)
   - `set {sets:[{title, orig, origQ, img, qs, nums, script, scriptNote, zh}]}` (Part 3/4 conversation or talk + graphic)
   - `passage {sets:[{title, img | text, qs, nums}]}` (Part 6/7)
-- `vocabTitle` overrides the vocab section heading
+  - `gap {items:[{t:'Where do you [come] from?', sp, e, say, orig}], bank, nonum, noFull}` — typed fill-in; `[a|b]` = accepted answers
+  - `match {left, right, ans:[index into right], e, spkLeft, spkRight}` — dropdown matching
+  - `script {title, orig, lines}` — collapsible tapescript with the original-audio button
+  - `qa` options: `hide` (answers behind a button, `hideLabel`), `num`, `note`
+- `vocabTitle` overrides the vocab section heading; `vocab` and `quizzes` are optional
+- Other books reuse this template: set `prefix`, `tag`, `label`, `file`, `store` (localStorage prefix), e.g. `data/headway/U01.json`
+  (built by `data/headway/build_U01.py`) → `Headway/U01/`. Hub lists Headway units from `data/headway.json`.

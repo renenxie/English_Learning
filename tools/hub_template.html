@@ -58,6 +58,7 @@ a.go:hover{background:var(--soft)}
 .wk b{display:block;font-size:14px;color:var(--ink)}
 .wk.ready{background:#fff;border-color:var(--to);color:var(--ink)}
 .wk.ready:hover{background:var(--to-soft)}
+.hw .wk.ready{border-color:#7a4fa0}.hw .wk.ready:hover{background:#f1ebf7}.hw .bar div{background:#7a4fa0}.tag.hw{background:#f1ebf7;color:#7a4fa0}
 .wk .bar{height:5px;background:#eee;border-radius:3px;margin-top:6px;overflow:hidden}
 .wk .bar div{height:100%;background:var(--to)}
 .pcbox{font-size:15px;color:var(--mute)}
@@ -122,6 +123,11 @@ a.go:hover{background:var(--soft)}
     <h2>📝 多益</h2>
     <div class="sub" id="toeicSub"></div>
     <div class="weeks" id="toeic"></div>
+  </section>
+  <section class="mod" style="--c:#7a4fa0;--soft:#f1ebf7">
+    <h2>📘 Headway</h2>
+    <div class="sub" id="hwSub"></div>
+    <div class="weeks hw" id="headway"></div>
   </section>
   <section class="mod" style="--c:var(--pc);--soft:var(--pc-soft)">
     <h2>🎧 Podcast</h2>
@@ -242,6 +248,19 @@ function renderToeic(){
   document.getElementById('toeicSub').textContent='戴爾英文：新多益實力衝刺 Advanced Course（Len Wang）．共 24 週，已建立 '+ready+' 週、完成 '+fin+' 週';
 }
 
+// ---------- Headway ----------
+function hwProgress(u){if(!u.page)return null; var n=0; u.secs.forEach(function(s){if(ls('headway:'+u.id+':sec:'+s))n++}); return {done:n,total:u.secs.length}}
+function renderHeadway(){
+  var U=H.headway||[], ready=U.filter(function(u){return u.page}).length, fin=0;
+  document.getElementById('headway').innerHTML=U.map(function(u){
+    var p=hwProgress(u); if(p&&p.done===p.total)fin++;
+    var inner='<b>Unit '+u.unit+'　'+esc(u.title)+'</b>'+esc(u.topics||'');
+    if(p) return '<a class="wk ready" href="'+encodeURI(u.page)+'">'+inner+'<div class="bar"><div style="width:'+(p.done/p.total*100)+'%"></div></div><div style="font-size:12px;color:#7a4fa0;margin-top:2px">'+p.done+'/'+p.total+' 節完成</div></a>';
+    return '<div class="wk">'+inner+'<div style="font-size:12px;margin-top:4px">尚未建立</div></div>';
+  }).join('');
+  document.getElementById('hwSub').textContent='New Headway Intermediate 4th edition．共 12 單元，已建立 '+ready+' 單元、完成 '+fin+' 單元';
+}
+
 // ---------- Speaking ----------
 function renderSpeaking(){
   var L=H.speaking.slice().sort(function(a,b){return b.date<a.date?-1:1});
@@ -259,6 +278,8 @@ function autoTasks(){
   var w=H.toeic.find(function(w){var p=wkProgress(w);return p&&p.done<p.total});
   if(w){var p=wkProgress(w); t.push({id:'toeic-'+w.id,tag:'to',tl:'多益',html:'<a href="'+encodeURI(w.page)+'">W'+('0'+w.week).slice(-2)+' '+esc(w.lecture)+'</a>（'+p.done+'/'+p.total+' 節）'})}
   else { var nx=H.toeic.find(function(w){return !w.page}); if(nx) t.push({id:'toeic-make-'+nx.id,tag:'to',tl:'多益',html:'請 Claude 建立 W'+('0'+nx.week).slice(-2)+'：'+esc(nx.lecture)}) }
+  var hu=(H.headway||[]).find(function(u){var p=hwProgress(u);return p&&p.done<p.total});
+  if(hu){var hp=hwProgress(hu); t.push({id:'hw-'+hu.id,tag:'hw',tl:'Headway',html:'<a href="'+encodeURI(hu.page)+'">Unit '+hu.unit+' '+esc(hu.title)+'</a>（'+hp.done+'/'+hp.total+' 節）'})}
   var last=H.speaking.filter(function(l){return l.report}).sort(function(a,b){return b.date<a.date?-1:1})[0];
   if(last) t.push({id:'sp-practice-'+last.id,tag:'sp',tl:'口說',html:'把<a href="'+encodeURI(last.report)+'#practice">「'+esc(last.title)+'」的 5 句</a>大聲念到順'});
   H.speaking.filter(function(l){return !l.report}).forEach(function(l){t.push({id:'sp-analyze-'+l.id,tag:'sp',tl:'口說',html:'請 Claude 分析 '+l.id+'（'+esc(l.title)+'）'})});
@@ -277,7 +298,7 @@ function addTask(){var i=document.getElementById('newtask'), v=i.value.trim(); i
 document.getElementById('addtask').onclick=addTask;
 document.getElementById('newtask').addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.isComposing)addTask()});
 
-renderStats(); renderStreak(); renderSpeaking(); renderToeic(); renderTasks();
+renderStats(); renderStreak(); renderSpeaking(); renderToeic(); renderHeadway(); renderTasks();
 window.addEventListener('pageshow',function(){renderToeic(); renderTasks()});
 </script>
 </body>

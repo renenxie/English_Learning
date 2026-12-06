@@ -17,6 +17,7 @@ load = lambda p: json.load(open(p, encoding='utf8'))
 hub = {
     'speaking': load(os.path.join(repo, 'data/speaking.json')),
     'toeic': load(os.path.join(repo, 'data/toeic.json')),
+    'headway': load(os.path.join(repo, 'data/headway.json')) if os.path.exists(os.path.join(repo, 'data/headway.json')) else [],
     'podcast': [],
     'cards': [],
 }

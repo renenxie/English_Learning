@@ -23,7 +23,8 @@ for g in W.get('vocab', []):
     for w in g['words']:
         back = ('%s %s' % (w.get('pos', ''), w['zh'])).strip()
         if w.get('syn2'): back += '｜' + w['syn2']
-        c = {'id': 'toeic:%s:%s' % (W['id'], w['w']), 'type': 'word', 'src': '多益 ' + W['id'], 'front': w['w'], 'back': back,
+        kind = 'headway' if W.get('prefix') == 'Headway' else 'toeic'
+        c = {'id': '%s:%s:%s' % (kind, W['id'], w['w']), 'type': 'word', 'src': W.get('prefix', '多益') + ' ' + W['id'], 'front': w['w'], 'back': back,
              'ex': w.get('ex', ''), 'exzh': w.get('exzh', '')}
         if au(w['w']): c['audio'] = au(w['w'])
         if au(w.get('ex')): c['exAudio'] = au(w['ex'])
