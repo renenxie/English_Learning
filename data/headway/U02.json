@@ -1,0 +1,3299 @@
+{
+ "id": "U02",
+ "store": "eng:headway:U02",
+ "label": "Unit 2",
+ "week": 2,
+ "prefix": "Headway",
+ "tag": "New Headway Intermediate．Unit 2",
+ "file": "U02 Headway Unit 2.html",
+ "title": "The working week",
+ "course": "New Headway Intermediate 4th edition（Liz and John Soars, Oxford）",
+ "pages": "Student's Book pp. 14–21 ＋ Writing p104 ＋ Tapescripts pp. 119–121 ＋ Grammar Reference pp. 134–135 ＋ p147 ＋ Word list p152",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "① Starter　Blue Monday",
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>T2.1 是 Fats Domino 的歌 <i>Blue Monday</i>。歌詞有版權，這裡不收錄（課本 p119 有），這首歌的原版錄音 Drive 上也沒有，可以自己在串流平台找來聽。</p>"
+    },
+    {
+     "type": "qa",
+     "hide": true,
+     "items": [
+      {
+       "q": "What is the singer's favourite day of the week?",
+       "as": [
+        {
+         "en": "Saturday — he has his money, he has his girlfriend, and he goes out to have fun."
+        }
+       ]
+      },
+      {
+       "q": "What's wrong with the other days?",
+       "as": [
+        {
+         "en": "Monday to Thursday are hard working days and he is too tired to play. On Sunday morning he has a bad head after Saturday night, and on Sunday evening he has to go to bed because work starts again on Monday."
+        }
+       ]
+      },
+      {
+       "q": "Which days are OK?",
+       "as": [
+        {
+         "en": "Friday (it is payday) and Saturday."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "title": "② My favourite day of the week　Present tenses",
+   "blocks": [
+    {
+     "type": "img",
+     "src": "img/people.jpg",
+     "caption": "Vicky, Terry, Dave, Jenny and Mike"
+    },
+    {
+     "h": "1. What do the people do? What are they doing?",
+     "type": "qa",
+     "hide": true,
+     "note": "依照片回答，參考答案是我寫的。",
+     "items": [
+      {
+       "q": "What does Vicky do? What's she doing?",
+       "as": [
+        {
+         "en": "She's a schoolgirl. She's doing her homework."
+        }
+       ]
+      },
+      {
+       "q": "What does Terry do? What's he doing?",
+       "as": [
+        {
+         "en": "He's a waiter in a restaurant. He's taking an order and laughing with some customers."
+        }
+       ]
+      },
+      {
+       "q": "What does Dave do? What's he doing?",
+       "as": [
+        {
+         "en": "He's a police officer. He's talking to a little girl in a park."
+        }
+       ]
+      },
+      {
+       "q": "What do Jenny and Mike do? What's Jenny doing?",
+       "as": [
+        {
+         "en": "They're farmers. Jenny is feeding a lamb with a bottle, and Mike is driving a tractor."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "2. T2.2 What is their favourite day of the week? Why?",
+     "type": "qa",
+     "hide": true,
+     "items": [
+      {
+       "q": "Vicky",
+       "as": [
+        {
+         "en": "Normally Monday, because she only has two lessons on a Monday."
+        }
+       ]
+      },
+      {
+       "q": "Terry",
+       "as": [
+        {
+         "en": "Friday, even though he works — all his mates come into the restaurant and they have a great laugh."
+        }
+       ]
+      },
+      {
+       "q": "Dave",
+       "as": [
+        {
+         "en": "Sunday, because he gets up early and spends the day on the beach."
+        }
+       ]
+      },
+      {
+       "q": "Jenny and Mike",
+       "as": [
+        {
+         "en": "Wednesday, because that's the day they generally go hunting."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "3. Listen again and complete the sentences",
+     "type": "gap",
+     "items": [
+      {
+       "t": "I [don't live|do not live] with my parents during term-time.",
+       "e": "Vicky　現在簡單式否定（長期狀態）"
+      },
+      {
+       "t": "I ['m having a very bad|am having a very bad] day today.",
+       "e": "Vicky　現在進行式（今天暫時的狀況）"
+      },
+      {
+       "t": "... it [doesn't feel like|does not feel like] work at all. Time [just flies|flies] by.",
+       "e": "Terry　time flies by 時間過得飛快"
+      },
+      {
+       "t": "The restaurant ['s being|is being] redecorated at the moment ...",
+       "e": "Terry　現在進行式被動"
+      },
+      {
+       "t": "I [like my job] because it's challenging, but I [live for] surfing.",
+       "e": "Dave　live for sth 為了…而活"
+      },
+      {
+       "t": "The boards [are made] in South Africa.",
+       "e": "Dave　現在簡單式被動"
+      },
+      {
+       "t": "We rarely [have a day off] at the weekend or Christmas Day ...",
+       "e": "Jenny　rarely + 現在簡單式"
+      },
+      {
+       "t": "Now we're lambing, so we [aren't getting any sleep|are not getting any sleep], either.",
+       "e": "Jenny　lambing 母羊生小羊的季節"
+      }
+     ]
+    },
+    {
+     "type": "script",
+     "title": "T2.2 錄音稿（這段原版錄音 Drive 上沒有，只有錄音稿）",
+     "lines": [
+      "Vicky: I go to a boarding school, so I don't live with my parents during term-time.",
+      "Vicky: Erm ..., what I like is being with my friends all the time. Whether we're working or just chatting, it's great to know that there's always someone there.",
+      "Vicky: There's also a lot of freedom. I don't have to tell my parents where I'm going, who I'm going with, you know ...",
+      "Vicky: Normally Monday is my favourite day because I only have two lessons on a Monday, but I'm having a very bad day today because I have homework from every one of my teachers, and I have to do it now!",
+      "Terry: I work in a restaurant in Manchester. I have two days off a week, usually Monday and Wednesday, but my favourite day of the week is, in fact, Friday, even though I work that day.",
+      "Terry: It's the best night because all my mates come into the restaurant and we have a great laugh. There's a real buzz to the place, and it doesn't feel like work at all. Time just flies by.",
+      "Terry: The restaurant's being redecorated at the moment, so everything's a bit crazy.",
+      "Dave: I'm a police officer. I like my job because it's challenging, but I live for surfing. I go as often as I can.",
+      "Dave: I'm opening two shops that sell surfboards in the next few months. The boards are made in South Africa.",
+      "Dave: Sunday is my favourite day of the week. I get up as early as I can, and spend the day on the beach.",
+      "Jenny: Mike and I live on a farm in beautiful countryside. I know we're very lucky, but it's hard work.",
+      "Jenny: We rarely have a day off at the weekend or Christmas Day, or any day of the year. We have to feed the sheep.",
+      "Jenny: Now we're lambing, so we aren't getting any sleep, either.",
+      "Jenny: But I suppose our favourite day is Wednesday because that's the day we generally go hunting. We go on the moors with about twenty friends."
+     ]
+    },
+    {
+     "h": "Grammar Spot",
+     "type": "qa",
+     "hide": true,
+     "items": [
+      {
+       "q": "What are the tenses? Why are they used? I have two lessons on a Monday. / I'm having a bad day today.",
+       "as": [
+        {
+         "en": "I have = Present Simple: a habit / routine that is always true.",
+         "zh": "每週一固定的事"
+        },
+        {
+         "en": "I'm having = Present Continuous: something happening now / temporary.",
+         "zh": "今天這個暫時的狀況"
+        },
+        {
+         "en": "Other examples in T2.2: I don't live (simple), The restaurant's being redecorated (continuous passive), The boards are made (simple passive), we aren't getting any sleep (continuous)."
+        }
+       ]
+      },
+      {
+       "q": "Which is right? I like / I'm liking my job. I know / I'm knowing we're very lucky.",
+       "as": [
+        {
+         "en": "I like my job. / I know we're very lucky.",
+         "zh": "like 和 know 是狀態動詞，不用進行式"
+        },
+        {
+         "en": "State verbs in the box: love, understand, want, cost, need.",
+         "zh": "work、enjoy、learn 是動作動詞"
+        }
+       ]
+      },
+      {
+       "q": "Adverbs of frequency answer How often? Find examples in T2.2.",
+       "as": [
+        {
+         "en": "normally, usually, rarely, generally, all the time, as often as I can"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "③ Practice　Dave Telford, police officer and surfer",
+   "blocks": [
+    {
+     "h": "1. Which question goes with which paragraph? (T2.3)",
+     "type": "match",
+     "note": "第 1 段課本已給答案 What's your background?",
+     "left": [
+      "I'm 46, and I'm divorced. I have two kids, who I see once a fortnight.…",
+      "I work different shifts. The morning shift starts at 5.00, and I can't…",
+      "My job is extremely busy and very hard. But I like it because it's cha…",
+      "My work is very stressful, so I surf to get away from it all. It's jus…",
+      "I go surfing whenever I'm not working. Sometimes I'm on the beach befo…",
+      "I've got a surf school. I teach all ages, from kids to pensioners. The…",
+      "I like Sundays best of all. I work as a lifeguard all day, then around…"
+     ],
+     "right": [
+      "How often do you go surfing?",
+      "What do you think of your job?",
+      "What's your background?",
+      "Do you have a business?",
+      "Why do you like surfing?",
+      "What hours do you work?",
+      "What's your favourite day of the week?"
+     ],
+     "ans": [
+      2,
+      5,
+      1,
+      4,
+      0,
+      3,
+      6
+     ],
+     "spkLeft": false,
+     "spkRight": true
+    },
+    {
+     "type": "text",
+     "html": "<details class=\"script\"><summary>Dave 的完整文章（7 段）</summary><div class=\"passage\"><p><b>1　What's your background?</b><br>I'm 46, and I'm divorced. I have two kids, who I see once a fortnight. I live in Devon, in the south-west of England. I'm a police officer. I've been in the police force for over twenty years. I love my job, but my passion is surfing.</p><p><b>2　What hours do you work?</b><br>I work different shifts. The morning shift starts at 5.00, and I can't stand that because I have to get up at 4.30. My favourite shift is 2.00 in the afternoon till midnight because I get home about 12.30. What's good is that I work ten hours a day for four days, then have three days off.</p><p><b>3　What do you think of your job?</b><br>My job is extremely busy and very hard. But I like it because it's challenging, and I never know what's going to happen. I like working in a team. We look after each other and work together.</p><p><b>4　Why do you like surfing?</b><br>My work is very stressful, so I surf to get away from it all. It's just me and the sea, and my mind switches off. I concentrate so hard on what I'm doing that I don't think about anything else.</p><p><b>5　How often do you go surfing?</b><br>I go surfing whenever I'm not working. Sometimes I'm on the beach before 7.00 in the morning. I go all over the world surfing. Next month I'm going to Costa Rica, and in the autumn I'm going to Thailand.</p><p><b>6　Do you have a business?</b><br>I've got a surf school. I teach all ages, from kids to pensioners. The business is doing well. I'm also opening two shops that sell surfboards. The boards are made in South Africa. They're the best.</p><p><b>7　What's your favourite day of the week?</b><br>I like Sundays best of all. I work as a lifeguard all day, then around 6.00 me and my mates barbecue some fish and have a few beers. Fantastic! I've been all round the world, but when I look around me, I think there's nowhere else I'd rather be.</p></div></details>"
+    },
+    {
+     "type": "script",
+     "title": "T2.3 錄音稿（這段原版錄音 Drive 上沒有，只有錄音稿）",
+     "lines": [
+      "Q: What's your background?",
+      "D: I'm 46, and I'm divorced. I have two kids, who I see once a fortnight. I live in Devon, in the south-west of England. I'm a police officer. I've been in the police force for over twenty years. I love my job, but my passion is surfing.",
+      "Q: What hours do you work?",
+      "D: I work different shifts. The morning shift starts at 5.00, and I can't stand that because I have to get up at 4.30. My favourite shift is 2.00 in the afternoon till midnight because I get home about 12.30. What's good is that I work ten hours a day for four days, then have three days off.",
+      "Q: What do you think of your job?",
+      "D: My job is extremely busy and very hard. But I like it because it's challenging, and I never know what's going to happen. I like working in a team. We look after each other and work together.",
+      "Q: Why do you like surfing?",
+      "D: My work is very stressful, so I surf to get away from it all. It's just me and the sea, and my mind switches off. I concentrate so hard on what I'm doing that I don't think about anything else.",
+      "Q: How often do you go surfing?",
+      "D: I go surfing whenever I'm not working. Sometimes I'm on the beach before 7.00 in the morning. I go all over the world surfing. Next month I'm going to Costa Rica, and in the autumn I'm going to Thailand.",
+      "Q: Do you have a business?",
+      "D: I've got a surf school. I teach all ages, from kids to pensioners. The business is doing well. I'm also opening two shops that sell surfboards. The boards are made in South Africa. They're the best.",
+      "Q: What's your favourite day of the week?",
+      "D: I like Sundays best of all. I work as a lifeguard all day, then around 6.00 me and my mates barbecue some fish and have a few beers. Fantastic! I've been all round the world, but when I look around me, I think there's nowhere else I'd rather be."
+     ]
+    },
+    {
+     "h": "2. Complete the questions about Dave (T2.4)",
+     "type": "qa",
+     "hide": true,
+     "num": true,
+     "hideLabel": "看完整問句和回答",
+     "items": [
+      {
+       "q": "Has ... any children?",
+       "as": [
+        {
+         "en": "Has he got any children?"
+        },
+        {
+         "en": "Yes, two."
+        }
+       ]
+      },
+      {
+       "q": "How often ... them?",
+       "as": [
+        {
+         "en": "How often does he see them?"
+        },
+        {
+         "en": "Once a fortnight."
+        }
+       ]
+      },
+      {
+       "q": "Why ... morning shift?",
+       "as": [
+        {
+         "en": "Why doesn't he like the morning shift?"
+        },
+        {
+         "en": "Because he has to get up at 4.30."
+        }
+       ]
+      },
+      {
+       "q": "How many hours ...?",
+       "as": [
+        {
+         "en": "How many hours a day does he work?"
+        },
+        {
+         "en": "Ten."
+        }
+       ]
+      },
+      {
+       "q": "What ... like about his job?",
+       "as": [
+        {
+         "en": "What does he like about his job?"
+        },
+        {
+         "en": "He likes it because it's challenging, and he likes working in a team."
+        }
+       ]
+      },
+      {
+       "q": "What ... think ... while ... surfing?",
+       "as": [
+        {
+         "en": "What does he think about while he's surfing?"
+        },
+        {
+         "en": "He only thinks about surfing, nothing else."
+        }
+       ]
+      },
+      {
+       "q": "Where ... next month?",
+       "as": [
+        {
+         "en": "Where's he going next month?"
+        },
+        {
+         "en": "Costa Rica."
+        }
+       ]
+      },
+      {
+       "q": "... business doing well?",
+       "as": [
+        {
+         "en": "Is his business doing well?"
+        },
+        {
+         "en": "Yes, it is. He's opening two shops."
+        }
+       ]
+      },
+      {
+       "q": "What ... on Sunday evenings?",
+       "as": [
+        {
+         "en": "What do he and his friends do on Sunday evenings?"
+        },
+        {
+         "en": "They eat barbecued fish and drink beer."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "script",
+     "title": "T2.4 錄音稿",
+     "orig": {
+      "f": "orig/hw4e_int_sbu02-04.mp3",
+      "s": 0,
+      "e": 999
+     },
+     "lines": [
+      "A: Has he got any children?",
+      "B: Yes, two.",
+      "A: How often does he see them?",
+      "B: Once a fortnight.",
+      "A: Why doesn't he like the morning shift?",
+      "B: Because he has to get up at 4.30.",
+      "A: How many hours a day does he work?",
+      "B: Ten.",
+      "A: What does he like about his job?",
+      "B: He likes it because it's challenging, and he likes working in a team.",
+      "A: What does he think about while he's surfing?",
+      "B: He only thinks about surfing, nothing else.",
+      "A: Where's he going next month?",
+      "B: Costa Rica.",
+      "A: Is his business doing well?",
+      "B: Yes, it is. He's opening two shops.",
+      "A: What do he and his friends do on Sunday evenings?",
+      "B: They eat barbecued fish and drink beer."
+     ]
+    },
+    {
+     "h": "3–4. Talking about you",
+     "type": "list",
+     "note": "",
+     "items": [
+      {
+       "en": "I visit friends as often as I can."
+      },
+      {
+       "en": "I work eight hours a day."
+      },
+      {
+       "en": "I read a lot when I'm on holiday."
+      },
+      {
+       "en": "I go swimming on a Sunday."
+      },
+      {
+       "en": "I always have coffee in the morning."
+      },
+      {
+       "en": "I see my grandparents once a fortnight."
+      },
+      {
+       "en": "I play badminton one evening a week."
+      },
+      {
+       "en": "I go back to my hometown twice a year."
+      },
+      {
+       "en": "I hardly ever watch TV."
+      },
+      {
+       "en": "I go running whenever I'm not working."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "④ Simple and continuous　The Office",
+   "blocks": [
+    {
+     "type": "img",
+     "src": "img/office.jpg",
+     "caption": "The Office：a–f 六個人"
+    },
+    {
+     "h": "1. T2.5 What are their names? What are their jobs?",
+     "type": "match",
+     "left": [
+      "Simon",
+      "Edward",
+      "Anna",
+      "Jenny",
+      "Matthew",
+      "Christina"
+     ],
+     "right": [
+      "Accountant",
+      "Human Resources (HR) Manager",
+      "Managing Director (MD)",
+      "Personal Assistant (PA)",
+      "Information Technology (IT) Manager",
+      "Sales Director"
+     ],
+     "ans": [
+      2,
+      5,
+      0,
+      1,
+      4,
+      3
+     ],
+     "spkRight": true,
+     "e": [
+      "Simon = d，Managing Director",
+      "Edward = b，Sales Director",
+      "Anna = c，Accountant",
+      "Jenny = f，HR Manager",
+      "Matthew = e，IT Manager",
+      "Christina = a，Personal Assistant"
+     ]
+    },
+    {
+     "h": "2. What are the people doing? What are they wearing? What comment is made about each person?",
+     "type": "qa",
+     "hide": true,
+     "items": [
+      {
+       "q": "Simon (d)",
+       "as": [
+        {
+         "en": "He's sitting at the top of the table reading something. He's wearing glasses and a jumper."
+        },
+        {
+         "en": "He shouts a lot, but he listens as well."
+        }
+       ]
+      },
+      {
+       "q": "Edward (b)",
+       "as": [
+        {
+         "en": "He's standing up talking to Anna. He's wearing a suit."
+        },
+        {
+         "en": "He's charming. He always has a nice word to say to everyone."
+        }
+       ]
+      },
+      {
+       "q": "Anna (c)",
+       "as": [
+        {
+         "en": "She's drinking a coffee. She's wearing a jacket and a scarf round her neck."
+        },
+        {
+         "en": "Very bright, very quick."
+        }
+       ]
+      },
+      {
+       "q": "Jenny (f)",
+       "as": [
+        {
+         "en": "She's talking on her phone. She's wearing a white blouse and a blue skirt."
+        },
+        {
+         "en": "She's a sweetheart. Everyone loves her."
+        }
+       ]
+      },
+      {
+       "q": "Matthew (e)",
+       "as": [
+        {
+         "en": "He's working on his laptop. He's wearing a shirt, no tie."
+        },
+        {
+         "en": "He knows everything about technology. He's only working here for a few months."
+        }
+       ]
+      },
+      {
+       "q": "Christina (a)",
+       "as": [
+        {
+         "en": "She's talking to Simon. She's wearing a black suit and fabulous earrings."
+        },
+        {
+         "en": "She runs the whole place. They couldn't cope without her."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "script",
+     "title": "T2.5 錄音稿（這段原版錄音 Drive 上沒有，只有錄音稿）",
+     "lines": [
+      "A: Gosh! I don't know anybody! Can you help me? Who are all these people?",
+      "B: Uh, well, that's Simon. He's sitting at the top of the table reading something.",
+      "A: He's the one with glasses wearing a jumper, right?",
+      "B: Yeah, that's it.",
+      "A: And what does he do?",
+      "B: He's the Managing Director. He's the man in charge.",
+      "A: The boss, in other words.",
+      "B: Uh huh. He shouts a lot, but he listens as well. Then there's Edward. He's wearing a suit. He's standing up talking to Anna. Edward's the Sales Director. He's charming. He always has a nice word to say to everyone. Anna's standing next to him. She's drinking a coffee. She's wearing a jacket and she's got a scarf round her neck.",
+      "A: And Anna is the ...?",
+      "B: Anna's the Accountant. Money, money, money. Very bright, very quick.",
+      "A: Ah, OK. And who's that talking on her phone?",
+      "B: In the white blouse and blue skirt? That's Jenny; she's the Human Resources Manager, HR Manager. She looks after all the personnel. She's a sweetheart. Everyone loves her. Then there's Matthew. He's the IT Manager. He's only working here for a few months. He's from our New York office. I don't really know him very well.",
+      "A: He's the guy working on his laptop?",
+      "B: That's him. Wearing a shirt, no tie. He knows everything about technology. And finally that's Christina talking to Simon. She's his PA. She's ...",
+      "A: Sorry. What was that?",
+      "B: She's Simon's PA, Personal Assistant. She organizes his diary, but she helps all of us, really. We couldn't cope without her. She runs the whole place, actually. She's wearing a black suit and has fabulous earrings. Very smart.",
+      "A: Right. I think I've got that ..."
+     ]
+    },
+    {
+     "h": "3. Match a job with a job description",
+     "type": "match",
+     "left": [
+      "Managing Director",
+      "Personal Assistant",
+      "Sales Director",
+      "IT Manager",
+      "Accountant",
+      "HR Manager"
+     ],
+     "right": [
+      "is responsible for running the whole company",
+      "makes appointments and arrangements",
+      "negotiates prices and contracts",
+      "runs an IT support team",
+      "is in charge of budget and cash flow",
+      "looks after employees"
+     ],
+     "ans": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "spkRight": true,
+     "note": "例：The MD is responsible for running the whole company."
+    },
+    {
+     "h": "3. … and a current project",
+     "type": "match",
+     "left": [
+      "Managing Director",
+      "Personal Assistant",
+      "Sales Director",
+      "IT Manager",
+      "Accountant",
+      "HR Manager"
+     ],
+     "right": [
+      "buying new hardware",
+      "making bookings for a conference",
+      "visiting new customers in China",
+      "recruiting new staff",
+      "discussing plans and targets with the Board",
+      "preparing a financial report"
+     ],
+     "ans": [
+      4,
+      1,
+      2,
+      0,
+      5,
+      3
+     ],
+     "spkRight": true,
+     "note": "例：Currently, he is discussing plans and targets with the Board."
+    },
+    {
+     "h": "4–5. Read the conversation aloud, then make similar ones",
+     "type": "list",
+     "items": [
+      {
+       "en": "A: What's your job?"
+      },
+      {
+       "en": "B: I'm a Human Resources Manager."
+      },
+      {
+       "en": "A: So what do you do exactly?"
+      },
+      {
+       "en": "B: I look after the employees and their training."
+      },
+      {
+       "en": "A: And what are you working on at the moment?"
+      },
+      {
+       "en": "B: I'm recruiting and interviewing. We're trying to find new staff for our office in Paris."
+      }
+     ]
+    },
+    {
+     "h": "6. State and activity verbs — right or wrong?",
+     "type": "mc",
+     "qs": [
+      {
+       "stem": "I'm not wanting an ice-cream.",
+       "o": [
+        "✓ right",
+        "✗ wrong"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">I don't want an ice-cream.</span>　want 是狀態動詞"
+      },
+      {
+       "stem": "Are you understanding what I'm saying?",
+       "o": [
+        "✓ right",
+        "✗ wrong"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">Do you understand what I'm saying?</span>　understand 是狀態動詞"
+      },
+      {
+       "stem": "I'm enjoying the course. It's great.",
+       "o": [
+        "✓ right",
+        "✗ wrong"
+       ],
+       "a": 0,
+       "e": "enjoy 是動作動詞，可以用進行式"
+      },
+      {
+       "stem": "I'm thinking you're really nice.",
+       "o": [
+        "✓ right",
+        "✗ wrong"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">I think you're really nice.</span>　think = 認為（意見）時是狀態動詞"
+      },
+      {
+       "stem": "What are you thinking about?",
+       "o": [
+        "✓ right",
+        "✗ wrong"
+       ],
+       "a": 0,
+       "e": "think about = 正在想（心理活動），可以用進行式"
+      },
+      {
+       "stem": "I'm not believing you. You're telling lies.",
+       "o": [
+        "✓ right",
+        "✗ wrong"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">I don't believe you. You're telling lies.</span>　believe 是狀態動詞；telling lies 是動作，進行式正確"
+      },
+      {
+       "stem": "I'm knowing you're not agreeing with me.",
+       "o": [
+        "✓ right",
+        "✗ wrong"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">I know you don't agree with me.</span>　know、agree 都是狀態動詞"
+      },
+      {
+       "stem": "She's having a lot of money.",
+       "o": [
+        "✓ right",
+        "✗ wrong"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">She has a lot of money.</span>　have = 擁有時是狀態動詞（have a bad day 才是動作）"
+      }
+     ]
+    },
+    {
+     "h": "7. Statistics about jobs and money in the UK — active or passive?",
+     "type": "mc",
+     "qs": [
+      {
+       "stem": "Nearly half the population (29m) ___ in some form of employment.",
+       "o": [
+        "involve",
+        "are involved"
+       ],
+       "a": 1,
+       "e": "人口「被牽涉」在工作中 → 被動。"
+      },
+      {
+       "stem": "20% of the workforce ___ by the state.",
+       "o": [
+        "employed",
+        "are employed"
+       ],
+       "a": 1,
+       "e": "by the state 是施動者 → 被動。(A) employed 缺 be 動詞。"
+      },
+      {
+       "stem": "The average worker ___ £27,000 a year.",
+       "o": [
+        "pays",
+        "is paid"
+       ],
+       "a": 1,
+       "e": "工人「被付」薪水 → is paid。"
+      },
+      {
+       "stem": "The average worker ___ £250,000 in tax in his or her lifetime.",
+       "o": [
+        "pays",
+        "is paid"
+       ],
+       "a": 0,
+       "e": "工人自己繳稅 → 主動 pays。"
+      },
+      {
+       "stem": "Women ___ on average 17% less than men for full-time work.",
+       "o": [
+        "earn",
+        "are earned"
+       ],
+       "a": 0,
+       "e": "女性賺錢 → 主動 earn。"
+      },
+      {
+       "stem": "Children ___ on average £9 a week pocket money.",
+       "o": [
+        "give",
+        "are given"
+       ],
+       "a": 1,
+       "e": "小孩「被給」零用錢 → are given。"
+      },
+      {
+       "stem": "The average household ___ £70 per week on transport.",
+       "o": [
+        "spends",
+        "is spent"
+       ],
+       "a": 0,
+       "e": "家庭花錢 → 主動 spends。"
+      },
+      {
+       "stem": "75% of British households ___ a car.",
+       "o": [
+        "own",
+        "are owned"
+       ],
+       "a": 0,
+       "e": "家庭擁有車 → 主動 own。"
+      }
+     ]
+    },
+    {
+     "h": "8. Put the verbs in the present passive, simple or continuous",
+     "type": "gap",
+     "items": [
+      {
+       "t": "'Can I help you?' 'I['m being served|am being served] (serve), thank you.'",
+       "e": "課本例題"
+      },
+      {
+       "t": "A lot of manufactured goods [are made] (make) in Asia.",
+       "e": "Present Simple passive：一般事實"
+      },
+      {
+       "t": "'Why are you getting the bus?' 'My car [is being serviced] (service).'",
+       "e": "Present Continuous passive：現在正在送修"
+      },
+      {
+       "t": "Nearly 50% of the food we buy [is imported] (import).",
+       "e": "Present Simple passive"
+      },
+      {
+       "t": "The banking industry in the UK [is situated] (situate) in London.",
+       "e": "be situated in 位於"
+      },
+      {
+       "t": "[Is] service [included] (include) in the bill?",
+       "e": "問句：Is + 主詞 + p.p."
+      },
+      {
+       "t": "The hotel is closed while the bedrooms [are being modernized|are being modernised] (modernize).",
+       "e": "while 表示這段期間正在進行 → 進行式被動"
+      },
+      {
+       "t": "Footballers [are paid] (pay) far too much money.",
+       "e": "Present Simple passive"
+      }
+     ]
+    },
+    {
+     "h": "Project",
+     "type": "text",
+     "html": "<p>訪問一個你認識的人他的工作，再向全班介紹：<span class=\"en\">I talked to …, who's a … He …, and he starts work at … He has to … He likes his job because … On his days off he …</span></p>"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "⑤ Listening and speaking　Who earns how much?",
+   "blocks": [
+    {
+     "h": "1. Which job goes with which salary?",
+     "type": "img",
+     "src": "img/salaries.jpg",
+     "caption": "平均年薪是 £27,000"
+    },
+    {
+     "type": "text",
+     "html": "<details class=\"script\"><summary>看正確答案（課本 p147）</summary><table class=\"pat\"><tr><td>Doctor</td><td>£105,000</td></tr><tr><td>Footballer</td><td>£1 million</td></tr><tr><td>Senior Director</td><td>£750,000</td></tr><tr><td>Nurse</td><td>£12,500</td></tr><tr><td>Supermarket cashier</td><td>£11,000</td></tr><tr><td>Pilot</td><td>£65,000</td></tr><tr><td>Police Officer</td><td>£22,500</td></tr><tr><td>Teacher</td><td>£32,000</td></tr><tr><td>Lawyer</td><td>£120,000</td></tr><tr><td>Farmer</td><td>£36,000</td></tr></table></details>"
+    },
+    {
+     "h": "2. T2.6 Part 1",
+     "type": "qa",
+     "hide": true,
+     "num": true,
+     "items": [
+      {
+       "q": "Which jobs do they discuss? Which salaries do they agree on?",
+       "as": [
+        {
+         "en": "Doctors, footballers, lawyers, senior directors and pilots. They agree that the footballer earns £1 million and the pilot about £65,000."
+        }
+       ]
+      },
+      {
+       "q": "Complete: They think a doctor earns either £___ or £___. They think either a ___ or a ___ earns £750,000. They think a ___ earns about £65,000.",
+       "as": [
+        {
+         "en": "£105,000 or £120,000 / a lawyer or a senior director / a pilot"
+        }
+       ]
+      },
+      {
+       "q": "What comment do they make about doctors, footballers, senior directors, pilots?",
+       "as": [
+        {
+         "en": "Doctors have a lot of responsibility and a lot of training."
+        },
+        {
+         "en": "Footballers earn ridiculous amounts of money."
+        },
+        {
+         "en": "Senior directors are in charge of huge companies."
+        },
+        {
+         "en": "Pilots need a lot of experience and have people's lives in their hands."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "script",
+     "title": "T2.6 錄音稿　Part 1",
+     "orig": {
+      "f": "orig/hw4e_int_sbu02-06.mp3",
+      "s": 0,
+      "e": 999
+     },
+     "lines": [
+      "A: Well, I reckon that doctors earn quite a lot.",
+      "B: Yeah. I think so, too. They have a lot of responsibility and a lot of training. I'd say that doctors get about ... £105,000? What do you think?",
+      "A: Could be ... or it could be even more, £120,000. One of those two, anyway. Shall we look at the high earners first?",
+      "B: Uh huh. £750,000 ...",
+      "A: There's one higher ...",
+      "B: Oh, is there? Oh, yeah. A million. Mmm.",
+      "A: I'd say ... that has to be the footballer.",
+      "B: Yes, definitely. They do earn ridiculous amounts of money, don't they? So what about £750,000? Who earns three quarters of a million?",
+      "A: Erm ... I think that's the lawyer.",
+      "B: As much as that? What about the senior director? Do lawyers earn more than them?",
+      "A: Maybe, maybe not. I suppose the lawyer could be £105,000, and the Senior Director £750,000. Senior Directors are in charge of huge companies.",
+      "B: OK. Now ... the pilot. Pilots earn quite a lot, don't they? They need a lot of experience, they have people's lives in their hands ... I think they get ... oh, at least a hundred, a hundred and fifty.",
+      "A: Mmm. I know what you mean, but I don't think they get as much as that.",
+      "B: Don't they? Oh. Anyway, there isn't 150 on this list, so ...",
+      "A: I reckon pilots get about £65,000 ...",
+      "B: OK. I'd say that's about right ..."
+     ]
+    },
+    {
+     "h": "3. T2.7 Part 2",
+     "type": "qa",
+     "hide": true,
+     "num": true,
+     "items": [
+      {
+       "q": "Who do they think are the lowest earners?",
+       "as": [
+        {
+         "en": "Nurses (£11,000) and supermarket cashiers (£12,500)."
+        }
+       ]
+      },
+      {
+       "q": "How much do they think farmers earn?",
+       "as": [
+        {
+         "en": "They don't agree: one says 50 or 60 thousand, the other says about £22,500."
+        }
+       ]
+      },
+      {
+       "q": "Do they agree about a teacher's and a police officer's salary?",
+       "as": [
+        {
+         "en": "No. One thinks £32,000 for the police officer and £36,000 for the teacher; the other thinks it's the other way round."
+        }
+       ]
+      },
+      {
+       "q": "What is the woman's final point?",
+       "as": [
+        {
+         "en": "That nurses can be men too — so they shouldn't say \"she\"."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "script",
+     "title": "T2.7 錄音稿　Part 2（這段原版錄音 Drive 上沒有，只有錄音稿）",
+     "lines": [
+      "A: Let's go on down to the bottom. What's the lowest salary?",
+      "B: £11,000. I guess that's the nurse. They don't get paid much, nurses.",
+      "A: I thought they earned more than that, actually. I know they don't get much, but even so ... Then there's £12,500, and the next up is £22,500.",
+      "B: Oh, look! Supermarket cashier. I don't suppose they get much. £12,500, I'd say.",
+      "A: OK. That seems about right. What about farmers? How much do they get?",
+      "B: I don't know. It depends what sort of farmer. They can earn a fortune, can't they?",
+      "A: I suppose so, yes ... But they're always complaining that supermarkets don't pay them enough for what they produce.",
+      "B: I still reckon they get a decent salary. They own so much land! I bet they get 50 or 60 thousand.",
+      "A: No, I think it's much lower. I'd say £22,500.",
+      "B: Hmm. Not so sure. Then we've got ... teachers. What do they earn?",
+      "A: I reckon they get ... um ... £32,000?",
+      "B: But it all depends how many years they've worked and how many qualifications they've got.",
+      "A: Yeah, I know, but we're talking about the average. Don't teachers and police officers earn about the same?",
+      "B: Do they? I'm not so sure. I'd say that police officers get more. What have we got? £32,000 ... £36,000.",
+      "A: I think 32 for the police officer and 36 for the teacher.",
+      "B: Um, well, actually I'd say the other way round. 36 for the police officer and 32 for the teacher. My mother's a teacher, and she doesn't earn anything like that!",
+      "A: What does that leave? We haven't decided about the farmer or the nurse yet.",
+      "B: I think the nurse gets less than the farmer. She gets the least.",
+      "A: Why she? Nurses can be men, you know.",
+      "B: True. Sorry. Nurses — men and women — earn less than farmers.",
+      "A: Men and women.",
+      "B: Absolutely."
+     ]
+    },
+    {
+     "h": "Spoken English　Giving opinions",
+     "type": "qa",
+     "hide": true,
+     "items": [
+      {
+       "q": "Find three more ways of expressing an opinion in T2.6 and T2.7 (besides I reckon / I'd say / I suppose).",
+       "as": [
+        {
+         "en": "I think ..., I guess ..., I bet ..., I don't suppose ..."
+        }
+       ]
+      },
+      {
+       "q": "Agreeing or disagreeing? I think so too. / Definitely. / Absolutely. / I know what you mean, but ... / I'm not sure. / Actually, ...",
+       "as": [
+        {
+         "en": "Agreeing: I think so too. Definitely. Absolutely."
+        },
+        {
+         "en": "Disagreeing (politely): I know what you mean, but ... I'm not sure. Actually, ..."
+        }
+       ]
+      },
+      {
+       "q": "What do we mean when we say Could be. / Maybe, maybe not. / Possibly.?",
+       "as": [
+        {
+         "en": "We aren't sure — it might be true, but we don't fully agree.",
+         "zh": "表示不確定、不完全同意"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "⑥ Reading and speaking　Charles, Prince of Wales",
+   "blocks": [
+    {
+     "h": "1–3. Before you read",
+     "type": "text",
+     "html": "<p>1. 課本照片是英國王室成員站在白金漢宮陽台上（照片不收錄）：Prince Charles、Camilla、Prince Harry、the Queen、Prince Philip 等。<br>2. 寫下你知道的 Prince Charles：<span class=\"en\">He's about 60. He's heir to the British throne.</span><br>3. 你覺得他大部分時間花在什麼？用 0–5 評分：earning a living, hunting, entertaining, travelling, skiing, performing royal duties, being with his family。讀完再回頭看看要不要改（第 5 題）。</p>"
+    },
+    {
+     "h": "The life of a hard-working future King",
+     "type": "text",
+     "html": "<div class=\"passage\"><p><b>His eccentric habits are known to the world, but the Prince of Wales has every reason to feel content. A man with wide interests and deep passions, he is finally happily married.</b></p><p><b>1</b>　PRINCE CHARLES is often portrayed as bad-tempered and spoilt. There are stories that every day seven eggs are boiled for his breakfast so that he can find one that is cooked just the way he likes it. His toothpaste is squeezed onto his toothbrush for him. And his bath towel is folded over a chair in a particular way for when he gets out of his royal bath.</p><p>He has an enormous private staff – secretaries, deputy secretaries, press officers, four valets, two butlers, housekeepers, two chefs, two chauffeurs, ten gardeners, an army of porters, handymen, cleaners and maids. They are expected to get everything right. When HRH (His Royal Highness) feels they have performed their duties well, they are praised in a royal memo. But if they have made mistakes, they are called into his study and told off. The Prince can get so angry that he has been known to have tantrums, throwing things and screaming with rage.</p><p><b>2　The private and public man</b><br>Charles is eccentric, and he admits it. He talks to trees and plants. He wants to save wildlife, but enjoys hunting, shooting, and fishing. He dresses for dinner, even if he’s eating alone. He’s a great socializer. Poets, artists, writers, broadcasters, politicians, actors and singers all eat at his table. Arriving at Highgrove, his family home, on a Saturday afternoon in time for a stiff Martini, guests are entertained in the height of luxury. They are then sent on their way before lunch on Sunday, having been shown round his beautifully-kept gardens.</p><p>The Prince also entertains extravagantly at Sandringham, one of the Queen’s homes, at least twice a year. There are picnic lunches on the beach, expeditions to local churches, and lavish dinners with organic food from Highgrove. Conversation is lively, but the heir to the throne has to be careful what he says, because he knows only too well that anything he says in private may be repeated in public.</p><p>The future monarch that we don’t see is a man of great humour, who cares passionately about the state of the British nation, and is devoted to his two children, William and Harry. He is madly in love with ‘his darling wife’, which is how he refers to Camilla in public.</p><p><b>3　A dutiful life</b><br>Together Charles and Camilla perform royal duties, both at home and abroad. He attends over 500 public engagements a year. He visits hospitals, youth groups, performing artists, charities, and business conferences. He hosts receptions to welcome visiting heads of state and VIPs. He travels abroad extensively, as an ambassador to the United Kingdom, representing trade and industry. He works hard to promote greater understanding between different religions. He is also President of the Prince’s Charities, which are active in promoting education, business, the environment, the arts, and opportunities for young people. The group raises over £110 million annually.</p><p>Camilla shares Charles’ passion for hunting, and also his interest in conservation of towns and countryside. The one thing she leaves to Charles is skiing. She prefers to stay at home when he makes his annual trip to Klosters in Switzerland.</p><p><b>4　Everything except the top job</b><br>Since his second marriage, Prince Charles has everything he wants except, as Diana (who was killed in a car accident in 1997) used to call it, ‘the top job’. Yet despite not being on the throne, he has worked hard to accomplish so much. He is concerned about the state of the country he loves, and shows his frustration that governments do little to tackle those problems about which he feels so strongly.</p><p>The Prince of Wales has his own food company, Duchy Originals. It originally sold biscuits, but is now expanding to become one of Britain’s best-known and most successful organic brands, with over 200 different products, including food, drinks, and hair and body care products.</p><p>Charles, well-intentioned, hard-working, conservative and old-fashioned, continues to do his duty as he sees it. But he is no longer alone. One day he will be King, and his darling Camilla will be HRH The Princess Consort.</p></div>"
+    },
+    {
+     "h": "4. Answer the questions after each part",
+     "type": "qa",
+     "hide": true,
+     "num": true,
+     "note": "參考答案是我根據文章寫的。",
+     "items": [
+      {
+       "q": "What gives you the impression that Charles is extremely wealthy?",
+       "qzh": "Part 1",
+       "as": [
+        {
+         "en": "He has an enormous private staff — secretaries, valets, butlers, chefs, chauffeurs, ten gardeners and an army of porters, cleaners and maids. Seven eggs are boiled for his breakfast every day."
+        }
+       ]
+      },
+      {
+       "q": "What happens to his staff if they do well? What happens if they don't?",
+       "qzh": "Part 1",
+       "as": [
+        {
+         "en": "If they do well they are praised in a royal memo. If they make mistakes they are called into his study and told off — he sometimes has tantrums."
+        }
+       ]
+      },
+      {
+       "q": "What is the routine when he entertains at Highgrove and Sandringham?",
+       "qzh": "Part 2",
+       "as": [
+        {
+         "en": "At Highgrove guests arrive on Saturday afternoon for a stiff Martini, are entertained in luxury, are shown round the gardens and leave before Sunday lunch. At Sandringham (at least twice a year) there are picnic lunches on the beach, trips to local churches and lavish dinners with organic food."
+        }
+       ]
+      },
+      {
+       "q": "What is the private side of Prince Charles?",
+       "qzh": "Part 2",
+       "as": [
+        {
+         "en": "He has a great sense of humour, cares passionately about the state of the nation, is devoted to William and Harry, and is madly in love with Camilla."
+        }
+       ]
+      },
+      {
+       "q": "What are some of his public duties?",
+       "qzh": "Part 3",
+       "as": [
+        {
+         "en": "He attends over 500 public engagements a year, visits hospitals, youth groups, artists, charities and business conferences, hosts receptions for heads of state and VIPs, and travels abroad representing UK trade and industry."
+        }
+       ]
+      },
+      {
+       "q": "What good deeds does he do?",
+       "qzh": "Part 3",
+       "as": [
+        {
+         "en": "He promotes understanding between different religions and is President of the Prince's Charities, which raise over £110 million a year for education, business, the environment, the arts and young people."
+        }
+       ]
+      },
+      {
+       "q": "'Prince Charles has everything'. What does he have? What doesn't he have?",
+       "qzh": "Part 4",
+       "as": [
+        {
+         "en": "He has everything he wants — a happy marriage, wide interests, his own company — except 'the top job': he isn't King."
+        }
+       ]
+      },
+      {
+       "q": "What is Duchy Originals? What is happening to it? What does it sell?",
+       "qzh": "Part 4",
+       "as": [
+        {
+         "en": "It's his food company. It is expanding to become one of Britain's best-known organic brands. It started with biscuits and now sells over 200 products: food, drinks, and hair and body care products."
+        }
+       ]
+      },
+      {
+       "q": "What title will Camilla have when Charles is King?",
+       "qzh": "Part 4",
+       "as": [
+        {
+         "en": "HRH The Princess Consort."
+        }
+       ]
+      },
+      {
+       "q": "In what different ways is Charles referred to?",
+       "qzh": "Part 4",
+       "as": [
+        {
+         "en": "future King, Prince of Wales, HRH (His Royal Highness), the Prince, the heir to the throne, the future monarch"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Vocabulary work　Positive or negative?",
+     "type": "mc",
+     "note": "再想一個 Charles 的例子說明每個形容詞，例子在解析裡。",
+     "qs": [
+      {
+       "stem": "hard-working",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 0,
+       "e": "<span class=\"en\">He performs a lot of royal duties and does charity work.（課本示範）</span>"
+      },
+      {
+       "stem": "bad-tempered",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">He is portrayed as bad-tempered and has tantrums.</span>"
+      },
+      {
+       "stem": "spoilt",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">Seven eggs are boiled for his breakfast; his toothpaste is squeezed for him.</span>"
+      },
+      {
+       "stem": "eccentric",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 2,
+       "e": "<span class=\"en\">He talks to trees and plants and dresses for dinner even when alone. 可褒可貶，看語氣。</span>"
+      },
+      {
+       "stem": "old-fashioned",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">He dresses for dinner; he is called conservative and old-fashioned.</span>"
+      },
+      {
+       "stem": "sociable",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 0,
+       "e": "<span class=\"en\">He's a great socializer — poets, artists and politicians all eat at his table.</span>"
+      },
+      {
+       "stem": "cautious",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 0,
+       "e": "<span class=\"en\">He is careful what he says because anything he says in private may be repeated in public.</span>"
+      },
+      {
+       "stem": "passionate",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 0,
+       "e": "<span class=\"en\">He cares passionately about the state of the British nation.</span>"
+      },
+      {
+       "stem": "frustrated",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">He shows his frustration that governments do little to tackle problems.</span>"
+      },
+      {
+       "stem": "successful",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 0,
+       "e": "<span class=\"en\">Duchy Originals is one of Britain's most successful organic brands.</span>"
+      },
+      {
+       "stem": "well-intentioned",
+       "o": [
+        "positive",
+        "negative",
+        "both / it depends"
+       ],
+       "a": 0,
+       "e": "<span class=\"en\">He wants to save wildlife and works for charities.</span>"
+      }
+     ]
+    },
+    {
+     "h": "Discussion",
+     "type": "list",
+     "items": [
+      {
+       "en": "What do you know about the attitude of the British people to their royal family?"
+      },
+      {
+       "en": "What countries do you know that have a royal family? Are the members of the family popular? What do they do?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "⑦ Vocabulary and speaking　Free time activities",
+   "blocks": [
+    {
+     "h": "1. What do you do when you aren't working?",
+     "type": "list",
+     "items": [
+      {
+       "en": "go on the Net"
+      },
+      {
+       "en": "play golf"
+      },
+      {
+       "en": "go for a run"
+      }
+     ]
+    },
+    {
+     "h": "2. What activities can you see in the photos?",
+     "type": "img",
+     "src": "img/activities.jpg",
+     "caption": "a–l"
+    },
+    {
+     "type": "qa",
+     "hide": true,
+     "hideLabel": "看參考答案",
+     "items": [
+      {
+       "q": "Photos a–l",
+       "as": [
+        {
+         "en": "a camping, b cooking, c DIY, d drawing / painting, e gardening, f keeping fit (running), g yoga / meditation, h photography, i tennis, j playing music, k cycling, l shopping"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "3. Which of these things go with the activities?",
+     "type": "match",
+     "left": [
+      "a drill",
+      "planting",
+      "the sales",
+      "a racket",
+      "a concert",
+      "zoom",
+      "sweating",
+      "wearing a helmet",
+      "sketching",
+      "a recipe",
+      "serving an ace",
+      "a sleeping bag",
+      "a screwdriver",
+      "a bargain",
+      "keeping fit",
+      "meditating",
+      "a torch",
+      "weeding"
+     ],
+     "right": [
+      "a camping",
+      "b cooking",
+      "c DIY",
+      "d drawing / painting",
+      "e gardening",
+      "f keeping fit (running)",
+      "g yoga / meditation",
+      "h photography",
+      "i tennis",
+      "j playing music",
+      "k cycling",
+      "l shopping"
+     ],
+     "ans": [
+      2,
+      4,
+      11,
+      8,
+      9,
+      7,
+      5,
+      10,
+      3,
+      1,
+      8,
+      0,
+      2,
+      11,
+      5,
+      6,
+      0,
+      4
+     ],
+     "spkRight": false
+    },
+    {
+     "h": "4. Complete the diagram about cooking",
+     "type": "match",
+     "note": "課本示範：equipment = a saucepan, ingredients = eggs, food preparation = to peel, ways of cooking = frying",
+     "left": [
+      "boiling",
+      "to mix",
+      "herbs and spices",
+      "an oven",
+      "roasting",
+      "olive oil",
+      "to chop",
+      "a casserole dish",
+      "minced meat",
+      "baking",
+      "a food processor",
+      "to weigh"
+     ],
+     "right": [
+      "equipment",
+      "ingredients",
+      "food preparation",
+      "ways of cooking"
+     ],
+     "ans": [
+      3,
+      2,
+      1,
+      0,
+      3,
+      1,
+      2,
+      0,
+      1,
+      3,
+      0,
+      2
+     ],
+     "spkRight": false
+    },
+    {
+     "h": "6. T2.8 Listen to John talking about his hobby — make notes",
+     "type": "qa",
+     "hide": true,
+     "items": [
+      {
+       "q": "Favourite hobby",
+       "as": [
+        {
+         "en": "Cooking."
+        }
+       ]
+      },
+      {
+       "q": "Where and when he does it",
+       "as": [
+        {
+         "en": "At home, most days but not every day (they also like eating out)."
+        }
+       ]
+      },
+      {
+       "q": "Clothes and equipment",
+       "as": [
+        {
+         "en": "A chef's apron; his German knives (very sharp — the most important thing); pots and pans, casserole dishes, chopping boards, food mixers — but not many gadgets."
+        }
+       ]
+      },
+      {
+       "q": "What he likes about it",
+       "as": [
+        {
+         "en": "It's creative and real; he knows that what his family eats is good. He likes all the preparation — shopping for the food is half the fun."
+        }
+       ]
+      },
+      {
+       "q": "The best bit",
+       "as": [
+        {
+         "en": "Seeing people enjoy his food and everyone being happy at the table."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "script",
+     "title": "T2.8 錄音稿",
+     "orig": {
+      "f": "orig/hw4e_int_sbu02-08.mp3",
+      "s": 0,
+      "e": 999
+     },
+     "lines": [
+      "My favourite hobby is cooking, and that's a thing you do at home, obviously. I cook most days, though not every day. We also like eating out, you see.",
+      "What clothes and equipment do I need? Uh, well, I always wear a chef's apron to protect my clothes, because you can make a mess when you're cooking, and tomatoes and spices change the colour of your clothes forever!",
+      "The most important piece of equipment is knives. I'm very fussy about my knives. They're German, and very sharp, and I really look after them.",
+      "Obviously in the kitchen you need all sorts of things like pots and pans and casserole dishes and chopping boards and food mixers, but I don't really have a lot of gadgets. I like to keep things simple.",
+      "What I like about cooking is the fact that it's creative and it's real. We have to eat, and what we eat is really important, so I like to know that what I'm eating, and what my family is eating, is good.",
+      "I actually like all the preparation. Going out shopping, seeing the food, feeling it, smelling it, talking to the people who are selling it, is half the fun.",
+      "People often ask me what I like cooking, and I don't really have an answer. Whatever looks good, and whatever I feel like cooking that day.",
+      "The best bit is of course seeing people enjoy my food, but what's also very important to me is seeing everyone happy, and enjoying being at the table. It's about the occasion as much as the food."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "⑧ Everyday English　Making small talk",
+   "cont": "連續播放 T2.9",
+   "blocks": [
+    {
+     "h": "1. When do we make small talk? Who with? What about?",
+     "type": "qa",
+     "hide": true,
+     "items": [
+      {
+       "q": "When / who with / what about?",
+       "as": [
+        {
+         "en": "When we meet people we don't know well — at work, at a party, at a conference, waiting for a bus. We talk about safe topics: the weather, where people are from, their journey, their job, the city, holidays."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "2. T2.9 Ann and Lars — use the prompts to make Lars's lines",
+     "type": "qa",
+     "hide": true,
+     "hideLabel": "看 Lars 的完整說法",
+     "note": "先看 Lars 的提示自己說成完整句子，再看答案、聽錄音。Where are they? In Liverpool — Lars is attending a conference.",
+     "items": [
+      {
+       "q": "Ann: So what do you think of Liverpool, Lars?",
+       "as": [
+        {
+         "en": "Lars: It's really interesting. Liverpool's such an old city, isn't it? There are some lovely buildings, and the people are so friendly!"
+        }
+       ],
+       "note": "提示：really interesting/old city/lovely buildings/people so friendly",
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-09.mp3",
+        "s": 5.8,
+        "e": 15.9
+       }
+      },
+      {
+       "q": "Ann: Yes, they are, aren't they? When did you get here?",
+       "as": [
+        {
+         "en": "Lars: Two days ago. I got the plane from Oslo. We were a bit late landing, but it didn't matter."
+        }
+       ],
+       "note": "提示：... ago/plane from Oslo/a bit late/didn't matter",
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-09.mp3",
+        "s": 16.0,
+        "e": 24.9
+       }
+      },
+      {
+       "q": "Ann: Oh, good. Where are you staying in Liverpool?",
+       "as": [
+        {
+         "en": "Lars: At the Grand Hotel. It's very convenient for the office. My room isn't very big, but it's OK."
+        }
+       ],
+       "note": "提示：... Grand Hotel/convenient for the office/room not very big/OK",
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-09.mp3",
+        "s": 25.0,
+        "e": 34.9
+       }
+      },
+      {
+       "q": "Ann: What a pity! Never mind. Where are you from?",
+       "as": [
+        {
+         "en": "Lars: Well, from Norway. I was born in Bergen, but I live in a suburb of Oslo. It's very pretty, and it's not far from the sea."
+        }
+       ],
+       "note": "提示：Norway/born in Bergen/live in a suburb of Oslo/pretty/sea",
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-09.mp3",
+        "s": 35.0,
+        "e": 46.9
+       }
+      },
+      {
+       "q": "Ann: Really? It sounds beautiful. Your English is very good. Where did you learn it?",
+       "as": [
+        {
+         "en": "Lars: That's very kind of you, but I know I make a lot of mistakes. I learned it at school for years, and I've been to England quite a few times."
+        }
+       ],
+       "note": "提示：... very kind/a lot of mistakes/school for years/been to England quite a few times",
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-09.mp3",
+        "s": 47.0,
+        "e": 61.9
+       }
+      },
+      {
+       "q": "Ann: Oh, have you? How interesting! And what are you doing here in Liverpool, Lars?",
+       "as": [
+        {
+         "en": "Lars: I'm attending a conference. I'm here for five days, and I'm going home on the 17th."
+        }
+       ],
+       "note": "提示：... attending a conference/here for five days/home on the 17th",
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-09.mp3",
+        "s": 62.0,
+        "e": 73.9
+       }
+      },
+      {
+       "q": "Ann: Oh, so soon! And have you managed to get around our city yet?",
+       "as": [
+        {
+         "en": "Lars: I haven't seen very much. I've been for a walk along the riverside and I've taken a ferry across the Mersey, but I haven't seen the Beatles' Exhibition yet."
+        }
+       ],
+       "note": "提示：... not seen very much/a walk along the riverside/taken a ferry across the Mersey/not seen the Beatles' Exhibition yet",
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-09.mp3",
+        "s": 74.0,
+        "e": 87.9
+       }
+      },
+      {
+       "q": "Ann: Well, I hope you enjoy it. Don't work too hard!",
+       "as": [
+        {
+         "en": "Lars: I'll try to enjoy myself! Bye. It was nice to talk to you."
+        }
+       ],
+       "note": "提示：... try to enjoy myself/bye/nice to talk",
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-09.mp3",
+        "s": 88.0,
+        "e": 98.2
+       }
+      }
+     ]
+    },
+    {
+     "h": "3. What information does Lars add? How does Ann show she's interested?",
+     "type": "qa",
+     "hide": true,
+     "items": [
+      {
+       "q": "Lars adds information",
+       "as": [
+        {
+         "en": "He doesn't just answer — he adds details: Two days ago. I got the plane from Oslo. We were a bit late landing ... / I was born in Bergen, but I live in a suburb of Oslo."
+        }
+       ]
+      },
+      {
+       "q": "Ann shows interest",
+       "as": [
+        {
+         "en": "Yes, they are, aren't they? / Oh, good. / What a pity! Never mind. / Really? It sounds beautiful. / Oh, have you? How interesting! / Oh, so soon!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Spoken English　Softening a negative comment",
+     "type": "gap",
+     "note": "用括號裡的字把負面評論說得委婉一點（如 We were <b>a bit</b> late landing. / My room <b>isn't very big</b>, but it's OK.）。",
+     "items": [
+      {
+       "t": "It's expensive. (bit) → [It's a bit expensive.]",
+       "say": "It's a bit expensive."
+      },
+      {
+       "t": "It's hard. (quite) → [It's quite hard.]",
+       "say": "It's quite hard."
+      },
+      {
+       "t": "It's cold. (warm) → [It isn't very warm.|It's not very warm.]",
+       "say": "It isn't very warm."
+      },
+      {
+       "t": "They're rude. (friendly) → [They aren't very friendly.|They're not very friendly.]",
+       "say": "They aren't very friendly."
+      },
+      {
+       "t": "I earn very little. (much) → [I don't earn very much.]",
+       "say": "I don't earn very much."
+      },
+      {
+       "t": "There's nothing to do. (very much) → [There isn't very much to do.|There's not very much to do.]",
+       "say": "There isn't very much to do."
+      }
+     ]
+    },
+    {
+     "h": "5. T2.10 Answer the questions — make a comment, add information, ask a question (T2.11)",
+     "type": "qa",
+     "hide": true,
+     "num": true,
+     "hideLabel": "看 T2.11 的回答",
+     "items": [
+      {
+       "q": "Who do you work for?",
+       "as": [
+        {
+         "en": "Siemens. I've been with them for four years. They're a good company. How about you?"
+        }
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-10.mp3",
+        "s": 2.1,
+        "e": 5.7
+       }
+      },
+      {
+       "q": "Do you enjoy your job?",
+       "as": [
+        {
+         "en": "Yes, I do. It's quite hard, but I enjoy the challenge. I don't earn very much. What about you? Do you like your job?"
+        }
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-10.mp3",
+        "s": 5.8,
+        "e": 9.4
+       }
+      },
+      {
+       "q": "Where do you come from?",
+       "as": [
+        {
+         "en": "I was born in Montreal, and I've lived there all my life with my parents. I'd like to live abroad some time."
+        }
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-10.mp3",
+        "s": 9.5,
+        "e": 12.9
+       }
+      },
+      {
+       "q": "Have you been to New York?",
+       "as": [
+        {
+         "en": "No, I haven't, but I'd love to. I've heard it's one of the most amazing cities in the world. Have you been there?"
+        }
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-10.mp3",
+        "s": 13.0,
+        "e": 16.599999999999998
+       }
+      },
+      {
+       "q": "What do you do when you're not working?",
+       "as": [
+        {
+         "en": "Well, I like horse-riding, and I play golf. And I love music, so I often go to concerts. Do you?"
+        }
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-10.mp3",
+        "s": 16.7,
+        "e": 21.0
+       }
+      },
+      {
+       "q": "The weather's amazing at the moment, isn't it?",
+       "as": [
+        {
+         "en": "Yes, it's so mild. We haven't had any really cold weather at all! Have you heard a weather forecast for the weekend? It's supposed to be good, isn't it?"
+        }
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-10.mp3",
+        "s": 21.1,
+        "e": 25.9
+       }
+      },
+      {
+       "q": "Are you having a holiday this year?",
+       "as": [
+        {
+         "en": "Yes, I'm going to Mexico with some friends. I haven't been there before, so I'm really looking forward to it. What about you?"
+        }
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-10.mp3",
+        "s": 26.0,
+        "e": 30.0
+       }
+      },
+      {
+       "q": "This city's very exciting, isn't it?",
+       "as": [
+        {
+         "en": "Really? Do you think so? There isn't very much to do. I get so bored here. What do you find to do?"
+        }
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-10.mp3",
+        "s": 30.1,
+        "e": 35.1
+       }
+      },
+      {
+       "q": "What's your favourite programme on television?",
+       "as": [
+        {
+         "en": "I haven't got a favourite, but I like soaps and documentaries. And quiz shows. And the news. I suppose I like everything. What about you?"
+        }
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu02-10.mp3",
+        "s": 35.2,
+        "e": 41.3
+       }
+      }
+     ]
+    },
+    {
+     "type": "script",
+     "title": "T2.11 錄音稿（這段原版錄音 Drive 上沒有，只有錄音稿）",
+     "lines": [
+      "A: Who do you work for?",
+      "B: Siemens. I've been with them for four years. They're a good company. How about you?",
+      "A: Do you enjoy your job?",
+      "B: Yes, I do. It's quite hard, but I enjoy the challenge. I don't earn very much. What about you? Do you like your job?",
+      "A: Where do you come from?",
+      "B: I was born in Montreal, and I've lived there all my life with my parents. I'd like to live abroad some time.",
+      "A: Have you been to New York?",
+      "B: No, I haven't, but I'd love to. I've heard it's one of the most amazing cities in the world. Have you been there?",
+      "A: What do you do when you're not working?",
+      "B: Well, I like horse-riding, and I play golf. And I love music, so I often go to concerts. Do you?",
+      "A: The weather's amazing at the moment, isn't it?",
+      "B: Yes, it's so mild. We haven't had any really cold weather at all! Have you heard a weather forecast for the weekend? It's supposed to be good, isn't it?",
+      "A: Are you having a holiday this year?",
+      "B: Yes, I'm going to Mexico with some friends. I haven't been there before, so I'm really looking forward to it. What about you?",
+      "A: This city's very exciting, isn't it?",
+      "B: Really? Do you think so? There isn't very much to do. I get so bored here. What do you find to do?",
+      "A: What's your favourite programme on television?",
+      "B: I haven't got a favourite, but I like soaps and documentaries. And quiz shows. And the news. I suppose I like everything. What about you?"
+     ]
+    },
+    {
+     "h": "6. Roleplay",
+     "type": "text",
+     "html": "<p>你在國外出差，幫自己編一個名字和背景，在社交場合跟別人閒聊：問問題、回答時補充資訊、表示有興趣。</p>"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "⑨ Writing　Letters and emails — formal and informal",
+   "blocks": [
+    {
+     "h": "1. Formal or informal? Beginning or ending?",
+     "type": "mc",
+     "qs": [
+      {
+       "stem": "Great to hear from you again.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 0,
+       "e": "口語、親切的開頭"
+      },
+      {
+       "stem": "I am writing in response to your advertisement in today's Guardian for an IT consultant.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 2,
+       "e": "正式信件開頭（I am writing / Thank you for your …）"
+      },
+      {
+       "stem": "Give my regards to Robert and all the family.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 1,
+       "e": "朋友間的結尾"
+      },
+      {
+       "stem": "I'm sorry I haven't been in touch for so long but you know how it is.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 0,
+       "e": "口語、親切的開頭"
+      },
+      {
+       "stem": "Thank you for your invoice of April 16th. Please find enclosed a cheque for the full amount.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 2,
+       "e": "正式信件開頭（I am writing / Thank you for your …）"
+      },
+      {
+       "stem": "Write or, better still, email me soon.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 1,
+       "e": "朋友間的結尾"
+      },
+      {
+       "stem": "We trust this arrangement meets with your satisfaction.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 3,
+       "e": "正式結尾（I look forward to … / We trust …）"
+      },
+      {
+       "stem": "Just a note to say thank you so much for having me to stay last weekend.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 0,
+       "e": "口語、親切的開頭"
+      },
+      {
+       "stem": "Take care. I can't wait to see you next week.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 1,
+       "e": "朋友間的結尾"
+      },
+      {
+       "stem": "I look forward to hearing from you at your earliest convenience.",
+       "o": [
+        "informal — beginning",
+        "informal — ending",
+        "formal — beginning",
+        "formal — ending"
+       ],
+       "a": 3,
+       "e": "正式結尾（I look forward to … / We trust …）"
+      }
+     ]
+    },
+    {
+     "h": "2. Match the beginnings with their next line …",
+     "type": "match",
+     "left": [
+      "Dear Jane, thanks for your email. It's great to hear from you after so long.",
+      "Dear Mr Smith, We have received your order and payment for the Children's Encyclopaedia CD-ROM.",
+      "Hi Pete, Any chance you're free next Saturday evening?",
+      "Dear John and Liz, Thank you so much for a great evening and meal."
+     ],
+     "right": [
+      "a  We had no idea John was such a good cook!",
+      "b  It's good to catch up on all your news. I've been pretty busy lately too. I've just started a new job.",
+      "c  Unfortunately your cheque for £90 did not include postage of £7.50.",
+      "d  Chris and Nick are coming over and we wondered if you'd like to join us."
+     ],
+     "ans": [
+      1,
+      2,
+      3,
+      0
+     ],
+     "spkRight": false
+    },
+    {
+     "h": "… and ending",
+     "type": "match",
+     "left": [
+      "Dear Jane, thanks for your email. It's great to hear from you after so long.",
+      "Dear Mr Smith, We have received your order and payment for the Children's Encyclopaedia CD-ROM.",
+      "Hi Pete, Any chance you're free next Saturday evening?",
+      "Dear John and Liz, Thank you so much for a great evening and meal."
+     ],
+     "right": [
+      "e  Let me know asap. All the best, Danny",
+      "f  We apologize for the inconvenience. Your order will be processed as soon as we receive the additional amount. Yours sincerely, Pigeon Publishing",
+      "g  Let's meet soon. Give my love to Alan and the boys. Yours, Julie",
+      "h  Thanks again. We hope to see you both soon. Love Vicky and Jamie"
+     ],
+     "ans": [
+      2,
+      1,
+      0,
+      3
+     ],
+     "spkRight": false
+    },
+    {
+     "h": "3. Which letter or email is …?",
+     "type": "qa",
+     "hide": true,
+     "items": [
+      {
+       "q": "an invitation",
+       "as": [
+        {
+         "en": "3 (Hi Pete) — Any chance you're free ...? / we wondered if you'd like to join us / Let me know asap."
+        }
+       ]
+      },
+      {
+       "q": "a formal request",
+       "as": [
+        {
+         "en": "2 (Dear Mr Smith) — Unfortunately your cheque ... did not include postage / We apologize for the inconvenience / Yours sincerely."
+        }
+       ]
+      },
+      {
+       "q": "exchanging news",
+       "as": [
+        {
+         "en": "1 (Dear Jane) — It's good to catch up on all your news / I've just started a new job."
+        }
+       ]
+      },
+      {
+       "q": "saying thank you",
+       "as": [
+        {
+         "en": "4 (Dear John and Liz) — Thank you so much for a great evening / Thanks again."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "4. Your turn",
+     "type": "text",
+     "html": "<p>你剛找到一個老朋友的 email，寫信給他：說說你的生活和工作近況，也問問他的近況。寫好可以貼給我幫你改。</p>"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "⑩ Grammar Reference 2.1–2.6",
+   "blocks": [
+    {
+     "h": "2.1 Present Simple",
+     "type": "table",
+     "head": [
+      "用法",
+      "例句"
+     ],
+     "rows": [
+      [
+       "重複發生的動作（習慣）",
+       "I go to work by car.<br>She drinks ten cups of coffee a day."
+      ],
+      [
+       "永遠為真的事實",
+       "Ronaldo comes from Brazil.<br>My daughter has brown eyes."
+      ],
+      [
+       "長期為真的狀態",
+       "He works in a bank.<br>I live in a flat near the centre of town."
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>he/she/it 的拼法：一般加 -s（wants）；-ss, -sh, -ch, -x, -o 結尾加 -es（kisses, washes, watches, fixes, goes）；子音＋y 改 -ies（carries, flies），母音＋y 只加 -s（buys, plays）。</p>"
+    },
+    {
+     "h": "2.2 Adverbs of frequency",
+     "type": "text",
+     "html": "<p>0% never → rarely → hardly ever → not often → sometimes → often → usually → always 100%</p><p>放在一般動詞前、be 動詞後：<span class=\"en\">I usually start at 9.00. / They're usually here by now.</span>　sometimes 和 usually 也可以放句首或句尾。</p>"
+    },
+    {
+     "h": "2.3 Present Continuous",
+     "type": "table",
+     "head": [
+      "用法",
+      "例句"
+     ],
+     "rows": [
+      [
+       "現在正在發生",
+       "Don't turn the TV off. I'm watching it."
+      ],
+      [
+       "這段期間正在進行（不一定是說話當下）",
+       "Don't take that book. Jane's reading it.<br>I'm doing a French evening class this year."
+      ],
+      [
+       "暫時的情況",
+       "Peter is a student, but he's working as a waiter during the holidays."
+      ],
+      [
+       "已安排好的未來計畫",
+       "I'm having lunch with Glenda tomorrow."
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "html": "<p>-ing 拼法：一般直接加（going）；字尾一個 e 去 e（coming），但 lie → lying；-ee 不去（seeing）；單音節「子音＋母音＋子音」重複字尾（stopping, running），但 -y、-w 不重複（playing, showing）。</p>"
+    },
+    {
+     "h": "2.4 State verbs",
+     "type": "table",
+     "head": [
+      "類別",
+      "常見動詞"
+     ],
+     "rows": [
+      [
+       "想法與意見",
+       "believe, think, understand, suppose, expect, agree, doubt, know, remember, forget, promise, mean, imagine, realize, deserve, guess"
+      ],
+      [
+       "情緒與感受",
+       "like, love, hate, care, hope, wish, want, prefer, adore, dislike"
+      ],
+      [
+       "擁有與存在",
+       "belong, own, have, possess, contain, cost, seem, matter, need, depend, weigh, resemble, fit, involve"
+      ],
+      [
+       "感官",
+       "look, hear, taste, smell, feel, sound（人當主詞常用 can：I can hear someone crying.）"
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "I think you're right. / We're thinking of going to the cinema.",
+       "zh": "意見（狀態）／正在考慮（活動）"
+      },
+      {
+       "en": "He has a lot of money. / She's having a bad day.",
+       "zh": "擁有／經歷"
+      },
+      {
+       "en": "I see what you mean. / Are you seeing Nigel tomorrow?",
+       "zh": "理解／見面"
+      },
+      {
+       "en": "The soup tastes awful. / I'm tasting the soup to see if it needs salt.",
+       "zh": "狀態／動作"
+      }
+     ]
+    },
+    {
+     "h": "2.5 The passive",
+     "type": "text",
+     "html": "<p>to be + 過去分詞，be 動詞的時態決定被動的時態：<span class=\"en\">Are you being served? / My car is insured with ASM. / Were you taken to visit the cathedral? / I've been invited to a wedding.</span></p><p>被動把焦點放在受詞上。施動者不知道、不重要或很明顯時省略 by：<span class=\"en\">I was burgled last night. / This bridge was built in 1886. / I was fined £100 for speeding.</span></p><p>被動語氣較正式，常見於公告；口語常改用 you / we / they 泛指：<span class=\"en\">They're building a new department store in the city centre.</span></p>"
+    },
+    {
+     "h": "2.6 Present Simple and Continuous passive",
+     "type": "list",
+     "items": [
+      {
+       "en": "Most workers are paid monthly.",
+       "zh": "am/is/are + p.p."
+      },
+      {
+       "en": "Is service included in the bill?"
+      },
+      {
+       "en": "This road is being widened.",
+       "zh": "am/is/are being + p.p."
+      },
+      {
+       "en": "The house is being redecorated at the moment."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "vocabTitle": "⑪ Word list　Unit 2（課本單字表）",
+ "vocab": [
+  {
+   "group": "Unit 2 Word list（148 個）",
+   "words": [
+    {
+     "w": "accomplish",
+     "pos": "v.",
+     "zh": "完成、達成",
+     "ex": "Yet despite not being on the throne, he has worked hard to accomplish so much.",
+     "exzh": ""
+    },
+    {
+     "w": "actually",
+     "pos": "adv.",
+     "zh": "其實、實際上",
+     "ex": "I thought they earned more than that, actually.",
+     "exzh": ""
+    },
+    {
+     "w": "amazing",
+     "pos": "adj.",
+     "zh": "驚人的、很棒的",
+     "ex": "The weather's amazing at the moment, isn't it?",
+     "exzh": ""
+    },
+    {
+     "w": "ambassador",
+     "pos": "n.",
+     "zh": "大使、代表",
+     "ex": "He travels abroad as an ambassador to the United Kingdom.",
+     "exzh": ""
+    },
+    {
+     "w": "annual",
+     "pos": "adj.",
+     "zh": "每年的",
+     "ex": "He makes his annual trip to Klosters in Switzerland.",
+     "exzh": ""
+    },
+    {
+     "w": "attend",
+     "pos": "v.",
+     "zh": "出席、參加",
+     "ex": "He attends over 500 public engagements a year.",
+     "exzh": ""
+    },
+    {
+     "w": "bake",
+     "pos": "v.",
+     "zh": "烘烤",
+     "ex": "baking",
+     "exzh": ""
+    },
+    {
+     "w": "banking",
+     "pos": "n.",
+     "zh": "銀行業",
+     "ex": "The banking industry in the UK is situated in London.",
+     "exzh": ""
+    },
+    {
+     "w": "bargain",
+     "pos": "n.",
+     "zh": "便宜貨、划算的東西",
+     "ex": "a bargain",
+     "exzh": ""
+    },
+    {
+     "w": "be in touch",
+     "pos": "",
+     "zh": "保持聯絡",
+     "ex": "I'm sorry I haven't been in touch for so long but you know how it is.",
+     "exzh": ""
+    },
+    {
+     "w": "surfboard",
+     "pos": "n.",
+     "zh": "衝浪板",
+     "ex": "I'm also opening two shops that sell surfboards.",
+     "exzh": ""
+    },
+    {
+     "w": "boarding school",
+     "pos": "n.",
+     "zh": "寄宿學校",
+     "ex": "I go to a boarding school, so I don't live with my parents during term-time.",
+     "exzh": ""
+    },
+    {
+     "w": "boil",
+     "pos": "v.",
+     "zh": "煮沸、水煮",
+     "ex": "There are stories that every day seven eggs are boiled for his breakfast so that he can find one that is cooked just the way he likes it.",
+     "exzh": ""
+    },
+    {
+     "w": "broadcaster",
+     "pos": "n.",
+     "zh": "廣播員、主持人",
+     "ex": "Poets, artists, writers, broadcasters, politicians, actors and singers all eat at his table.",
+     "exzh": ""
+    },
+    {
+     "w": "budget",
+     "pos": "n.",
+     "zh": "預算",
+     "ex": "is in charge of budget and cash flow",
+     "exzh": ""
+    },
+    {
+     "w": "butler",
+     "pos": "n.",
+     "zh": "男管家",
+     "ex": "He has an enormous private staff – secretaries, deputy secretaries, press officers, four valets, two butlers, housekeepers, two chefs, two chauffeurs, ten gardeners, an army of porters, handymen, cleaners and maids.",
+     "exzh": ""
+    },
+    {
+     "w": "buzz",
+     "pos": "n.",
+     "zh": "熱鬧的氣氛",
+     "ex": "There's a real buzz to the place.",
+     "exzh": ""
+    },
+    {
+     "w": "cash flow",
+     "pos": "n.",
+     "zh": "現金流",
+     "ex": "is in charge of budget and cash flow",
+     "exzh": ""
+    },
+    {
+     "w": "cashier",
+     "pos": "n.",
+     "zh": "收銀員",
+     "ex": "Supermarket cashier. I don't suppose they get much.",
+     "exzh": ""
+    },
+    {
+     "w": "casserole dish",
+     "pos": "n.",
+     "zh": "砂鍋、燉鍋",
+     "ex": "a casserole dish",
+     "exzh": ""
+    },
+    {
+     "w": "catch up on",
+     "pos": "phr v.",
+     "zh": "趕上、了解（近況）",
+     "ex": "b It's good to catch up on all your news.",
+     "exzh": ""
+    },
+    {
+     "w": "challenging",
+     "pos": "adj.",
+     "zh": "有挑戰性的",
+     "ex": "But I like it because it's challenging, and I never know what's going to happen.",
+     "exzh": ""
+    },
+    {
+     "w": "charity",
+     "pos": "n.",
+     "zh": "慈善機構",
+     "ex": "He visits hospitals, youth groups, performing artists, charities, and business conferences.",
+     "exzh": ""
+    },
+    {
+     "w": "charming",
+     "pos": "adj.",
+     "zh": "迷人的、有魅力的",
+     "ex": "He's charming. He always has a nice word to say to everyone.",
+     "exzh": ""
+    },
+    {
+     "w": "cheque",
+     "pos": "n.",
+     "zh": "支票",
+     "ex": "Please find enclosed a cheque for the full amount.",
+     "exzh": ""
+    },
+    {
+     "w": "chop",
+     "pos": "v.",
+     "zh": "切碎",
+     "ex": "to chop",
+     "exzh": ""
+    },
+    {
+     "w": "concentrate",
+     "pos": "v.",
+     "zh": "專心",
+     "ex": "I concentrate so hard on what I'm doing that I don't think about anything else.I go surfing whenever I'm not working.",
+     "exzh": ""
+    },
+    {
+     "w": "concerned",
+     "pos": "adj.",
+     "zh": "擔心的、關心的",
+     "ex": "He is concerned about the state of the country he loves, and shows his frustration that governments do little to tackle those problems about which he feels so strongly.",
+     "exzh": ""
+    },
+    {
+     "w": "conservative",
+     "pos": "adj.",
+     "zh": "保守的",
+     "ex": "Charles is well-intentioned, hard-working, conservative and old-fashioned.",
+     "exzh": ""
+    },
+    {
+     "w": "convenient",
+     "pos": "adj.",
+     "zh": "方便的",
+     "ex": "It's very convenient for the office.",
+     "exzh": ""
+    },
+    {
+     "w": "cope",
+     "pos": "v.",
+     "zh": "應付、處理",
+     "ex": "We couldn't cope without her.",
+     "exzh": ""
+    },
+    {
+     "w": "day off",
+     "pos": "n.",
+     "zh": "休假日",
+     "ex": "We rarely have a day off at the weekend or Christmas Day.",
+     "exzh": ""
+    },
+    {
+     "w": "decent",
+     "pos": "adj.",
+     "zh": "像樣的、不錯的",
+     "ex": "I still reckon they get a decent salary.",
+     "exzh": ""
+    },
+    {
+     "w": "deputy",
+     "pos": "n.",
+     "zh": "副手、代理人",
+     "ex": "He has an enormous private staff: secretaries, deputy secretaries, press officers ...",
+     "exzh": ""
+    },
+    {
+     "w": "documentary",
+     "pos": "n.",
+     "zh": "紀錄片",
+     "ex": "I haven't got a favourite, but I like soaps and documentaries.",
+     "exzh": ""
+    },
+    {
+     "w": "drill",
+     "pos": "n.",
+     "zh": "電鑽",
+     "ex": "a drill",
+     "exzh": ""
+    },
+    {
+     "w": "dutiful",
+     "pos": "adj.",
+     "zh": "盡責的",
+     "ex": "A dutiful life",
+     "exzh": ""
+    },
+    {
+     "w": "duty",
+     "pos": "n.",
+     "zh": "職責、義務",
+     "ex": "When HRH (His Royal Highness) feels they have performed their duties well, they are praised in a royal memo.",
+     "exzh": ""
+    },
+    {
+     "w": "earn a living",
+     "pos": "",
+     "zh": "謀生",
+     "ex": "What do you think occupies most of his time? Earning a living, hunting, entertaining ...",
+     "exzh": ""
+    },
+    {
+     "w": "earner",
+     "pos": "n.",
+     "zh": "賺錢的人",
+     "ex": "Shall we look at the high earners first?",
+     "exzh": ""
+    },
+    {
+     "w": "eccentric",
+     "pos": "adj.",
+     "zh": "古怪的",
+     "ex": "His eccentric habits are known to the world, but the Prince of Wales has every reason to feel content.",
+     "exzh": ""
+    },
+    {
+     "w": "employee",
+     "pos": "n.",
+     "zh": "員工",
+     "ex": "looks after employees",
+     "exzh": ""
+    },
+    {
+     "w": "engagement",
+     "pos": "n.",
+     "zh": "（公開）活動、約定",
+     "ex": "He attends over 500 public engagements a year.",
+     "exzh": ""
+    },
+    {
+     "w": "enormous",
+     "pos": "adj.",
+     "zh": "巨大的",
+     "ex": "He has an enormous private staff.",
+     "exzh": ""
+    },
+    {
+     "w": "expand",
+     "pos": "v.",
+     "zh": "擴張",
+     "ex": "It is now expanding to become one of Britain's best-known organic brands.",
+     "exzh": ""
+    },
+    {
+     "w": "extensively",
+     "pos": "adv.",
+     "zh": "廣泛地",
+     "ex": "He travels abroad extensively, as an ambassador to the United Kingdom, representing trade and industry.",
+     "exzh": ""
+    },
+    {
+     "w": "extravagantly",
+     "pos": "adv.",
+     "zh": "奢華地",
+     "ex": "The Prince also entertains extravagantly at Sandringham, one of the Queen’s homes, at least twice a year.",
+     "exzh": ""
+    },
+    {
+     "w": "ferry",
+     "pos": "n.",
+     "zh": "渡輪",
+     "ex": "I've taken a ferry across the Mersey.",
+     "exzh": ""
+    },
+    {
+     "w": "fly by",
+     "pos": "v.",
+     "zh": "（時間）飛逝",
+     "ex": "Time just flies by.",
+     "exzh": ""
+    },
+    {
+     "w": "food processor",
+     "pos": "n.",
+     "zh": "食物調理機",
+     "ex": "a food processor",
+     "exzh": ""
+    },
+    {
+     "w": "frustration",
+     "pos": "n.",
+     "zh": "挫折感、沮喪",
+     "ex": "He is concerned about the state of the country he loves, and shows his frustration that governments do little to tackle those problems about which he feels so strongly.",
+     "exzh": ""
+    },
+    {
+     "w": "fry",
+     "pos": "v.",
+     "zh": "煎、炸",
+     "ex": "frying",
+     "exzh": ""
+    },
+    {
+     "w": "get away from it all",
+     "pos": "v.",
+     "zh": "遠離一切（去放鬆）",
+     "ex": "We look after each other and work together.My work is very stressful, so I surf to get away from it all.",
+     "exzh": ""
+    },
+    {
+     "w": "goods",
+     "pos": "n pl.",
+     "zh": "商品、貨物",
+     "ex": "A lot of manufactured goods are made (make) in Asia.",
+     "exzh": ""
+    },
+    {
+     "w": "handyman",
+     "pos": "n.",
+     "zh": "雜工、修理工",
+     "ex": "He has an enormous private staff – secretaries, deputy secretaries, press officers, four valets, two butlers, housekeepers, two chefs, two chauffeurs, ten gardeners, an army of porters, handymen, cleaners and maids.",
+     "exzh": ""
+    },
+    {
+     "w": "hardware",
+     "pos": "n.",
+     "zh": "（電腦）硬體",
+     "ex": "buying new hardware",
+     "exzh": ""
+    },
+    {
+     "w": "hard-working",
+     "pos": "adj.",
+     "zh": "努力的",
+     "ex": "The life of a hard-working future King.",
+     "exzh": ""
+    },
+    {
+     "w": "head of state",
+     "pos": "n.",
+     "zh": "國家元首",
+     "ex": "He hosts receptions to welcome visiting heads of state and VIPs.",
+     "exzh": ""
+    },
+    {
+     "w": "heir",
+     "pos": "n.",
+     "zh": "繼承人",
+     "ex": "He's heir to the British throne.",
+     "exzh": ""
+    },
+    {
+     "w": "helmet",
+     "pos": "n.",
+     "zh": "安全帽",
+     "ex": "wearing a helmet",
+     "exzh": ""
+    },
+    {
+     "w": "herb",
+     "pos": "n.",
+     "zh": "香草",
+     "ex": "herbs and spices",
+     "exzh": ""
+    },
+    {
+     "w": "honey",
+     "pos": "n.",
+     "zh": "親愛的（暱稱）；蜂蜜",
+     "ex": "Got my money and my honey — and I'm out on the town.（歌詞的意思：有錢也有女朋友）",
+     "exzh": ""
+    },
+    {
+     "w": "host",
+     "pos": "v.",
+     "zh": "主辦、招待",
+     "ex": "He hosts receptions to welcome visiting heads of state and VIPs.",
+     "exzh": ""
+    },
+    {
+     "w": "housekeeper",
+     "pos": "n.",
+     "zh": "管家",
+     "ex": "He has an enormous private staff – secretaries, deputy secretaries, press officers, four valets, two butlers, housekeepers, two chefs, two chauffeurs, ten gardeners, an army of porters, handymen, cleaners and maids.",
+     "exzh": ""
+    },
+    {
+     "w": "huge",
+     "pos": "adj.",
+     "zh": "巨大的",
+     "ex": "Senior Directors are in charge of huge companies.",
+     "exzh": ""
+    },
+    {
+     "w": "human resources",
+     "pos": "n.",
+     "zh": "人力資源",
+     "ex": "She's the Human Resources Manager.",
+     "exzh": ""
+    },
+    {
+     "w": "hunting",
+     "pos": "n.",
+     "zh": "打獵",
+     "ex": "He wants to save wildlife, but enjoys hunting, shooting, and fishing.",
+     "exzh": ""
+    },
+    {
+     "w": "in charge",
+     "pos": "",
+     "zh": "負責、主管",
+     "ex": "He's the man in charge.",
+     "exzh": ""
+    },
+    {
+     "w": "in response to",
+     "pos": "",
+     "zh": "回應",
+     "ex": "I am writing in response to your advertisement.",
+     "exzh": ""
+    },
+    {
+     "w": "include",
+     "pos": "v.",
+     "zh": "包含",
+     "ex": "c Unfortunately your cheque for £90 did not include postage of £7.50.",
+     "exzh": ""
+    },
+    {
+     "w": "inconvenience",
+     "pos": "n.",
+     "zh": "不便",
+     "ex": "We apologize for the inconvenience.",
+     "exzh": ""
+    },
+    {
+     "w": "industry",
+     "pos": "n.",
+     "zh": "產業",
+     "ex": "The banking industry in the UK is situated in London.",
+     "exzh": ""
+    },
+    {
+     "w": "invoice",
+     "pos": "n.",
+     "zh": "發票、請款單",
+     "ex": "Thank you for your invoice of April 16th.",
+     "exzh": ""
+    },
+    {
+     "w": "involve",
+     "pos": "v.",
+     "zh": "牽涉、包含",
+     "ex": "Nearly half the population are involved in some form of employment.",
+     "exzh": ""
+    },
+    {
+     "w": "keep fit",
+     "pos": "v.",
+     "zh": "保持健康",
+     "ex": "keeping fit",
+     "exzh": ""
+    },
+    {
+     "w": "land",
+     "pos": "v.",
+     "zh": "降落",
+     "ex": "We were a bit late landing, but it didn't matter.",
+     "exzh": ""
+    },
+    {
+     "w": "laptop",
+     "pos": "n.",
+     "zh": "筆電",
+     "ex": "He's the guy working on his laptop?",
+     "exzh": ""
+    },
+    {
+     "w": "lavish",
+     "pos": "adj.",
+     "zh": "豪華的",
+     "ex": "There are picnic lunches on the beach, expeditions to local churches, and lavish dinners with organic food from Highgrove.",
+     "exzh": ""
+    },
+    {
+     "w": "lifeguard",
+     "pos": "n.",
+     "zh": "救生員",
+     "ex": "I work as a lifeguard all day.",
+     "exzh": ""
+    },
+    {
+     "w": "lifetime",
+     "pos": "n.",
+     "zh": "一生",
+     "ex": "The average worker pays £250,000 in tax in his or her lifetime.",
+     "exzh": ""
+    },
+    {
+     "w": "lively",
+     "pos": "adj.",
+     "zh": "熱烈的、活潑的",
+     "ex": "Conversation is lively, but the heir to the throne has to be careful what he says, because he knows only too well that anything he says in private may be repeated in public.",
+     "exzh": ""
+    },
+    {
+     "w": "madly",
+     "pos": "adv.",
+     "zh": "瘋狂地",
+     "ex": "He is madly in love with ‘his darling wife’, which is how he refers to Camilla in public.",
+     "exzh": ""
+    },
+    {
+     "w": "maid",
+     "pos": "n.",
+     "zh": "女僕",
+     "ex": "He has an enormous private staff – secretaries, deputy secretaries, press officers, four valets, two butlers, housekeepers, two chefs, two chauffeurs, ten gardeners, an army of porters, handymen, cleaners and maids.",
+     "exzh": ""
+    },
+    {
+     "w": "managing director",
+     "pos": "n.",
+     "zh": "總經理",
+     "ex": "He's the Managing Director. He's the man in charge.",
+     "exzh": ""
+    },
+    {
+     "w": "manufacture",
+     "pos": "v.",
+     "zh": "製造",
+     "ex": "A lot of manufactured goods are made (make) in Asia.",
+     "exzh": ""
+    },
+    {
+     "w": "meditate",
+     "pos": "v.",
+     "zh": "冥想",
+     "ex": "meditating",
+     "exzh": ""
+    },
+    {
+     "w": "memo",
+     "pos": "n.",
+     "zh": "備忘錄、便箋",
+     "ex": "They are praised in a royal memo.",
+     "exzh": ""
+    },
+    {
+     "w": "mild",
+     "pos": "adj.",
+     "zh": "溫和的（天氣）",
+     "ex": "Yes, it's so mild. We haven't had any really cold weather at all!",
+     "exzh": ""
+    },
+    {
+     "w": "minced meat",
+     "pos": "n.",
+     "zh": "絞肉",
+     "ex": "You need minced meat, onions and herbs to make the sauce.",
+     "exzh": "",
+     "note": "例句是補充的"
+    },
+    {
+     "w": "mix",
+     "pos": "v.",
+     "zh": "混合、攪拌",
+     "ex": "to mix",
+     "exzh": ""
+    },
+    {
+     "w": "modernize",
+     "pos": "v.",
+     "zh": "現代化、翻新",
+     "ex": "The hotel is closed while the bedrooms are being modernized (modernize).",
+     "exzh": ""
+    },
+    {
+     "w": "monarch",
+     "pos": "n.",
+     "zh": "君主",
+     "ex": "The future monarch that we don't see is a man of great humour.",
+     "exzh": ""
+    },
+    {
+     "w": "negotiate",
+     "pos": "v.",
+     "zh": "談判、協商",
+     "ex": "negotiates prices and contracts",
+     "exzh": ""
+    },
+    {
+     "w": "occupy",
+     "pos": "v.",
+     "zh": "佔據（時間）",
+     "ex": "What do you think occupies most of his time?",
+     "exzh": ""
+    },
+    {
+     "w": "organic",
+     "pos": "adj.",
+     "zh": "有機的",
+     "ex": "There are lavish dinners with organic food from Highgrove.",
+     "exzh": ""
+    },
+    {
+     "w": "payment",
+     "pos": "n.",
+     "zh": "付款",
+     "ex": "We have received your order and payment.",
+     "exzh": ""
+    },
+    {
+     "w": "peel",
+     "pos": "v.",
+     "zh": "削皮",
+     "ex": "to peel",
+     "exzh": ""
+    },
+    {
+     "w": "personnel",
+     "pos": "n.",
+     "zh": "全體員工",
+     "ex": "She looks after all the personnel.",
+     "exzh": ""
+    },
+    {
+     "w": "plant",
+     "pos": "v.",
+     "zh": "種植",
+     "ex": "planting",
+     "exzh": ""
+    },
+    {
+     "w": "politician",
+     "pos": "n.",
+     "zh": "政治人物",
+     "ex": "Poets, artists, writers, broadcasters, politicians, actors and singers all eat at his table.",
+     "exzh": ""
+    },
+    {
+     "w": "porter",
+     "pos": "n.",
+     "zh": "搬運工、門房",
+     "ex": "He has an enormous private staff – secretaries, deputy secretaries, press officers, four valets, two butlers, housekeepers, two chefs, two chauffeurs, ten gardeners, an army of porters, handymen, cleaners and maids.",
+     "exzh": ""
+    },
+    {
+     "w": "portray",
+     "pos": "v.",
+     "zh": "描繪",
+     "ex": "1 PRINCE CHARLES is often portrayed as bad-tempered and spoilt.",
+     "exzh": ""
+    },
+    {
+     "w": "praise",
+     "pos": "v.",
+     "zh": "稱讚",
+     "ex": "When HRH (His Royal Highness) feels they have performed their duties well, they are praised in a royal memo.",
+     "exzh": ""
+    },
+    {
+     "w": "product",
+     "pos": "n.",
+     "zh": "產品",
+     "ex": "Duchy Originals has over 200 different products.",
+     "exzh": ""
+    },
+    {
+     "w": "promote",
+     "pos": "v.",
+     "zh": "推廣、促進",
+     "ex": "He works hard to promote greater understanding between different religions.",
+     "exzh": ""
+    },
+    {
+     "w": "qualification",
+     "pos": "n.",
+     "zh": "資格、學歷",
+     "ex": "But it all depends how many years they've worked and how many qualifications they've got.",
+     "exzh": ""
+    },
+    {
+     "w": "racket",
+     "pos": "n.",
+     "zh": "球拍",
+     "ex": "a racket",
+     "exzh": ""
+    },
+    {
+     "w": "reception",
+     "pos": "n.",
+     "zh": "歡迎會、接待會",
+     "ex": "He hosts receptions to welcome visiting heads of state and VIPs.",
+     "exzh": ""
+    },
+    {
+     "w": "reckon",
+     "pos": "v.",
+     "zh": "認為",
+     "ex": "Well, I reckon that doctors earn quite a lot.",
+     "exzh": ""
+    },
+    {
+     "w": "recruit",
+     "pos": "v.",
+     "zh": "招募",
+     "ex": "recruiting new staff",
+     "exzh": ""
+    },
+    {
+     "w": "redecorate",
+     "pos": "v.",
+     "zh": "重新裝潢",
+     "ex": "The restaurant's being redecorated at the moment, so everything's a bit crazy.",
+     "exzh": ""
+    },
+    {
+     "w": "ridiculous",
+     "pos": "adj.",
+     "zh": "荒謬的",
+     "ex": "They do earn ridiculous amounts of money, don't they?",
+     "exzh": ""
+    },
+    {
+     "w": "riverside",
+     "pos": "n.",
+     "zh": "河邊",
+     "ex": "I've been for a walk along the riverside.",
+     "exzh": ""
+    },
+    {
+     "w": "roast",
+     "pos": "v.",
+     "zh": "烤（肉）",
+     "ex": "roasting",
+     "exzh": ""
+    },
+    {
+     "w": "sales",
+     "pos": "n pl.",
+     "zh": "折扣季、拍賣",
+     "ex": "Edward's the Sales Director.",
+     "exzh": ""
+    },
+    {
+     "w": "screwdriver",
+     "pos": "n.",
+     "zh": "螺絲起子",
+     "ex": "a screwdriver",
+     "exzh": ""
+    },
+    {
+     "w": "serve an ace",
+     "pos": "v.",
+     "zh": "發球得分（愛司球）",
+     "ex": "serving an ace",
+     "exzh": ""
+    },
+    {
+     "w": "service",
+     "pos": "v.",
+     "zh": "保養、維修",
+     "ex": "'Why are you getting the bus?' 'My car is being serviced (service).'",
+     "exzh": ""
+    },
+    {
+     "w": "shift",
+     "pos": "n.",
+     "zh": "班（輪班）",
+     "ex": "I love my job, but my passion is surfing.I work different shifts.",
+     "exzh": ""
+    },
+    {
+     "w": "shooting",
+     "pos": "n.",
+     "zh": "打獵（射擊）",
+     "ex": "He wants to save wildlife, but enjoys hunting, shooting, and fishing.",
+     "exzh": ""
+    },
+    {
+     "w": "situate",
+     "pos": "v.",
+     "zh": "使位於（be situated in）",
+     "ex": "The banking industry in the UK is situated (situate) in London.",
+     "exzh": ""
+    },
+    {
+     "w": "sketch",
+     "pos": "v.",
+     "zh": "素描",
+     "ex": "sketching",
+     "exzh": ""
+    },
+    {
+     "w": "small talk",
+     "pos": "n.",
+     "zh": "閒聊",
+     "ex": "When do we make small talk?",
+     "exzh": ""
+    },
+    {
+     "w": "soap",
+     "pos": "n.",
+     "zh": "肥皂劇",
+     "ex": "I haven't got a favourite, but I like soaps and documentaries.",
+     "exzh": ""
+    },
+    {
+     "w": "socializer",
+     "pos": "n.",
+     "zh": "愛交際的人",
+     "ex": "He's a great socializer.",
+     "exzh": ""
+    },
+    {
+     "w": "squeeze",
+     "pos": "v.",
+     "zh": "擠",
+     "ex": "His toothpaste is squeezed onto his toothbrush for him.",
+     "exzh": ""
+    },
+    {
+     "w": "state",
+     "pos": "n.",
+     "zh": "國家、政府；狀態",
+     "ex": "The future monarch that we don’t see is a man of great humour, who cares passionately about the state of the British nation, and is devoted to his two children, William and Harry.",
+     "exzh": ""
+    },
+    {
+     "w": "stiff",
+     "pos": "adj.",
+     "zh": "（酒）很烈的",
+     "ex": "Guests arrive on a Saturday afternoon in time for a stiff Martini.",
+     "exzh": ""
+    },
+    {
+     "w": "support",
+     "pos": "n.",
+     "zh": "支援、支持",
+     "ex": "runs an IT support team",
+     "exzh": ""
+    },
+    {
+     "w": "sweat",
+     "pos": "v.",
+     "zh": "流汗",
+     "ex": "sweating",
+     "exzh": ""
+    },
+    {
+     "w": "sweetheart",
+     "pos": "n.",
+     "zh": "可愛的人、好人",
+     "ex": "She's a sweetheart. Everyone loves her.",
+     "exzh": ""
+    },
+    {
+     "w": "tackle",
+     "pos": "v.",
+     "zh": "處理、應付",
+     "ex": "He is concerned about the state of the country he loves, and shows his frustration that governments do little to tackle those problems about which he feels so strongly.",
+     "exzh": ""
+    },
+    {
+     "w": "tantrum",
+     "pos": "n.",
+     "zh": "發脾氣",
+     "ex": "The Prince can get so angry that he has been known to have tantrums, throwing things and screaming with rage.",
+     "exzh": ""
+    },
+    {
+     "w": "tax",
+     "pos": "n.",
+     "zh": "稅",
+     "ex": "The average worker pays £250,000 in tax in his or her lifetime.",
+     "exzh": ""
+    },
+    {
+     "w": "tell off",
+     "pos": "v.",
+     "zh": "責罵",
+     "ex": "But if they have made mistakes, they are called into his study and told off.",
+     "exzh": ""
+    },
+    {
+     "w": "term-time",
+     "pos": "n.",
+     "zh": "學期期間",
+     "ex": "I don't live with my parents during term-time.",
+     "exzh": ""
+    },
+    {
+     "w": "throne",
+     "pos": "n.",
+     "zh": "王位",
+     "ex": "He has to be careful what he says, because he is heir to the throne.",
+     "exzh": ""
+    },
+    {
+     "w": "torch",
+     "pos": "n.",
+     "zh": "手電筒（英式）",
+     "ex": "a torch",
+     "exzh": ""
+    },
+    {
+     "w": "trade",
+     "pos": "n.",
+     "zh": "貿易",
+     "ex": "He travels abroad, representing trade and industry.",
+     "exzh": ""
+    },
+    {
+     "w": "training",
+     "pos": "n.",
+     "zh": "訓練",
+     "ex": "They have a lot of responsibility and a lot of training.",
+     "exzh": ""
+    },
+    {
+     "w": "understanding",
+     "pos": "n.",
+     "zh": "理解、相互了解",
+     "ex": "He works hard to promote greater understanding between different religions.",
+     "exzh": ""
+    },
+    {
+     "w": "valet",
+     "pos": "n.",
+     "zh": "貼身男僕",
+     "ex": "He has an enormous private staff – secretaries, deputy secretaries, press officers, four valets, two butlers, housekeepers, two chefs, two chauffeurs, ten gardeners, an army of porters, handymen, cleaners and maids.",
+     "exzh": ""
+    },
+    {
+     "w": "VIP",
+     "pos": "n.",
+     "zh": "貴賓",
+     "ex": "He hosts receptions to welcome visiting heads of state and VIPs.",
+     "exzh": ""
+    },
+    {
+     "w": "weed",
+     "pos": "v.",
+     "zh": "除草",
+     "ex": "weeding",
+     "exzh": ""
+    },
+    {
+     "w": "weigh",
+     "pos": "v.",
+     "zh": "秤重",
+     "ex": "to weigh",
+     "exzh": ""
+    },
+    {
+     "w": "well-intentioned",
+     "pos": "adj.",
+     "zh": "出於好意的",
+     "ex": "Charles is well-intentioned, hard-working, conservative and old-fashioned.",
+     "exzh": ""
+    },
+    {
+     "w": "workforce",
+     "pos": "n.",
+     "zh": "勞動人口、全體員工",
+     "ex": "20% of the workforce are employed by the state.",
+     "exzh": ""
+    },
+    {
+     "w": "zoom",
+     "pos": "n.",
+     "zh": "變焦（鏡頭）",
+     "ex": "Use the zoom to take a close-up photo of the bird.",
+     "exzh": "",
+     "note": "例句是補充的"
+    }
+   ]
+  }
+ ],
+ "quizzes": []
+}
