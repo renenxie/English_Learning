@@ -1,6 +1,23 @@
 import json, re
 
-T = lambda n: {'f': 'orig/hw4e_int_sbu01-%02d.mp3' % n, 's': 0, 'e': 999}
+import os
+HAVE = {int(f[-6:-4]) for f in os.listdir('/home/claude/hw/orig') if f.endswith('.mp3')}
+
+
+def T(n, s=0, e=999):
+    return {'f': 'orig/hw4e_int_sbu01-%02d.mp3' % n, 's': s, 'e': e} if n in HAVE else None
+
+
+def clips(n, starts, end):
+    return [T(n, a, (starts[i + 1] - 0.1) if i + 1 < len(starts) else end) for i, a in enumerate(starts)]
+
+
+C1 = clips(1, [6.6, 31.9, 47.8, 73.7, 93.0, 112.2, 129.8, 145.1, 162.3, 182.0, 206.4, 233.9], 257.4)
+C2 = clips(2, [4.8, 15.6, 25.2, 38.9, 50.5, 63.9, 77.8, 95.1], 110.9)
+C3 = clips(3, [4.3, 9.3, 14.1, 18.7, 23.4, 28.6], 35.8)
+C6 = clips(6, [2.0, 13.8, 19.9, 27.8, 35.8], 43.7)
+C9 = clips(9, [3.0, 15.8, 24.0, 37.5], 49.7)
+C12 = clips(12, [3.9, 20.6, 34.5, 48.5, 69.0], 85.0)
 
 
 def hl(text, words):
@@ -59,13 +76,13 @@ tense = ['Present Simple', 'Past Simple', 'Present Continuous', 'Present Simple'
          'Present Perfect', 'Present Perfect', 'Present Perfect Continuous', 'Present Simple passive', 'Past Simple passive']
 aux = ['do … live', 'did … reach', 'are standing', 'does … come', 'is … standing', "didn't attack", 'was … sailing', 'has … been', 'have won',
        'have … been using', 'are spoken', 'were given']
-dk = {'id': 's1', 'title': '② I didn\'t know that!　Tenses and auxiliary verbs', 'cont': '連續播放 T1.1',
+dk = {'id': 's1', 'title': '② I didn\'t know that!　Tenses and auxiliary verbs', 'cont': '連續播放 T1.1（12 題）',
       'intro': '<p>One World Quiz：先自己作答，再聽 <b>T1.1</b> 對答案並記下額外資訊。注意每題粗體的助動詞＋動詞，它們決定了時態。</p>',
       'blocks': [
           {'type': 'script', 'title': 'T1.1 錄音稿（One World Quiz 解答）', 'orig': T(1),
            'lines': [q[3] for q in quiz]},
           {'h': 'One World Quiz', 'type': 'mc', 'qs': [
-              {'stem': q[0], 'o': q[1], 'a': q[2], 'e': '<span class="en">' + q[3] + '</span><br>' + q[4] + '<br><span class="small">時態：' + aux[i] + ' → ' + tense[i] + '</span>'}
+              {'stem': q[0], 'orig': C1[i], 'o': q[1], 'a': q[2], 'e': '<span class="en">' + q[3] + '</span><br>' + q[4] + '<br><span class="small">時態：' + aux[i] + ' → ' + tense[i] + '</span>'}
               for i, q in enumerate(quiz)]},
           {'h': 'Grammar Spot', 'type': 'qa', 'hide': True, 'items': [
               {'q': 'Read the questions in the quiz again. Identify the tense in each one. Which two are passive?',
@@ -98,10 +115,10 @@ t13 = [("My brother's just got a new job.", 1, "'s just got → has（現在完�
 pr = {'id': 's2', 'title': '③ Practice', 'blocks': [
     {'h': "1–2. You're so wrong!　Correct the information (T1.2)", 'type': 'qa', 'hide': True, 'hideLabel': '看 T1.2 的說法',
      'note': '先自己用否定＋正確資訊改正，再看錄音的說法。注意錄音裡被糾正的字會加重音（Madrid / Rome）。',
-     'items': [{'q': a, 'as': [{'en': b}]} for a, b in wrong]},
+     'items': [{'q': a, 'as': [{'en': b}], 'orig': C2[i]} for i, (a, b) in enumerate(wrong)]},
     {'type': 'script', 'title': 'T1.2 錄音稿', 'orig': T(2), 'lines': [x for a, b in wrong for x in ('A: ' + a, 'B: ' + b)]},
     {'h': "3. 's = is or has?", 'type': 'mc', 'qs': [{'stem': s, 'o': ['is', 'has'], 'a': a, 'e': e} for s, a, e in isHas]},
-    {'h': "4. T1.3 Listen — is or has?", 'type': 'mc', 'note': '先聽錄音、遮住句子判斷，再對答案。', 'qs': [{'stem': s, 'o': ['is', 'has'], 'a': a, 'e': e} for s, a, e in t13]},
+    {'h': "4. T1.3 Listen — is or has?", 'type': 'mc', 'note': '先聽錄音、遮住句子判斷，再對答案。', 'qs': [{'stem': s, 'orig': C3[i], 'o': ['is', 'has'], 'a': a, 'e': e} for i, (s, a, e) in enumerate(t13)]},
     {'type': 'script', 'title': 'T1.3 錄音稿', 'orig': T(3), 'lines': [s for s, a, e in t13]},
     {'h': '5. Talking about you　Complete with the auxiliary verb and name the tense', 'type': 'gap',
      'items': [{'t': 'What time [do] you usually get up at weekends?', 'e': 'Present Simple（usually 習慣）'},
@@ -181,7 +198,7 @@ mc_sec = {'id': 's3', 'title': '④ Making conversation　Short answers', 'block
                {'q': "Lily: But we'll beat them tomorrow. — Nick: No, you won't! Your team's rubbish.", 'as': [{'en': "Mmmm — I'm not so sure about that."}]}]},
     {'type': 'script', 'title': 'T1.5 錄音稿（禮貌版）', 'orig': T(5), 'lines': polite},
     {'h': 'Practice 1. Match a line in A with a short answer in B and a line in C (T1.6)', 'type': 'match', 'left': mABC, 'right': right,
-     'ans': [order.index(i) for i in range(5)], 'spkRight': True},
+     'ans': [order.index(i) for i in range(5)], 'spkRight': True, 'orig': C6},
     {'type': 'script', 'title': 'T1.6 錄音稿', 'orig': T(6), 'lines': [x for i in range(5) for x in ('A: ' + mABC[i], 'B: ' + mBC[i])]},
     {'h': 'A class survey　Ask and answer — give short answers and add information', 'type': 'qa', 'hide': True, 'hideLabel': '看示範回答',
      'note': '先自己回答，再看示範。最後可以練習轉述：Milo’s interested in two sports — skiing and tennis.',
@@ -319,7 +336,7 @@ lq = [('What nationality are Xabier and his parents, Ana and Teo? Which city do 
       ("What is James doing at the moment? What's he going to do?", "He has just finished school and he's been working in a restaurant, saving money to travel. He's going to travel to Bolivia, then go to university.", 'T1.8'),
       ('What does Ana think are the pros and cons of bringing up a family in another country?',
        "Pro: you can take the best things from both cultures. Con: her sons will never feel 100% English because their parents aren't English.", 'T1.8')]
-ls_ = {'id': 's5', 'title': '⑥ Listening and speaking　A world in one family', 'cont': '連續播放 T1.7–T1.8', 'blocks': [
+ls_ = {'id': 's5', 'title': '⑥ Listening and speaking　A world in one family', 'blocks': [
     {'type': 'text', 'html': '<div class="pimg"><img src="img/flags.jpg" alt="flags" style="max-width:320px"></div><div class="pimg"><img src="img/xabier.jpg" alt="Xabier, Ana, Teo and James"></div>'
                             '<p>1. 你認識和外國人結婚的人嗎？他們有小孩嗎？<br>2. 照片中的家庭有<b>三種</b>國籍，怎麼會這樣？</p>'},
     {'h': '3–4. T1.7 Xabier ／ T1.8 Ana — answer the questions', 'type': 'qa', 'hide': True, 'num': True,
@@ -344,10 +361,10 @@ voc = {'id': 's6', 'title': '⑦ Vocabulary　What\'s in a word?', 'blocks': [
             {'stem': 'The poor people lived crowded together in <i>uggies</i> in the old part of the city.', 'o': uggy_o, 'a': 2, 'e': 'in 後面、字尾加 -ies 是複數 → 名詞 slums（貧民窟）。'},
             {'stem': "They can't afford to buy meat and fish. They live very <i>uggily</i> on rice and potatoes.", 'o': uggy_o, 'a': 3, 'e': 'very ___ 修飾動詞 live，字尾 -ly → 副詞 frugally（節儉地）。'}]},
     {'h': 'Pronunciation 2. Underline the word with the different vowel sound (T1.9)', 'type': 'mc',
-     'qs': [{'stem': '/əʊ/ or /ʌ/', 'o': ['rose', 'goes', 'does', 'toes'], 'a': 2, 'e': 'does /dʌz/，其他都是 /əʊ/。'},
-            {'stem': '/iː/ or /eɪ/', 'o': ['meat', 'beat', 'great', 'street'], 'a': 2, 'e': 'great /ɡreɪt/，其他都是 /iː/。'},
-            {'stem': '/eɪ/ or /e/', 'o': ['paid', 'made', 'played', 'said'], 'a': 3, 'e': 'said /sed/，其他都是 /eɪ/。'},
-            {'stem': '/ʌ/ or /əʊ/', 'o': ['done', 'phone', 'son', 'won'], 'a': 1, 'e': 'phone /fəʊn/，其他都是 /ʌ/。'}]},
+     'qs': [{'stem': '/əʊ/ or /ʌ/', 'orig': C9[0], 'o': ['rose', 'goes', 'does', 'toes'], 'a': 2, 'e': 'does /dʌz/，其他都是 /əʊ/。'},
+            {'stem': '/iː/ or /eɪ/', 'orig': C9[1], 'o': ['meat', 'beat', 'great', 'street'], 'a': 2, 'e': 'great /ɡreɪt/，其他都是 /iː/。'},
+            {'stem': '/eɪ/ or /e/', 'orig': C9[2], 'o': ['paid', 'made', 'played', 'said'], 'a': 3, 'e': 'said /sed/，其他都是 /eɪ/。'},
+            {'stem': '/ʌ/ or /əʊ/', 'orig': C9[3], 'o': ['done', 'phone', 'son', 'won'], 'a': 1, 'e': 'phone /fəʊn/，其他都是 /ʌ/。'}]},
     {'type': 'script', 'title': 'T1.9 錄音稿', 'orig': T(9), 'lines': ['rose goes does toes', 'meat beat great street', 'paid made played said', 'done phone son won']},
     {'h': 'Pronunciation 3. Which syllable is stressed? (T1.10)', 'type': 'mc',
      'qs': [{'stem': 'mother', 'o': ['MO-ther', 'mo-THER'], 'a': 0, 'e': '/ˈmʌðə(r)/'},
@@ -413,14 +430,14 @@ rpa = [["A: Maria, this is my friend Peter. We came to England together. We come
        ["A: Excuse me. Can you tell me which is the check-in desk for Prague? I can't see my flight on the screen.",
         "B: Oh dear. You're at the wrong terminal. Flights to Prague go from Terminal 5. You can get a bus to the terminal over there."],
        ["A: OK everyone. The meal's ready! Can you all come to the table? Bring your drinks and just help yourselves to the food.", 'B+C+D: Mmmm. It smells good. Can we sit where we like?']]
-ee = {'id': 's7', 'title': '⑧ Everyday English　Everyday situations', 'cont': '連續播放 T1.11–T1.12', 'blocks': [
+ee = {'id': 's7', 'title': '⑧ Everyday English　Everyday situations', 'cont': '連續播放 T1.12 角色扮演', 'blocks': [
     {'h': '1. Where could you hear these lines? Who is talking to who?', 'type': 'qa', 'hide': True, 'num': True, 'hideLabel': '看參考答案',
      'items': [{'q': a, 'as': [{'en': b}]} for a, b in zip(ee1, ee1w)]},
     {'h': '2. Match a line from exercise 1 with a reply (T1.11)', 'type': 'match', 'note': '課本示範：7 → a（Just the one.）', 'left': ee1, 'right': ee2, 'ans': ee2ans,
      'spkRight': True, 'spkLeft': False},
     {'type': 'script', 'title': 'T1.11 錄音稿 — How does each conversation end?', 'orig': T(11), 'lines': t111},
     {'h': 'Roleplay 4. Act out the situations (p147), then listen and compare (T1.12)', 'type': 'qa', 'hide': True, 'num': True, 'hideLabel': '看 T1.12 的說法',
-     'items': [{'q': q, 'as': [{'en': x} for x in a]} for q, a in zip(rp, rpa)]},
+     'items': [{'q': q, 'as': [{'en': x} for x in a], 'orig': C12[i]} for i, (q, a) in enumerate(zip(rp, rpa))]},
     {'type': 'script', 'title': 'T1.12 錄音稿', 'orig': T(12), 'lines': [x for a in rpa for x in a]},
 ]}
 

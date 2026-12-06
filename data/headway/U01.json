@@ -66,7 +66,7 @@
   {
    "id": "s1",
    "title": "② I didn't know that!　Tenses and auxiliary verbs",
-   "cont": "連續播放 T1.1",
+   "cont": "連續播放 T1.1（12 題）",
    "intro": "<p>One World Quiz：先自己作答，再聽 <b>T1.1</b> 對答案並記下額外資訊。注意每題粗體的助動詞＋動詞，它們決定了時態。</p>",
    "blocks": [
     {
@@ -98,6 +98,11 @@
      "qs": [
       {
        "stem": "In which country do men and women live the longest?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 6.6,
+        "e": 31.799999999999997
+       },
        "o": [
         "Japan",
         "Germany",
@@ -108,6 +113,11 @@
       },
       {
        "stem": "In which year did the world population reach 6 billion?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 31.9,
+        "e": 47.699999999999996
+       },
        "o": [
         "1989",
         "1999",
@@ -118,6 +128,11 @@
       },
       {
        "stem": "If you are standing on the equator, how many hours of daylight do you have?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 47.8,
+        "e": 73.60000000000001
+       },
        "o": [
         "12",
         "16",
@@ -128,6 +143,11 @@
       },
       {
        "stem": "Where does most of the world's oil come from?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 73.7,
+        "e": 92.9
+       },
        "o": [
         "Russia",
         "Saudi Arabia",
@@ -138,6 +158,11 @@
       },
       {
        "stem": "Which of these seven wonders of the world is still standing?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 93.0,
+        "e": 112.10000000000001
+       },
        "o": [
         "The Lighthouse of Alexandria",
         "The pyramids of Egypt",
@@ -148,6 +173,11 @@
       },
       {
        "stem": "Why didn't dinosaurs attack humans?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 112.2,
+        "e": 129.70000000000002
+       },
        "o": [
         "Because they were vegetarian.",
         "Because they became extinct before humans were on the earth.",
@@ -158,6 +188,11 @@
       },
       {
        "stem": "Where was the Titanic sailing to when it sank?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 129.8,
+        "e": 145.0
+       },
        "o": [
         "Southampton",
         "Rio de Janeiro",
@@ -168,6 +203,11 @@
       },
       {
        "stem": "How long has Elizabeth II been Queen of England?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 145.1,
+        "e": 162.20000000000002
+       },
        "o": [
         "since 1952",
         "since 1959",
@@ -178,6 +218,11 @@
       },
       {
        "stem": "How many people have won the Nobel Peace prize since it started in 1901?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 162.3,
+        "e": 181.9
+       },
        "o": [
         "26",
         "58",
@@ -188,6 +233,11 @@
       },
       {
        "stem": "How long have people been using the Internet?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 182.0,
+        "e": 206.3
+       },
        "o": [
         "since 1969",
         "since 1976",
@@ -198,6 +248,11 @@
       },
       {
        "stem": "How many languages are spoken in Switzerland?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 206.4,
+        "e": 233.8
+       },
        "o": [
         "3",
         "4",
@@ -208,6 +263,11 @@
       },
       {
        "stem": "In which country were women first given the vote?",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-01.mp3",
+        "s": 233.9,
+        "e": 257.4
+       },
        "o": [
         "Canada",
         "Liechtenstein",
@@ -352,7 +412,12 @@
         {
          "en": "He doesn't live in Madrid! He lives in Rome. In the Vatican!"
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-02.mp3",
+        "s": 4.8,
+        "e": 15.5
+       }
       },
       {
        "q": "Shakespeare didn't write poems.",
@@ -360,7 +425,12 @@
         {
          "en": "You're wrong. He wrote hundreds of poems, not just plays."
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-02.mp3",
+        "s": 15.6,
+        "e": 25.099999999999998
+       }
       },
       {
        "q": "Vegetarians eat meat.",
@@ -368,7 +438,12 @@
         {
          "en": "Of course they don't eat meat. They only eat vegetables and sometimes fish."
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-02.mp3",
+        "s": 25.2,
+        "e": 38.8
+       }
       },
       {
        "q": "The Internet doesn't provide much information.",
@@ -376,7 +451,12 @@
         {
          "en": "Rubbish! It provides lots. Sometimes I think that it provides too much!"
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-02.mp3",
+        "s": 38.9,
+        "e": 50.4
+       }
       },
       {
        "q": "The world is getting colder.",
@@ -384,7 +464,12 @@
         {
          "en": "It isn't getting colder, it's getting hotter. Haven't you heard of global warming?"
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-02.mp3",
+        "s": 50.5,
+        "e": 63.8
+       }
       },
       {
        "q": "Princess Diana was travelling by plane when she was killed.",
@@ -392,7 +477,12 @@
         {
          "en": "No, you're wrong. She wasn't travelling by plane. She was travelling by car, in Paris."
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-02.mp3",
+        "s": 63.9,
+        "e": 77.7
+       }
       },
       {
        "q": "England has never won the World Cup.",
@@ -400,7 +490,12 @@
         {
          "en": "England has won it, just once. I think it was in 1966. My dad goes on about it all the time."
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-02.mp3",
+        "s": 77.8,
+        "e": 95.0
+       }
       },
       {
        "q": "The 2008 Olympics were held in Tokyo.",
@@ -408,7 +503,12 @@
         {
          "en": "No, they weren't held in Tokyo. They were held in China, in Beijing."
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-02.mp3",
+        "s": 95.1,
+        "e": 110.9
+       }
       }
      ]
     },
@@ -506,6 +606,11 @@
      "qs": [
       {
        "stem": "My brother's just got a new job.",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-03.mp3",
+        "s": 4.3,
+        "e": 9.200000000000001
+       },
        "o": [
         "is",
         "has"
@@ -515,6 +620,11 @@
       },
       {
        "stem": "He's working in South America.",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-03.mp3",
+        "s": 9.3,
+        "e": 14.0
+       },
        "o": [
         "is",
         "has"
@@ -524,6 +634,11 @@
       },
       {
        "stem": "He's been there 3 months.",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-03.mp3",
+        "s": 14.1,
+        "e": 18.599999999999998
+       },
        "o": [
         "is",
         "has"
@@ -533,6 +648,11 @@
       },
       {
        "stem": "He's having a great time.",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-03.mp3",
+        "s": 18.7,
+        "e": 23.299999999999997
+       },
        "o": [
         "is",
         "has"
@@ -542,6 +662,11 @@
       },
       {
        "stem": "He's never worked overseas before.",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-03.mp3",
+        "s": 23.4,
+        "e": 28.5
+       },
        "o": [
         "is",
         "has"
@@ -551,6 +676,11 @@
       },
       {
        "stem": "His company's called Intext Worldwide.",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-03.mp3",
+        "s": 28.6,
+        "e": 35.8
+       },
        "o": [
         "is",
         "has"
@@ -893,7 +1023,34 @@
       0,
       2
      ],
-     "spkRight": true
+     "spkRight": true,
+     "orig": [
+      {
+       "f": "orig/hw4e_int_sbu01-06.mp3",
+       "s": 2.0,
+       "e": 13.700000000000001
+      },
+      {
+       "f": "orig/hw4e_int_sbu01-06.mp3",
+       "s": 13.8,
+       "e": 19.799999999999997
+      },
+      {
+       "f": "orig/hw4e_int_sbu01-06.mp3",
+       "s": 19.9,
+       "e": 27.7
+      },
+      {
+       "f": "orig/hw4e_int_sbu01-06.mp3",
+       "s": 27.8,
+       "e": 35.699999999999996
+      },
+      {
+       "f": "orig/hw4e_int_sbu01-06.mp3",
+       "s": 35.8,
+       "e": 43.7
+      }
+     ]
     },
     {
      "type": "script",
@@ -1379,7 +1536,6 @@
   {
    "id": "s5",
    "title": "⑥ Listening and speaking　A world in one family",
-   "cont": "連續播放 T1.7–T1.8",
    "blocks": [
     {
      "type": "text",
@@ -1485,11 +1641,7 @@
     {
      "type": "script",
      "title": "T1.7 錄音稿　An interview with Xabier",
-     "orig": {
-      "f": "orig/hw4e_int_sbu01-07.mp3",
-      "s": 0,
-      "e": 999
-     },
+     "orig": null,
      "lines": [
       "I: So, Xabier — how old are you?",
       "X: I'm 21.",
@@ -1520,11 +1672,7 @@
     {
      "type": "script",
      "title": "T1.8 錄音稿　An interview with Ana",
-     "orig": {
-      "f": "orig/hw4e_int_sbu01-08.mp3",
-      "s": 0,
-      "e": 999
-     },
+     "orig": null,
      "lines": [
       "I: Ana, you're Spanish, aren't you?",
       "A: Yes, I am. I'm from Bilbao, in the Basque country.",
@@ -1659,6 +1807,11 @@
      "qs": [
       {
        "stem": "/əʊ/ or /ʌ/",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-09.mp3",
+        "s": 3.0,
+        "e": 15.700000000000001
+       },
        "o": [
         "rose",
         "goes",
@@ -1670,6 +1823,11 @@
       },
       {
        "stem": "/iː/ or /eɪ/",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-09.mp3",
+        "s": 15.8,
+        "e": 23.9
+       },
        "o": [
         "meat",
         "beat",
@@ -1681,6 +1839,11 @@
       },
       {
        "stem": "/eɪ/ or /e/",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-09.mp3",
+        "s": 24.0,
+        "e": 37.4
+       },
        "o": [
         "paid",
         "made",
@@ -1692,6 +1855,11 @@
       },
       {
        "stem": "/ʌ/ or /əʊ/",
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-09.mp3",
+        "s": 37.5,
+        "e": 49.7
+       },
        "o": [
         "done",
         "phone",
@@ -1865,7 +2033,7 @@
   {
    "id": "s7",
    "title": "⑧ Everyday English　Everyday situations",
-   "cont": "連續播放 T1.11–T1.12",
+   "cont": "連續播放 T1.12 角色扮演",
    "blocks": [
     {
      "h": "1. Where could you hear these lines? Who is talking to who?",
@@ -2002,11 +2170,7 @@
     {
      "type": "script",
      "title": "T1.11 錄音稿 — How does each conversation end?",
-     "orig": {
-      "f": "orig/hw4e_int_sbu01-11.mp3",
-      "s": 0,
-      "e": 999
-     },
+     "orig": null,
      "lines": [
       "A: I need to make an appointment. It's quite urgent. I've lost a filling.",
       "B: We have a cancellation this afternoon. 2.45 if that's OK?",
@@ -2059,7 +2223,12 @@
         {
          "en": "B: Hello, Peter. Nice to meet you. I hope you're having a good time."
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-12.mp3",
+        "s": 3.9,
+        "e": 20.5
+       }
       },
       {
        "q": "You are in a coffee bar. You asked for a latte and a muffin but the waiter has brought you an espresso and a piece of chocolate cake.",
@@ -2070,7 +2239,12 @@
         {
          "en": "B: Oh sorry. My mistake. This is for the next table."
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-12.mp3",
+        "s": 20.6,
+        "e": 34.4
+       }
       },
       {
        "q": "You are in a hotel. You ring reception because the television in your room isn't working.",
@@ -2081,7 +2255,12 @@
         {
          "en": "B: Of course, sir. I'll send someone immediately."
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-12.mp3",
+        "s": 34.5,
+        "e": 48.4
+       }
       },
       {
        "q": "You are at the airport and you can't find the check-in desk for your flight to Prague. Ask at the information desk.",
@@ -2092,7 +2271,12 @@
         {
          "en": "B: Oh dear. You're at the wrong terminal. Flights to Prague go from Terminal 5. You can get a bus to the terminal over there."
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-12.mp3",
+        "s": 48.5,
+        "e": 68.9
+       }
       },
       {
        "q": "You are cooking for some friends. They're all having a drink and chatting. You want them to come to the table and help themselves to the food.",
@@ -2103,7 +2287,12 @@
         {
          "en": "B+C+D: Mmmm. It smells good. Can we sit where we like?"
         }
-       ]
+       ],
+       "orig": {
+        "f": "orig/hw4e_int_sbu01-12.mp3",
+        "s": 69.0,
+        "e": 85.0
+       }
       }
      ]
     },
