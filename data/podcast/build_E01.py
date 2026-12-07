@@ -236,32 +236,6 @@ p3 = {
 }
 
 
-def build_part(n, p):
-    t0, t1 = p['range']
-    after = t0
-    lsec = {'id': 'p%dl' % n, 'title': ['①', '③', '⑤'][n - 1] + ' ' + p['title'].split('　')[0] + ' 聽力　' + p['title'].split('　')[1],
-            'intro': '<p>%s–%s（約 %d 分鐘）。建議順序：先看預習單字 → 不看字幕聽一次 → 做理解題 → 再聽一次做聽寫 → 最後對照逐字稿。</p>' % (mmss(t0), mmss(t1), round((t1 - t0) / 60)),
-            'blocks': [
-                {'h': '預習單字', 'type': 'text', 'html': '<p class="small">' + '　｜　'.join(p['preview']) + '</p>'},
-                {'h': '🎧 播放這一段', 'type': 'script', 'open': True, 'title': '原版音檔 %s–%s' % (mmss(t0), mmss(t1)), 'orig': {'f': AUD, 's': t0, 'e': t1}, 'lines': []},
-                {'h': '理解題', 'type': 'mc', 'qs': mc(p['mc'])},
-                {'h': '聽寫填空　每句旁邊的 🎧 只播那一句', 'type': 'gap', 'items': gap(p['gap'], after)},
-                {'h': '逐字稿（逐句播放）', 'fold': '展開逐字稿 — 每句都可以單獨播放', 'type': 'list', 'noTts': True, 'items': sentences(t0, t1)},
-            ]}
-    ssec = {'id': 'p%ds' % n, 'title': ['②', '④', '⑥'][n - 1] + ' ' + p['title'].split('　')[0] + ' 口說',
-            'cont': '連續播放跟讀句',
-            'blocks': [
-                {'h': '跟讀（Shadowing）　先聽 🎧 原聲，再按 🔊 慢速比對，最後自己跟著說', 'type': 'list', 'items': shadow(p['shadow'], after)},
-                {'h': '實用說法', 'type': 'text', 'html': '<p class="small">' + '　｜　'.join('<b>%s</b> %s' % (a, b) for a, b, c in p['phr']) + '</p>'},
-                {'type': 'list', 'items': [{'en': c, 'hl': a.split(' (')[0].replace('sb ', '').replace('sth', '').strip(), 'zh': b} for a, b, c in p['phr']]},
-                {'h': '重述（Retell）　先自己說一次（可以錄音），再看範例', 'type': 'qa', 'hide': True, 'hideLabel': '看範例',
-                 'items': [{'q': p['retell'][0], 'as': [{'en': x} for x in p['retell'][1]]}]},
-                {'h': '討論題　用 2–3 句回答', 'type': 'qa', 'hide': True, 'num': True, 'hideLabel': '看示範回答', 'note': '示範回答是我寫的，只是其中一種說法。',
-                 'items': [{'q': q, 'as': [{'en': a}]} for q, a in p['disc']]},
-            ]}
-    return [lsec, ssec]
-
-
 VOC = [('intensify', 'v.', '加劇、增強', 'It is only expected to intensify.'), ('haze', 'n.', '霧霾', 'Covering the region in a toxic haze.'),
        ('mudslide', 'n.', '土石流', 'Dozens of people have been killed in the flooding and mudslides.'),
        ('harbinger', 'n.', '預兆', 'It could be a harbinger of things to come.'), ('superlative', 'n.', '最高級的形容詞（極致的讚美／形容）', 'We are running out of superlatives.'),
@@ -287,6 +261,139 @@ VOC = [('intensify', 'v.', '加劇、增強', 'It is only expected to intensify.
        ('fossil fuel', 'n.', '化石燃料', 'try to promote fossil fuels'), ('precipitation', 'n.', '降水（雨、雪）', 'to create extreme precipitation'),
        ('potent', 'adj.', '強大的、有力的', 'one of the most potent forces on the planet'), ('peak', 'v.', '達到高峰', 'This El Nino is expected to peak in December or January.')]
 
+
+HARD = {
+ 1: [("It's confirmed this is the hottest El Nino on record and it is only expected to intensify.",
+      '<b>on record</b> 有紀錄以來；<b>be expected to</b> 預計會；<b>only</b> 在這裡不是「只有」，而是強調「只會更加…」。'),
+     ("Today, my colleague, Climate Team Reporter David Gelles, takes us on a tour of its impacts and explains why it could be a harbinger of things to come.",
+      '主詞 David Gelles 後接兩個動詞 takes … and explains；<b>take sb on a tour of</b> 帶某人巡禮；<b>a harbinger of things to come</b> 未來情況的預兆（正式用字）。'),
+     ("Previously on The Daily, we told our listeners in an episode back in August that a history-making, super duper, really strong El Nino was coming.",
+      '<b>Previously on …</b> 是影集「前情提要」的說法，主持人故意用預告片口吻；<b>super duper</b> 口語「超級」；<b>was coming</b> 用過去進行式表示「當時說即將到來」。'),
+     ("And all the major forecasting groups said this is likely to be the strongest El Nino that has played out and then some.",
+      '<b>be likely to</b> 很可能；<b>play out</b> 發生、上演；<b>and then some</b> 放句尾，表示「甚至還不止」。'),
+     ("And what's always a little bit confounding about El Ninos is, in some places, it will produce catastrophic levels of rain, water, flooding.",
+      '<b>What … is</b>：名詞子句當主詞的強調句型（What\'s confounding is …＝令人困惑的是…）；<b>confounding</b> 令人困惑的；後面一句 <b>deprive A of B</b> 奪走 A 的 B。'),
+     ("It's important here to think of El Nino as sort of an amplifying factor on top of other natural systems that are also occurring.",
+      '<b>think of A as B</b> 把 A 看作 B；<b>sort of</b> 緩和語氣「有點像」；<b>on top of</b> 在…之外再加上；that 子句修飾 natural systems。'),
+     ("Just a week ago, Los Angeles and the Southern California area was hit with this atmospheric river.",
+      '<b>be hit with</b> 遭受；<b>atmospheric river</b> 大氣河：一條狹長、帶大量水氣的氣流，常帶來暴雨。')],
+ 2: [("This is not the anchovy you put on your Caesar salad, Michael.",
+      'anchovy 後面省略了關係代名詞 that；幽默地區分「沙拉上的鯷魚」和秘魯的 anchoveta。'),
+     ("This is the Peruvian anchoveta, and in a normal year, this is the single largest global commercial fishery by weight.",
+      '<b>the single largest</b> 用 single 強調「唯一最大的」；<b>by weight</b> 以重量計算；<b>fishery</b> 漁場、漁業。'),
+     ("They couldn't even make 25% of their quota.",
+      '<b>make the quota</b> 達到配額（make 在這裡＝達成）；<b>even</b> 強調「連…都不到」。'),
+     ("So it's basically decimated what seems like a pillar of the Peruvian economy.",
+      "<b>it's decimated</b> ＝ it has decimated（現在完成式縮寫，不是被動）；<b>what seems like</b> 名詞子句當受詞「看起來像…的東西」；<b>a pillar of</b> 支柱。"),
+     ("I mean, I'm reluctant to keep asking you to go on this very very grim tour, but I think we have an obligation to keep going.",
+      '<b>be reluctant to</b> 不太情願；<b>keep + V-ing</b> 一直；<b>have an obligation to</b> 有義務；<b>grim</b> 令人沮喪的。'),
+     ("Now, is that a good thing? Is that a bad thing? Not for me to say.",
+      '<b>Not for me to say</b> ＝ It is not for me to say，省略主詞動詞的口語短答：「不是我能評斷的」。'),
+     ("I mean, so overall, the portrait you are creating here is of an El Nino that was forecast to be extraordinarily destructive and has very much been a kind of wrecking ball.",
+      '<b>the portrait … is of</b> 你描繪的畫面是關於…；<b>was forecast to be</b> 被預測會（forecast 過去分詞不變）；<b>wrecking ball</b> 拆房子的大鐵球，比喻破壞力；後面的 <b>a sprinkling of</b> 少量的。')],
+ 3: [("Well, we're speaking on Friday, and it is now the fourteenth day in a row that average global temperatures are more than two degrees Celsius above pre-industrial levels.",
+      '<b>in a row</b> 連續；<b>above pre-industrial levels</b> 比工業化前的水準高；the fourteenth day … that … 是「第 14 天…」的句型。'),
+     ("And I know that's a mouthful, but just to unpack it, it means that these past two weeks have been literally the warmest stretch of period in the last several thousand years on this planet.",
+      "<b>that's a mouthful</b> 這句話很拗口；<b>unpack</b> 拆開來解釋；<b>stretch</b> 一段（時間）；<b>literally</b> 名副其實地。"),
+     ("Aren't the last fourteen days definitionally an aberration from the norm, and therefore not something we should think of as representing a climate catastrophe of heat?",
+      '<b>Aren\'t …?</b> 否定問句，表示質疑「難道不是…嗎」；<b>definitionally</b> 照定義來說；<b>an aberration from the norm</b> 偏離常態的異常；<b>think of A as B</b>。'),
+     ("Even before El Nino kicked in, 2026 was on track to be one of the warmest years in history.",
+      '<b>kick in</b> 開始生效、開始發揮作用；<b>be on track to</b> 照這樣下去會…'),
+     ("So even if the science isn't settled, businesses around the world are acting like it is.",
+      '<b>settled</b> 有定論的；句尾 <b>like it is</b> ＝ like it is settled，省略重複的字。'),
+     ("Well, on that extremely unhappy note, I just want to end by acknowledging that this El Nino is not over.",
+      '<b>on that … note</b> 以這個（…的）話題為結尾；<b>end by + V-ing</b> 以…作結；<b>acknowledge</b> 承認。'),
+     ("And so even our best laid plans, I think, are not going to entirely prepare us for what comes next.",
+      '<b>best laid plans</b> 出自諺語 the best-laid plans of mice and men often go awry（計畫再周全也常出錯）；<b>what comes next</b> 接下來發生的事。')]}
+
+import difflib, html as H_
+GLOSS = {w: (p_ + ' ' + z) for w, p_, z, e in VOC}
+for part in (p1, p2, p3):
+    for a, b, c in part['phr']: GLOSS.setdefault(a, b)
+GLOSS.update({'super duper': '口語：超級', 'calamitousness': 'n. 災難性（calamitous adj.）', 'superlatives': '最高級的形容；running out of superlatives 好話／形容詞都用完了',
+              'king tides': '大潮（一年中最高的潮汐）', 'Kelvin wave': '凱爾文波：海洋中緩慢移動、讓海平面上升的長波', 'whale sharks': '鯨鯊（熱帶的大型魚）',
+              'super bloom': '超級花海：沙漠下雨後大量野花同時開', 'earnings calls': '財報電話會議', 'wrecking ball': '拆屋用的大鐵球，比喻破壞力',
+              'anchoveta': '秘魯鯷魚', 'spot on': '完全正確', 'and then some': '甚至還更多', 'blew me away': '讓我非常震驚', 'kicked in': '開始發揮作用',
+              'on balance': '整體權衡下來', 'mouthful': "that's a mouthful 這話很拗口", 'unpack': '拆解說明', 'havoc': 'wreak havoc 造成嚴重破壞',
+              'pummeled': '被猛烈打擊', 'upside down': '顛倒', 'fire hose': '消防水管（比喻大量的水）', 'on record': '有紀錄以來', 'in a row': '連續',
+              'off course': '偏離路線', 'trade winds': '信風（赤道附近固定方向的風）', 'jet streams': '噴流（高空強風帶）', 'retail': '零售業',
+              'Paris Climate Agreement': '巴黎氣候協定（2015）', 'firing squad': '行刑隊', 'pass the baton': '交棒'})
+KEYS = sorted([k for k in GLOSS if len(k) > 3], key=len, reverse=True)
+
+
+def mark_terms(t, used):
+    for k in KEYS:
+        if k.lower() in used: continue
+        base = k.replace('sb ', '').replace(' sth', '').replace('(an idea)', '').replace("one's ", '').replace(' (on)', '').replace(' (and on)', '').replace(' (from the norm)', '').strip()
+        pat = re.escape(base) if ' ' in base else re.escape(base) + r'\w*'
+        m = re.search(r'(?<![\w>"=])(' + pat + r')(?![^<]*>)', t, re.I)
+        if m:
+            used.add(k.lower())
+            tip = '<b>' + H_.escape(k) + '</b>　' + H_.escape(GLOSS[k])
+            t = t[:m.start()] + '<span class="tp" data-tip="' + tip.replace('"', '&quot;') + '">' + m.group(1) + '</span>' + t[m.end():]
+    return t
+
+
+def paras(t0, t1, n):
+    sents, cur, cs = [], [], None
+    for s_, e_, w in WORDS:
+        if s_ < t0 or s_ >= t1: continue
+        if cs is None: cs = s_
+        cur.append(w)
+        if re.search(r'[.?!]["”]?$', w):
+            sents.append([' '.join(cur), cs, e_]); cur, cs = [], None
+    if cur: sents.append([' '.join(cur), cs, t1])
+    hard = {i: None for i in range(len(HARD[n]))}
+    spans = [find(q, t0) for q, ex in HARD[n]]
+    out, para, used, last = [], [], set(), None
+    for txt, a, b in sents:
+        txt = txt.replace('Bavaro', 'Barbaro').replace('Gillis', 'Gelles')
+        if para and (a - last > 1.0 or len(para) >= 5):
+            out.append(para); para = []
+        e = H_.escape(txt, quote=False)
+        e = mark_terms(e, used)
+        for i, (q, ex) in enumerate(HARD[n]):
+            hs_, he_ = spans[i]
+            ov = min(b, he_) - max(a, hs_)
+            if ov > 0.4 * min(b - a, he_ - hs_):
+                hard[i] = 1
+                tip = ('<b>句型解析</b>　' + ex).replace('"', '&quot;')
+                e = '<span class="hs" data-tip="' + tip + '">' + e + '</span>'
+                if b >= he_ - 0.6:
+                    e += '<button class="ob" type="button" data-o=\'' + json.dumps({'f': AUD, 's': hs_, 'e': he_}) + '\' title="原版音檔">🎧</button>'
+        para.append(e); last = b
+    if para: out.append(para)
+    miss = [HARD[n][i][0][:40] for i, v in hard.items() if v is None]
+    if miss: print('HARD NOT FOUND', n, miss, file=sys.stderr)
+    return ''.join('<p>' + ' '.join(p_) + '</p>' for p_ in out)
+
+
+def build_part(n, p):
+    t0, t1 = p['range']
+    after = t0
+    lsec = {'id': 'p%dl' % n, 'title': ['①', '③', '⑤'][n - 1] + ' ' + p['title'].split('　')[0] + ' 聽力　' + p['title'].split('　')[1],
+            'intro': '<p>%s–%s（約 %d 分鐘）。建議順序：先看預習單字 → 不看字幕聽一次 → 做理解題 → 再聽一次做聽寫 → 最後對照逐字稿。</p>' % (mmss(t0), mmss(t1), round((t1 - t0) / 60)),
+            'blocks': [
+                {'h': '預習單字', 'type': 'text', 'html': '<p class="small">' + '　｜　'.join(p['preview']) + '</p>'},
+                {'h': '🎧 播放這一段', 'type': 'script', 'open': True, 'title': '原版音檔 %s–%s' % (mmss(t0), mmss(t1)), 'orig': {'f': AUD, 's': t0, 'e': t1}, 'lines': []},
+                {'h': '理解題', 'type': 'mc', 'qs': mc(p['mc'])},
+                {'h': '聽寫填空　每句旁邊的 🎧 只播那一句', 'type': 'gap', 'items': gap(p['gap'], after)},
+                {'h': '逐字稿', 'fold': '展開逐字稿', 'type': 'text', 'html': '<p class="small" style="margin-top:0">點 <span class="tp">黃色的字</span> 看單字／片語解釋，點 <span class="hs">畫底線的句子</span> 看句型解析，旁邊的 🎧 播那一句原聲。</p><div class="passage">' + paras(t0, t1, n) + '</div>'},
+            ]}
+    ssec = {'id': 'p%ds' % n, 'title': ['②', '④', '⑥'][n - 1] + ' ' + p['title'].split('　')[0] + ' 口說',
+            'cont': '連續播放跟讀句',
+            'blocks': [
+                {'h': '跟讀（Shadowing）　先聽 🎧 原聲，再按 🔊 慢速比對，最後自己跟著說', 'type': 'list', 'items': shadow(p['shadow'], after)},
+                {'h': '實用說法', 'type': 'text', 'html': '<p class="small">' + '　｜　'.join('<b>%s</b> %s' % (a, b) for a, b, c in p['phr']) + '</p>'},
+                {'type': 'list', 'items': [{'en': c, 'hl': a.split(' (')[0].replace('sb ', '').replace('sth', '').strip(), 'zh': b} for a, b, c in p['phr']]},
+                {'h': '重述（Retell）　先自己說一次（可以錄音），再看範例', 'type': 'qa', 'hide': True, 'hideLabel': '看範例',
+                 'items': [{'q': p['retell'][0], 'as': [{'en': x} for x in p['retell'][1]]}]},
+                {'h': '討論題　用 2–3 句回答', 'type': 'qa', 'hide': True, 'num': True, 'hideLabel': '看示範回答', 'note': '示範回答是我寫的，只是其中一種說法。',
+                 'items': [{'q': q, 'as': [{'en': a}]} for q, a in p['disc']]},
+            ]}
+    return [lsec, ssec]
+
+
 secs = []
 for i, p in enumerate([p1, p2, p3]):
     secs += build_part(i + 1, p)
@@ -296,4 +403,4 @@ E = {'id': 'E01', 'store': 'eng:podcast:E01', 'label': 'The Daily', 'week': 1, '
      'sections': secs, 'vocabTitle': '⑦ 單字', 'vocab': [{'group': '本集單字（%d 個）' % len(VOC), 'words': [{'w': w, 'pos': p, 'zh': z, 'ex': e, 'exzh': ''} for w, p, z, e in VOC]}],
      'quizzes': []}
 json.dump(E, open('/home/claude/pod/E01.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
-print('ok', [len(s['blocks']) for s in secs], sum(len(sentences(*p['range'])) for p in [p1, p2, p3]), 'sentences')
+print('ok', [len(s['blocks']) for s in secs])
