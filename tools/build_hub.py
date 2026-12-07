@@ -18,7 +18,7 @@ hub = {
     'speaking': load(os.path.join(repo, 'data/speaking.json')),
     'toeic': load(os.path.join(repo, 'data/toeic.json')),
     'headway': load(os.path.join(repo, 'data/headway.json')) if os.path.exists(os.path.join(repo, 'data/headway.json')) else [],
-    'podcast': [],
+    'podcast': load(os.path.join(repo, 'data/podcast.json')) if os.path.exists(os.path.join(repo, 'data/podcast.json')) else [],
     'cards': [],
 }
 for f in sorted(glob.glob(os.path.join(repo, 'data/cards/*.json'))):

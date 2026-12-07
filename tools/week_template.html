@@ -98,6 +98,7 @@ h3.group{font-size:16px;color:var(--mute);margin:20px 0 8px}
 .mi.r .msel{border-color:var(--ok);background:var(--ok-soft)} .mi.w .msel{border-color:var(--bad);background:var(--bad-soft)}
 .mexp{display:none;margin:3px 0 0 22px;font-size:14px;color:var(--mute)} .mi.w .mexp,.mi.r .mexp{display:block}
 .qa.hid .ans{display:none} .qa .showa{margin:4px 0 0 18px;height:26px;font-size:13px}
+details.fold>.box,details.fold>.qa{margin-top:8px}
 details.script{margin-top:8px;background:#faf9f5;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
 details.script summary{cursor:pointer;color:var(--acc);font-size:14px}
 details.script .line{font-family:Georgia,serif;font-size:15.5px;margin:4px 0}
@@ -223,10 +224,11 @@ function renderBlocks(s){
   (s.blocks||[]).forEach(function(b,bi){
     var store=s.id+'-'+bi;
     if(b.h) h+='<h3 class="group">'+b.h+'</h3>';
+    var h0=h.length;
     if(b.type==='text') h+='<div class="box">'+b.html+'</div>';
     else if(b.type==='img') h+='<div class="pimg"><img src="'+b.src+'" alt="">'+(b.caption?'<div class="small">'+b.caption+'</div>':'')+'</div>';
     else if(b.type==='table') h+='<div class="tblw"><table class="pat">'+(b.head?'<tr>'+b.head.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr>':'')+b.rows.map(function(r){return '<tr>'+r.map(function(c,ci){return '<td'+(ci===0?' style="white-space:nowrap"':'')+'>'+c+'</td>'}).join('')+'</tr>'}).join('')+'</table></div>';
-    else if(b.type==='list') h+='<div class="box keylist">'+b.items.map(function(k){var e=esc(k.en); if(k.hl) e=e.replace(k.hl,'<span class="hl">'+k.hl+'</span>'); return '<div><span class="en">'+e+'</span>'+spk(k.en)+(k.orig?ob(k.orig):'')+(k.zh?' <span class="zh">'+k.zh+'</span>':'')+'</div>'}).join('')+'</div>';
+    else if(b.type==='list') h+='<div class="box keylist">'+b.items.map(function(k){var e=esc(k.en); if(k.hl) e=e.replace(k.hl,'<span class="hl">'+k.hl+'</span>'); return '<div'+(b.noTts&&k.orig?' class="tl"':'')+'><span class="en">'+e+'</span>'+(b.noTts?'':spk(k.en))+(k.orig?ob(k.orig):'')+(k.zh?' <span class="zh">'+k.zh+'</span>':'')+'</div>'}).join('')+'</div>';
     else if(b.type==='qa') h+='<div class="box">'+(b.note?'<p class="small" style="margin-top:0">'+b.note+'</p>':'')+b.items.map(function(it,ii){return '<div class="qa'+(b.hide?' hid':'')+'">'+'<div class="qq"'+(it.orig?' data-cont=\''+JSON.stringify(it.orig)+'\'':'')+'>'+(b.num?'<span class="num">'+(ii+1)+'.</span> ':'')+'<span class="en">'+esc(it.q)+'</span>'+spk(it.q)+(it.orig?ob(it.orig):'')+(it.qzh?' <span class="zh">'+it.qzh+'</span>':'')+'</div>'+(b.hide?'<button class="btn showa" type="button">'+(b.hideLabel||'看參考答案')+'</button>':'')+'<div class="ans">'+(it.as||[]).map(function(a){return '<div><span class="en">'+esc(a.en||a)+'</span>'+spk(a.en||a)+(a.zh?' <span class="zh">'+a.zh+'</span>':'')+'</div>'}).join('')+'</div>'+(it.note?'<div class="small" style="margin-top:4px">💡 '+it.note+'</div>':'')+'</div>'}).join('')+'</div>';
     else if(b.type==='cards') h+='<div class="vgrid">'+b.items.map(vcard).join('')+'</div>';
     else if(b.type==='mc'){
@@ -273,6 +275,7 @@ function renderBlocks(s){
         h+=blockScore(ss)+'</div>';
       });
     }
+    if(b.fold) h=h.slice(0,h0)+'<details class="script fold"><summary>'+b.fold+'</summary>'+h.slice(h0)+'</details>';
   });
   return h;
 }

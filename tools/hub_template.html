@@ -58,7 +58,8 @@ a.go:hover{background:var(--soft)}
 .wk b{display:block;font-size:14px;color:var(--ink)}
 .wk.ready{background:#fff;border-color:var(--to);color:var(--ink)}
 .wk.ready:hover{background:var(--to-soft)}
-.hw .wk.ready{border-color:#7a4fa0}.hw .wk.ready:hover{background:#f1ebf7}.hw .bar div{background:#7a4fa0}.tag.hw{background:#f1ebf7;color:#7a4fa0}
+.hw .wk.ready{border-color:#7a4fa0}.hw .wk.ready:hover{background:#f1ebf7}.hw .bar div{background:#7a4fa0}.pc .wk.ready{border-color:var(--pc)}.pc .bar div{background:var(--pc)}
+.tag.hw{background:#f1ebf7;color:#7a4fa0}
 .wk .bar{height:5px;background:#eee;border-radius:3px;margin-top:6px;overflow:hidden}
 .wk .bar div{height:100%;background:var(--to)}
 .pcbox{font-size:15px;color:var(--mute)}
@@ -131,13 +132,8 @@ a.go:hover{background:var(--soft)}
   </section>
   <section class="mod" style="--c:var(--pc);--soft:var(--pc-soft)">
     <h2>🎧 Podcast</h2>
-    <div class="pcbox">還沒開始規劃。可能的方向：
-      <ul>
-        <li>每週選一集：逐字稿 → 生詞自動加入複習卡</li>
-        <li>挑 1–2 分鐘片段做跟讀（shadowing），錄自己的版本對照</li>
-        <li>聽完用口說課的方式，練習用英文講摘要和心得</li>
-      </ul>
-    </div>
+    <div class="sub" id="pcSub"></div>
+    <div class="weeks pc" id="podcast"></div>
   </section>
 </div>
 </div>
@@ -261,6 +257,16 @@ function renderHeadway(){
   document.getElementById('hwSub').textContent='New Headway Intermediate 4th edition．共 12 單元，已建立 '+ready+' 單元、完成 '+fin+' 單元';
 }
 
+// ---------- Podcast ----------
+function renderPodcast(){
+  var E=H.podcast||[];
+  document.getElementById('podcast').innerHTML=E.map(function(e){
+    var n=0; e.secs.forEach(function(s){if(ls('podcast:'+e.id+':sec:'+s))n++});
+    return '<a class="wk ready" href="'+encodeURI(e.page)+'"><b>'+esc(e.show)+'</b>'+esc(e.title)+'<div class="bar"><div style="width:'+(n/e.secs.length*100)+'%"></div></div><div style="font-size:12px;margin-top:2px">'+esc(e.len||'')+'．'+n+'/'+e.secs.length+' 節完成</div></a>';
+  }).join('')||'<div class="small">還沒有集數</div>';
+  document.getElementById('pcSub').textContent='每集切三段，各有聽力和口說練習．共 '+E.length+' 集';
+}
+
 // ---------- Speaking ----------
 function renderSpeaking(){
   var L=H.speaking.slice().sort(function(a,b){return b.date<a.date?-1:1});
@@ -298,7 +304,7 @@ function addTask(){var i=document.getElementById('newtask'), v=i.value.trim(); i
 document.getElementById('addtask').onclick=addTask;
 document.getElementById('newtask').addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.isComposing)addTask()});
 
-renderStats(); renderStreak(); renderSpeaking(); renderToeic(); renderHeadway(); renderTasks();
+renderStats(); renderStreak(); renderSpeaking(); renderToeic(); renderHeadway(); renderPodcast(); renderTasks();
 window.addEventListener('pageshow',function(){renderToeic(); renderTasks()});
 </script>
 </body>

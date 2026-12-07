@@ -1,0 +1,3278 @@
+{
+ "id": "E01",
+ "store": "eng:podcast:E01",
+ "label": "The Daily",
+ "week": 1,
+ "prefix": "Podcast",
+ "tag": "Podcast．The Daily（NYT）",
+ "file": "E01 El Nino.html",
+ "title": "El Niño Is Here, and It’s Brutal",
+ "course": "The Daily — The New York Times（Michael Barbaro with David Gelles）",
+ "pages": "Episode, Dec 7, 2026 · 29 min · 3 parts",
+ "sections": [
+  {
+   "id": "p1l",
+   "title": "① Part 1 聽力　The tour begins: Indonesia → California",
+   "intro": "<p>0:00–7:47（約 8 分鐘）。建議順序：先看預習單字 → 不看字幕聽一次 → 做理解題 → 再聽一次做聽寫 → 最後對照逐字稿。</p>",
+   "blocks": [
+    {
+     "h": "預習單字",
+     "type": "text",
+     "html": "<p class=\"small\">harbinger 預兆　｜　upwelling 湧升　｜　scramble 打亂　｜　pummel 猛烈打擊　｜　king tide 大潮　｜　thermal expansion 熱膨脹　｜　atmospheric river 大氣河</p>"
+    },
+    {
+     "h": "🎧 播放這一段",
+     "type": "script",
+     "open": true,
+     "title": "原版音檔 0:00–7:47",
+     "orig": {
+      "f": "orig/ep.mp3",
+      "s": 0,
+      "e": 467.5
+     },
+     "lines": []
+    },
+    {
+     "h": "理解題",
+     "type": "mc",
+     "qs": [
+      {
+       "stem": "How does Michael describe this El Niño in the introduction?",
+       "o": [
+        "The weakest one in decades",
+        "The hottest one on record, and still getting stronger",
+        "A normal El Niño that the media has exaggerated",
+        "One that only affects the Pacific Ocean"
+       ],
+       "a": 1,
+       "e": "開場新聞片段：<span class=\"en\">This is the hottest El Nino on record, and it is only expected to intensify.</span>"
+      },
+      {
+       "stem": "Why does David want to start the tour in Indonesia?",
+       "o": [
+        "It is where he was reporting last month.",
+        "It had the worst floods.",
+        "It is where El Niño's heat starts to come from.",
+        "It is the only country with fires."
+       ],
+       "a": 2,
+       "e": "<span class=\"en\">We should start in Indonesia, because that's right where this heat starts to come from.</span> El Niño 的熱從西太平洋開始釋放。"
+      },
+      {
+       "stem": "What happened in Indonesia?",
+       "o": [
+        "A typhoon destroyed the coast.",
+        "Drought dried out the vegetation, fires started, and smoke covered Southeast Asia.",
+        "Heavy rain caused mudslides.",
+        "The sea level dropped suddenly."
+       ],
+       "a": 1,
+       "e": "乾旱 → 植被乾掉 → 幾個火花引發大火 → 數百萬人暴露在有毒煙霧中。"
+      },
+      {
+       "stem": "According to David, how does El Niño \"scramble\" weather systems?",
+       "o": [
+        "It stops all wind over the Pacific.",
+        "Trade winds that usually blow east to west start blowing west to east, and jet streams go off course.",
+        "It makes every place drier.",
+        "It only changes ocean temperatures, not the wind."
+       ],
+       "a": 1,
+       "e": "信風方向反轉、噴流偏離，水氣跑到別的地方 → 有些地方淹水、有些地方乾旱。"
+      },
+      {
+       "stem": "Why are the tides and waves in California so high?",
+       "o": [
+        "Because of an earthquake under the ocean",
+        "Because several things are happening at once: king tides, a Kelvin wave, and warmer water that takes up more space",
+        "Because of melting glaciers only",
+        "Because of strong winds from Mexico"
+       ],
+       "a": 1,
+       "e": "El Niño 是「放大因素」：大潮（king tide）＋凱爾文波（Kelvin wave）＋水溫上升造成熱膨脹（thermal expansion）。"
+      },
+      {
+       "stem": "What surprising thing did David learn about the water off Malibu?",
+       "o": [
+        "It is full of plastic.",
+        "It is colder than ever.",
+        "It is so warm that whale sharks are swimming there.",
+        "Fishermen have stopped going out."
+       ],
+       "a": 2,
+       "e": "<span class=\"en\">The water is so warm that there are whale sharks swimming around.</span> 鯨鯊通常在赤道附近。"
+      },
+      {
+       "stem": "What does David say about the rain in Los Angeles?",
+       "o": [
+        "It was less than normal.",
+        "In some areas almost a year's worth of rain fell in less than 24 hours.",
+        "It caused no real damage.",
+        "It was not related to El Niño."
+       ],
+       "a": 1,
+       "e": "Michael 說「一個月的雨量」，David 補充：有些地方幾乎是<b>一年</b>的雨量在不到 24 小時內落下（atmospheric river 大氣河）。"
+      }
+     ]
+    },
+    {
+     "h": "聽寫填空　每句旁邊的 🎧 只播那一句",
+     "type": "gap",
+     "items": [
+      {
+       "t": "It's turning the world's weather [upside down] in extraordinarily [disruptive] and destructive ways.",
+       "e": "upside down 顛倒；disruptive 造成混亂的",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 42.89,
+        "e": 49.66
+       }
+      },
+      {
+       "t": "Takes us on a tour of its impacts, and explains why it could be a [harbinger] of things to come.",
+       "e": "a harbinger of things to come 未來情況的預兆",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 62.55,
+        "e": 70.2
+       }
+      },
+      {
+       "t": "Forecasters have known for a year or so that an El Nino was [coming].",
+       "e": "for a year or so 大約一年",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 122.15,
+        "e": 127.3
+       }
+      },
+      {
+       "t": "For those who may have been watching the weather just in the last couple weeks, California has been absolutely [pummeled] with record storms.",
+       "e": "be pummeled with 被…猛烈打擊",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 264.21,
+        "e": 274.66
+       }
+      },
+      {
+       "t": "It's important here to think of El Nino as sort of an [amplifying] factor on top of other natural systems that are also occurring.",
+       "e": "amplify 放大",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 331.55,
+        "e": 339.54
+       }
+      },
+      {
+       "t": "When water is warmer, it actually takes up more [volume].",
+       "e": "take up volume / space 佔體積",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 372.91,
+        "e": 378.22
+       }
+      }
+     ]
+    },
+    {
+     "h": "逐字稿（逐句播放）",
+     "fold": "展開逐字稿 — 每句都可以單獨播放",
+     "type": "list",
+     "noTts": true,
+     "items": [
+      {
+       "en": "From New York Times, I'm Michael Barbaro.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 0.9,
+        "e": 3.67
+       }
+      },
+      {
+       "en": "This is The Daily.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 4.02,
+        "e": 5.13
+       }
+      },
+      {
+       "en": "It's confirmed this is the hottest El Nino on record and it is only expected to intensify in the...",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 7.66,
+        "e": 15.45
+       }
+      },
+      {
+       "en": "The El Nino that was expected to be the most severe on record has arrived.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 15.1,
+        "e": 19.89
+       }
+      },
+      {
+       "en": "Provinces across Indonesia lived under a blanket of choking smoke.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 19.84,
+        "e": 24.93
+       }
+      },
+      {
+       "en": "Covering the region in a toxic haze.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 25.16,
+        "e": 27.61
+       }
+      },
+      {
+       "en": "And from Indonesia to Peru...",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 27.26,
+        "e": 30.17
+       }
+      },
+      {
+       "en": "The Peruvian government says dozens of people have been killed in the flooding and mudslides.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 30.38,
+        "e": 35.57
+       }
+      },
+      {
+       "en": "Moldenhall... ...to California.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 35.7,
+        "e": 37.45
+       }
+      },
+      {
+       "en": "The California coastline will not be the same after this winter season.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 37.5,
+        "e": 42.83
+       }
+      },
+      {
+       "en": "It's turning the world's weather upside down in extraordinarily disruptive and destructive ways.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 42.94,
+        "e": 49.61
+       }
+      },
+      {
+       "en": "The current El Nino is literally off our monitoring charts.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 49.84,
+        "e": 54.11
+       }
+      },
+      {
+       "en": "We are running out of superlatives.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 53.76,
+        "e": 57.27
+       }
+      },
+      {
+       "en": "Today, my colleague, Climate Team Reporter David Gelles, takes us on a tour of its impacts and explains why it could be a harbinger of things to come.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 58.68,
+        "e": 70.15
+       }
+      },
+      {
+       "en": "It's Monday, December 7th.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 74.32,
+        "e": 76.95
+       }
+      },
+      {
+       "en": "David, welcome back to The Daily.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 83.84,
+        "e": 85.53
+       }
+      },
+      {
+       "en": "Thanks for having me.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 85.62,
+        "e": 86.89
+       }
+      },
+      {
+       "en": "So as you may remember, and here I'm going to use my theater trailer voice previously on The Daily, we told our listeners in an episode back in August that a history -making, super -duper, really strong El Nino was coming and that its impacts would be enormous.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 87.1,
+        "e": 105.29
+       }
+      },
+      {
+       "en": "But that was at the time pretty theoretical.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 105.48,
+        "e": 108.37
+       }
+      },
+      {
+       "en": "It was quite literally a forecast.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 108.5,
+        "e": 110.85
+       }
+      },
+      {
+       "en": "But now... Oh boy, El Nino is here.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 110.88,
+        "e": 115.37
+       }
+      },
+      {
+       "en": "Was our prediction of its calamitousness accurate?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 115.76,
+        "e": 120.79
+       }
+      },
+      {
+       "en": "Spot on. Forecasters have known for a year or so that an El Nino was coming and all the major forecasting groups said this is likely to be the strongest El Nino.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 121.1,
+        "e": 133.41
+       }
+      },
+      {
+       "en": "That has played out and then some.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 133.48,
+        "e": 136.11
+       }
+      },
+      {
+       "en": "Well, walk us through now that it is very much here what this El Nino is actually doing.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 135.76,
+        "e": 141.63
+       }
+      },
+      {
+       "en": "Well, just as a reminder, El Nino is this upwelling of heat that starts in the western tropical Pacific Ocean and all that heat starts to go into the atmosphere.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 141.84,
+        "e": 153.37
+       }
+      },
+      {
+       "en": "And what happens over the next months is this cascading impact of anomalous extreme weather all over the world.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 153.72,
+        "e": 162.85
+       }
+      },
+      {
+       "en": "So if you want, what we could do is just sort of go on a tour and see how El Nino is affecting everywhere from southern Africa to Central America to New York City.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 162.5,
+        "e": 174.25
+       }
+      },
+      {
+       "en": "Yeah. Where should we start that tour?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 174.3,
+        "e": 175.73
+       }
+      },
+      {
+       "en": "We should start in Indonesia.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 176.16,
+        "e": 177.95
+       }
+      },
+      {
+       "en": "Because that's right where this heat starts to come from.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 180.12,
+        "e": 183.53
+       }
+      },
+      {
+       "en": "And what we saw by the end of the summer was that Indonesia was suffering from incredible drought and when all that vegetation dried out, a couple sparks lit a couple fires and all of a sudden the country was on fire.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 183.44,
+        "e": 199.65
+       }
+      },
+      {
+       "en": "Millions of people exposed to toxic smoke, smoke clouds across much of southeast Asia.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 200.38,
+        "e": 207.05
+       }
+      },
+      {
+       "en": "And that was the first sign to a lot of close watchers that here is El Nino starting to show its force.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 207.3,
+        "e": 214.41
+       }
+      },
+      {
+       "en": "Right. And what's always a little bit confounding about El Nino is in some places it will produce catastrophic levels of rain, water, flooding.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 214.26,
+        "e": 223.01
+       }
+      },
+      {
+       "en": "In others, it will deprive those places of their normal moisture and create catastrophic droughts.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 223.08,
+        "e": 229.43
+       }
+      },
+      {
+       "en": "That's exactly right, because El Nino, it sort of scrambles weather systems.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 229.26,
+        "e": 233.41
+       }
+      },
+      {
+       "en": "It creates situations where trade winds that usually blow east to west start blowing west to east.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 233.66,
+        "e": 240.77
+       }
+      },
+      {
+       "en": "Jet streams that typically bring moisture to certain areas are suddenly off course.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 241.0,
+        "e": 246.19
+       }
+      },
+      {
+       "en": "And that moisture is going somewhere totally different and it is causing damage everywhere we look.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 245.84,
+        "e": 252.45
+       }
+      },
+      {
+       "en": "Okay, so where should we go from Indonesia?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 252.6,
+        "e": 255.35
+       }
+      },
+      {
+       "en": "Well, let's make our way across the Pacific Ocean to the west coast of North and South America.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 255.6,
+        "e": 263.39
+       }
+      },
+      {
+       "en": "For those who may have been watching the weather just in the last couple weeks, California has been absolutely pummeled with record storms.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 264.26,
+        "e": 274.61
+       }
+      },
+      {
+       "en": "I have seen this.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 274.62,
+        "e": 275.61
+       }
+      },
+      {
+       "en": "It's hard to miss because in Northern California, just south of San Francisco, piers have been collapsing.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 275.26,
+        "e": 285.01
+       }
+      },
+      {
+       "en": "Oh my God, it's gone.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 285.34,
+        "e": 286.69
+       }
+      },
+      {
+       "en": "As 50 foot waves roar out of the ocean and slam into the coast.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 286.82,
+        "e": 292.85
+       }
+      },
+      {
+       "en": "You go a bit further down south.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 295.73,
+        "e": 298.11
+       }
+      },
+      {
+       "en": "I was out on a reporting trip last month in Dana Point, California, where these beautiful idyllic homes are literally crumbling into the ocean because the tides are now so high.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 298.68,
+        "e": 311.81
+       }
+      },
+      {
+       "en": "David, I want to ask you about those west coast waves.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 313.6,
+        "e": 316.59
+       }
+      },
+      {
+       "en": "I watched that video of that pier getting basically swallowed into the sea and I don't quite understand and hope you do why El Nino is producing such huge tides and waves.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 316.46,
+        "e": 329.19
+       }
+      },
+      {
+       "en": "Well, there's a few things going on and it's important here to think of El Nino as sort of an amplifying factor on top of other natural systems that are also occurring.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 329.76,
+        "e": 339.49
+       }
+      },
+      {
+       "en": "Right. Like there's obviously at one point a very high tide period.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 339.2,
+        "e": 341.71
+       }
+      },
+      {
+       "en": "There's sometimes a very high tide period, but then there are these exceptional kingtides, which are a natural phenomenon.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 341.56,
+        "e": 348.73
+       }
+      },
+      {
+       "en": "There's another thing called a Kelvin wave, which is a natural longer term rising of sea levels, which is happening to take place right now across the Pacific Ocean.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 348.92,
+        "e": 360.75
+       }
+      },
+      {
+       "en": "So now we've got a king tide.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 360.7,
+        "e": 362.07
+       }
+      },
+      {
+       "en": "We've got a Kelvin wave.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 362.08,
+        "e": 363.69
+       }
+      },
+      {
+       "en": "We've got El Nino and El Nino also warms the water temperature and something I remember learning about this in science class.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 363.34,
+        "e": 372.77
+       }
+      },
+      {
+       "en": "When water is warmer, it actually takes up more volume.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 372.96,
+        "e": 378.17
+       }
+      },
+      {
+       "en": "It's something called thermal expansion.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 378.12,
+        "e": 380.43
+       }
+      },
+      {
+       "en": "And so now we have molecules are literally pushing it further and further.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 380.6,
+        "e": 383.77
+       }
+      },
+      {
+       "en": "Exactly. They're moving around and they're taking up more space.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 383.7,
+        "e": 386.81
+       }
+      },
+      {
+       "en": "And there's something I learned in my reporting that just blew me away off the coast of Malibu right now.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 387.02,
+        "e": 393.83
+       }
+      },
+      {
+       "en": "The water is so warm that there are whale sharks swimming around.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 393.8,
+        "e": 398.75
+       }
+      },
+      {
+       "en": "These are giant tropical fish that typically hang out much closer to the equator.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 398.84,
+        "e": 404.53
+       }
+      },
+      {
+       "en": "But the water is so warm up and down the Californian coast that bright, like truly tropical fish that you want to go scuba dive with are now in Monterey Bay, almost all the way to San Francisco.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 404.58,
+        "e": 417.01
+       }
+      },
+      {
+       "en": "Wow. Since we're in California, let's stay there for a moment.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 417.34,
+        "e": 420.99
+       }
+      },
+      {
+       "en": "And David, talk about that rainfall that just occurred in and around Los Angeles.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 420.64,
+        "e": 426.27
+       }
+      },
+      {
+       "en": "Is that tied down?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 426.46,
+        "e": 427.71
+       }
+      },
+      {
+       "en": "It sure is.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 427.56,
+        "e": 428.99
+       }
+      },
+      {
+       "en": "Just a week ago, Los Angeles and the Southern California area was hit with this atmospheric river.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 429.12,
+        "e": 436.07
+       }
+      },
+      {
+       "en": "And that's just what we described earlier, which is that El Nino is shifting these weather patterns and it unleashed essentially a fire hose of moisture on the Los Angeles area, resulting in truly catastrophic flooding that caused billions of dollars of damages, closed businesses and the area is still recovering.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 436.34,
+        "e": 455.47
+       }
+      },
+      {
+       "en": "Yeah, I think I read a month's worth of rain fell in 24 hours.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 455.66,
+        "e": 459.39
+       }
+      },
+      {
+       "en": "In some areas, almost a year's worth of rain fell in less than 24 hours.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 459.34,
+        "e": 464.91
+       }
+      },
+      {
+       "en": "And it's astonishing.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 464.72,
+        "e": 465.43
+       }
+      },
+      {
+       "en": "This is what El Nino does.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 465.58,
+        "e": 467.25
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1s",
+   "title": "② Part 1 口說",
+   "cont": "連續播放跟讀句",
+   "blocks": [
+    {
+     "h": "跟讀（Shadowing）　先聽 🎧 原聲，再按 🔊 慢速比對，最後自己跟著說",
+     "type": "list",
+     "items": [
+      {
+       "en": "Well, walk us through now that it is very much here, what this El Nino is actually doing.",
+       "zh": "walk us through 帶我們一步步了解；very much here 的 very much 加重語氣",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 135.71,
+        "e": 141.68
+       }
+      },
+      {
+       "en": "Was our prediction of its calamitousness accurate? Spot on.",
+       "zh": "Spot on 完全正確 — 短答很有力，重音在 ON",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 115.71,
+        "e": 122.04
+       }
+      },
+      {
+       "en": "It's hard to miss because in Northern California, just south of San Francisco, piers have been collapsing.",
+       "zh": "hard to miss 很難不注意到；piers have been collapsing 現在完成進行式",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 275.21,
+        "e": 285.06
+       }
+      },
+      {
+       "en": "And there's something I learned in my reporting that just blew me away.",
+       "zh": "blew me away 讓我非常震驚 — blew 和 me 連在一起",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 386.97,
+        "e": 391.3
+       }
+      },
+      {
+       "en": "It creates situations where trade winds that usually blow east to west start blowing west to east.",
+       "zh": "注意 east to west / west to east 的對比重音",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 233.61,
+        "e": 240.82
+       }
+      },
+      {
+       "en": "This is what El Nino does.",
+       "zh": "短句收尾，重音在 THIS 和 DOES",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 465.53,
+        "e": 467.3
+       }
+      }
+     ]
+    },
+    {
+     "h": "實用說法",
+     "type": "text",
+     "html": "<p class=\"small\"><b>walk sb through sth</b> 一步步向某人說明　｜　<b>spot on</b> 完全正確　｜　<b>and then some</b> 甚至還更多　｜　<b>hard to miss</b> 很明顯、很難不注意到　｜　<b>blow sb away</b> 讓某人非常驚訝／佩服　｜　<b>be pummeled with</b> 遭受…猛烈打擊　｜　<b>a harbinger of things to come</b> 未來情況的預兆　｜　<b>take up space</b> 佔空間</p>"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Could you walk me through the new process?",
+       "hl": "walk through",
+       "zh": "一步步向某人說明"
+      },
+      {
+       "en": "Your guess was spot on.",
+       "hl": "spot on",
+       "zh": "完全正確"
+      },
+      {
+       "en": "It was the strongest El Niño ever, and then some.",
+       "hl": "and then some",
+       "zh": "甚至還更多"
+      },
+      {
+       "en": "The new building is hard to miss — it's bright red.",
+       "hl": "hard to miss",
+       "zh": "很明顯、很難不注意到"
+      },
+      {
+       "en": "Her presentation blew me away.",
+       "hl": "blow away",
+       "zh": "讓某人非常驚訝／佩服"
+      },
+      {
+       "en": "The coast was pummeled with storms all week.",
+       "hl": "be pummeled with",
+       "zh": "遭受…猛烈打擊"
+      },
+      {
+       "en": "The heatwave may be a harbinger of things to come.",
+       "hl": "a harbinger of things to come",
+       "zh": "未來情況的預兆"
+      },
+      {
+       "en": "Warm water takes up more space than cold water.",
+       "hl": "take up space",
+       "zh": "佔空間"
+      }
+     ]
+    },
+    {
+     "h": "重述（Retell）　先自己說一次（可以錄音），再看範例",
+     "type": "qa",
+     "hide": true,
+     "hideLabel": "看範例",
+     "items": [
+      {
+       "q": "In 3–4 sentences, explain what El Niño is doing in Indonesia and California.",
+       "as": [
+        {
+         "en": "In Indonesia, El Niño caused a terrible drought, so the vegetation dried out and huge fires covered Southeast Asia in toxic smoke."
+        },
+        {
+         "en": "In California, the coast has been hit by record storms and fifty-foot waves, partly because king tides, a Kelvin wave and warmer water are all happening at the same time."
+        },
+        {
+         "en": "The water is so warm that tropical whale sharks are swimming off Malibu."
+        },
+        {
+         "en": "And in Los Angeles, an atmospheric river dropped almost a year's worth of rain in less than 24 hours."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "討論題　用 2–3 句回答",
+     "type": "qa",
+     "hide": true,
+     "num": true,
+     "hideLabel": "看示範回答",
+     "note": "示範回答是我寫的，只是其中一種說法。",
+     "items": [
+      {
+       "q": "Has your country had any unusual or extreme weather recently? What happened?",
+       "as": [
+        {
+         "en": "Yes. In Taiwan this year the summer was extremely hot and we had a typhoon later in the season than usual. Some areas had flooding, and a lot of people were talking about climate change."
+        }
+       ]
+      },
+      {
+       "q": "Explain \"thermal expansion\" in your own words.",
+       "as": [
+        {
+         "en": "When water gets warmer, its molecules move around more and take up more space, so the same amount of water has a bigger volume. That pushes sea levels higher."
+        }
+       ]
+      },
+      {
+       "q": "Which impact in Part 1 surprised you the most? Why?",
+       "as": [
+        {
+         "en": "The whale sharks off Malibu surprised me the most, because I always thought they only lived near the equator. It shows how much warmer the water has become."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2l",
+   "title": "③ Part 2 聽力　South America, the US, the UK — and the cost",
+   "intro": "<p>7:47–14:55（約 7 分鐘）。建議順序：先看預習單字 → 不看字幕聽一次 → 做理解題 → 再聽一次做聽寫 → 最後對照逐字稿。</p>",
+   "blocks": [
+    {
+     "h": "預習單字",
+     "type": "text",
+     "html": "<p class=\"small\">anchoveta 秘魯鯷魚　｜　fishery 漁場　｜　quota 配額　｜　decimate 大量摧毀　｜　arid 乾燥的　｜　super bloom 超級花海　｜　wreak havoc 造成嚴重破壞</p>"
+    },
+    {
+     "h": "🎧 播放這一段",
+     "type": "script",
+     "open": true,
+     "title": "原版音檔 7:47–14:55",
+     "orig": {
+      "f": "orig/ep.mp3",
+      "s": 467.5,
+      "e": 895.5
+     },
+     "lines": []
+    },
+    {
+     "h": "理解題",
+     "type": "mc",
+     "qs": [
+      {
+       "stem": "What has happened to the anchoveta in the waters off Peru?",
+       "o": [
+        "They have grown much bigger.",
+        "They have disappeared, following the plankton down to cooler, deeper water.",
+        "They have been killed by pollution.",
+        "They have moved to California."
+       ],
+       "a": 1,
+       "e": "水太溫暖 → 浮游生物往深處找冷水 → 鯷魚跟著下去 → 漁民連配額的 25% 都捕不到。"
+      },
+      {
+       "stem": "Why is this so serious for Peru?",
+       "o": [
+        "It is a small hobby fishery.",
+        "It's a $3 billion-a-year industry, and up to 120,000 jobs could be lost.",
+        "Peru imports all its fish.",
+        "It only affects Caesar salads."
+       ],
+       "a": 1,
+       "e": "秘魯央行預測兩年內最多 12 萬個工作消失；這是每年 30 億美元的產業。"
+      },
+      {
+       "stem": "What is a \"super bloom\"?",
+       "o": [
+        "A very large storm",
+        "When a usually bare desert is suddenly covered in wildflowers after rain",
+        "A type of algae in the sea",
+        "A record harvest of sugar"
+       ],
+       "a": 1,
+       "e": "智利阿他加馬沙漠下了異常的雨，荒漠開滿野花。David：<span class=\"en\">Not for me to say. It's a strange thing.</span>"
+      },
+      {
+       "stem": "What is the weather like in New York?",
+       "o": [
+        "It has had record snow.",
+        "It has not reached freezing yet, and November was full of sixty-degree days.",
+        "It has had a lot of fog.",
+        "It is colder than usual."
+       ],
+       "a": 1,
+       "e": "12 月還沒到冰點；60°F 約 15.5°C。預測東北部會是暖冬。"
+      },
+      {
+       "stem": "Why does David mention company earnings calls?",
+       "o": [
+        "CEOs said they were hiring more staff.",
+        "CEOs blamed El Niño for lower winter coat sales.",
+        "CEOs denied that El Niño exists.",
+        "CEOs announced new climate targets."
+       ],
+       "a": 1,
+       "e": "天氣暖 → 冬季外套賣不好；財報電話會議逐字稿裡到處都是 \"El Niño\"。Michael 以前是零售線記者，所以 David 開他玩笑。"
+      },
+      {
+       "stem": "What is strange about the chestnut trees in England?",
+       "o": [
+        "They are dying.",
+        "They are blooming in November instead of April.",
+        "They have no leaves in summer.",
+        "They are growing in the desert."
+       ],
+       "a": 1,
+       "e": "栗樹通常這時候「冬眠」，四月才開花，現在十一月就開了。"
+      },
+      {
+       "stem": "How much could this El Niño cost the world, according to the Dartmouth study?",
+       "o": [
+        "$1.8 trillion",
+        "More than $10 trillion",
+        "$3 billion",
+        "$120,000"
+       ],
+       "a": 1,
+       "e": "全球損失可能超過 10 兆美元，其中 1.8 兆在美國。芝加哥大學估計約 92 萬人可能死於高溫相關原因。"
+      }
+     ]
+    },
+    {
+     "h": "聽寫填空　每句旁邊的 🎧 只播那一句",
+     "type": "gap",
+     "items": [
+      {
+       "t": "In a normal year, this is the single largest global commercial [fishery] by weight.",
+       "e": "fishery 漁場、漁業",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 513.79,
+        "e": 521.12
+       }
+      },
+      {
+       "t": "They couldn't even make 25% of their [quota].",
+       "e": "quota 配額；make the quota 達到配額",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 545.07,
+        "e": 548.42
+       }
+      },
+      {
+       "t": "So it's basically [decimated] what seems like a [pillar] of the Peruvian economy.",
+       "e": "decimate 大量摧毀；a pillar of 支柱",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 566.53,
+        "e": 572.5
+       }
+      },
+      {
+       "t": "Typically at this point in the year, it is as [arid] as arid can be.",
+       "e": "as arid as arid can be 乾得不能再乾",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 606.51,
+        "e": 611.14
+       }
+      },
+      {
+       "t": "Florida is just getting pummeled week after week with [torrential] rainfall.",
+       "e": "torrential rain 傾盆大雨",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 676.49,
+        "e": 681.46
+       }
+      },
+      {
+       "t": "Overall, it seems to be [wreaking havoc].",
+       "e": "wreak havoc 造成嚴重破壞",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 795.31,
+        "e": 799.06
+       }
+      }
+     ]
+    },
+    {
+     "h": "逐字稿（逐句播放）",
+     "fold": "展開逐字稿 — 每句都可以單獨播放",
+     "type": "list",
+     "noTts": true,
+     "items": [
+      {
+       "en": "OK, so where should we go from the West Coast?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 467.6,
+        "e": 470.29
+       }
+      },
+      {
+       "en": "Now let's keep going south.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 470.4,
+        "e": 472.17
+       }
+      },
+      {
+       "en": "In Ecuador, there have been catastrophic rains.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 472.5,
+        "e": 476.77
+       }
+      },
+      {
+       "en": "I have not seen enough, frankly, on the ground reporting from there.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 477.14,
+        "e": 481.31
+       }
+      },
+      {
+       "en": "What I've been hearing from people, I've been speaking with people there, is that there have been mudslides that have washed away towns, that there is real loss of life, real catastrophic damage to infrastructure.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 481.22,
+        "e": 492.23
+       }
+      },
+      {
+       "en": "I haven't seen it myself, so I'm eager to get there.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 492.54,
+        "e": 495.43
+       }
+      },
+      {
+       "en": "And just south of Ecuador is the country of Peru.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 495.82,
+        "e": 499.77
+       }
+      },
+      {
+       "en": "I just wrote a story about the fact that in the waters off Peru, the anchovies have simply disappeared.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 499.96,
+        "e": 507.85
+       }
+      },
+      {
+       "en": "This is not the anchovy you put on your Caesar's salad, Michael.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 507.98,
+        "e": 510.85
+       }
+      },
+      {
+       "en": "This is the Peruvian anchovetta.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 510.94,
+        "e": 513.43
+       }
+      },
+      {
+       "en": "And in a normal year, this is the single largest global commercial fishery by weight.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 513.5,
+        "e": 521.07
+       }
+      },
+      {
+       "en": "Wow. It's a massive and normally quite sustainable fishery, and they are central to all sorts of global supply chains.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 520.98,
+        "e": 529.43
+       }
+      },
+      {
+       "en": "The global supply chain for fish meal, for fish oil, your dietary supplements, they all rely on the Peruvian anchovetta.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 529.42,
+        "e": 537.07
+       }
+      },
+      {
+       "en": "But this year, they're simply not there.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 537.3,
+        "e": 539.91
+       }
+      },
+      {
+       "en": "Earlier in the year, as Aniline was getting going, the fishermen went out there.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 540.44,
+        "e": 545.21
+       }
+      },
+      {
+       "en": "They couldn't even make 25 % of their quota.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 545.12,
+        "e": 548.65
+       }
+      },
+      {
+       "en": "Because the water was too warm to support it?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 548.46,
+        "e": 551.59
+       }
+      },
+      {
+       "en": "The water was so warm that the plankton, which the anchovetta feed on, had gone to deeper depths looking for that cooler water.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 551.44,
+        "e": 560.09
+       }
+      },
+      {
+       "en": "The anchovetta followed the plankton down to the cooler waters, and there goes your fishing industry.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 560.14,
+        "e": 566.15
+       }
+      },
+      {
+       "en": "Wow. So it's basically decimated what seems like a pillar of the Peruvian economy.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 566.34,
+        "e": 572.45
+       }
+      },
+      {
+       "en": "The Peruvian Central Bank is now forecasting up to 120 ,000 lost jobs over the next two years.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 572.44,
+        "e": 579.59
+       }
+      },
+      {
+       "en": "And this is a $3 billion a year industry, which is really meaningful for the country of Peru, that is essentially gone for the year.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 579.56,
+        "e": 587.93
+       }
+      },
+      {
+       "en": "I mean, we're reluctant to keep asking you to go on this very, very grim tour, but I think we have an obligation to keep going.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 588.12,
+        "e": 596.41
+       }
+      },
+      {
+       "en": "Well, before we leave South America, I want to quickly take us to the Atacama Desert.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 596.8,
+        "e": 602.51
+       }
+      },
+      {
+       "en": "This is a high altitude desert in Chile.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 602.52,
+        "e": 606.13
+       }
+      },
+      {
+       "en": "And typically at this point in the year, it is as arid as arid can be.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 606.52,
+        "e": 611.09
+       }
+      },
+      {
+       "en": "But again, these anomalous rains have come.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 611.3,
+        "e": 614.27
+       }
+      },
+      {
+       "en": "And what it did was set off what they call a super bloom.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 614.58,
+        "e": 617.73
+       }
+      },
+      {
+       "en": "Visually, it's stunning.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 618.34,
+        "e": 619.49
+       }
+      },
+      {
+       "en": "Super bloom. A vast desert that is usually bare is alive with some of the most vibrant wildflowers you've ever seen.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 619.48,
+        "e": 628.99
+       }
+      },
+      {
+       "en": "Now, is that a good thing?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 629.4,
+        "e": 630.61
+       }
+      },
+      {
+       "en": "Is that a bad thing?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 630.38,
+        "e": 631.55
+       }
+      },
+      {
+       "en": "Not for me to say.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 631.72,
+        "e": 632.59
+       }
+      },
+      {
+       "en": "It's a strange thing.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 632.24,
+        "e": 633.25
+       }
+      },
+      {
+       "en": "It's a strange thing.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 633.14,
+        "e": 634.69
+       }
+      },
+      {
+       "en": "And boy, is it a visual representation of just how extremely El Nino is affecting just about all parts of this planet.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 634.94,
+        "e": 643.57
+       }
+      },
+      {
+       "en": "I'm having this image of kind of an upside down meteorological landscape.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 643.22,
+        "e": 647.93
+       }
+      },
+      {
+       "en": "Well, can I use that to take us to our next destination?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 648.36,
+        "e": 650.97
+       }
+      },
+      {
+       "en": "You may. Let's keep focusing on the foliage and go all the way across the globe to England.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 650.88,
+        "e": 657.83
+       }
+      },
+      {
+       "en": "OK, so we're just going to skip over.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 657.64,
+        "e": 660.05
+       }
+      },
+      {
+       "en": "We didn't. I forgot about the United States.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 659.82,
+        "e": 661.59
+       }
+      },
+      {
+       "en": "How could I?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 661.54,
+        "e": 662.43
+       }
+      },
+      {
+       "en": "Do you want to do the non -California part?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 662.24,
+        "e": 664.81
+       }
+      },
+      {
+       "en": "Sure. Quickly, on your way to the UK.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 664.76,
+        "e": 667.09
+       }
+      },
+      {
+       "en": "Yeah, on our way to the UK.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 667.02,
+        "e": 668.43
+       }
+      },
+      {
+       "en": "OK, so Florida is experiencing absolutely record rainfall for this time of year, even though Florida is a plenty wet state.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 668.08,
+        "e": 676.17
+       }
+      },
+      {
+       "en": "Florida is just getting pummeled week after week with torrential rainfall, causing extreme flooding up and down the coast there.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 676.54,
+        "e": 685.01
+       }
+      },
+      {
+       "en": "Let's move a bit north to the northeast, where it is December and we have not touched freezing yet.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 685.16,
+        "e": 691.83
+       }
+      },
+      {
+       "en": "This is not the latest that New York City has gone without freezing, but we're getting close.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 691.84,
+        "e": 697.05
+       }
+      },
+      {
+       "en": "And that is indicative of what all the forecasters say is going to be a much warmer winter in the northeast and across a lot of the central northern United States as well.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 696.7,
+        "e": 708.39
+       }
+      },
+      {
+       "en": "We might be looking at one of those no coat, no scarf, no hat kind of winter.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 708.88,
+        "e": 712.69
+       }
+      },
+      {
+       "en": "I mean, November was full of 60 degree days here in New York City.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 712.5,
+        "e": 718.59
+       }
+      },
+      {
+       "en": "We haven't taken our winter coats out yet.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 718.54,
+        "e": 720.55
+       }
+      },
+      {
+       "en": "And Michael, you might appreciate this as a former retail reporter yourself.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 720.5,
+        "e": 724.13
+       }
+      },
+      {
+       "en": "I have a good memory you have.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 724.44,
+        "e": 725.85
+       }
+      },
+      {
+       "en": "How could I forget?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 725.88,
+        "e": 726.85
+       }
+      },
+      {
+       "en": "I wrote a story just recently about how across the industry, winter coat sales are down because of El Nino.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 727.12,
+        "e": 735.87
+       }
+      },
+      {
+       "en": "And I was on all the earnings calls.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 735.74,
+        "e": 737.41
+       }
+      },
+      {
+       "en": "I'm sure you have fond memories of listening to earnings calls and combing through 10 Q's and they're scattered across all these transcripts was, guess what phrase, El Nino.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 737.36,
+        "e": 747.39
+       }
+      },
+      {
+       "en": "El Nino. The CEOs are talking about El Nino.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 747.24,
+        "e": 751.11
+       }
+      },
+      {
+       "en": "Wow. All right.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 751.04,
+        "e": 752.39
+       }
+      },
+      {
+       "en": "We waited long enough.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 752.06,
+        "e": 753.21
+       }
+      },
+      {
+       "en": "The United Kingdom.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 753.36,
+        "e": 754.39
+       }
+      },
+      {
+       "en": "The United Kingdom.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 754.04,
+        "e": 755.57
+       }
+      },
+      {
+       "en": "The Chestnut tree.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 755.44,
+        "e": 757.11
+       }
+      },
+      {
+       "en": "Normally, essentially in hibernation this time of year, waiting for its typical bloom in April.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 757.38,
+        "e": 763.55
+       }
+      },
+      {
+       "en": "It's so warm in England that the Chestnut trees are blooming in November.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 763.68,
+        "e": 768.93
+       }
+      },
+      {
+       "en": "Yet another one of those just like what is going on.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 769.34,
+        "e": 772.71
+       }
+      },
+      {
+       "en": "It feels like the world is a little upside down right now.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 772.52,
+        "e": 776.01
+       }
+      },
+      {
+       "en": "I mean, so overall, the portrait you are creating here is of an El Nino that was forecast to be extraordinarily destructive and has very much been a kind of wrecking ball with maybe a very small sprinkling of unexpected beauty in certain places where you're getting these blossoms.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 775.92,
+        "e": 795.35
+       }
+      },
+      {
+       "en": "Overall, it seems to be wreaking havoc.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 795.36,
+        "e": 799.01
+       }
+      },
+      {
+       "en": "We don't have time, frankly, to go country by country.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 799.02,
+        "e": 802.57
+       }
+      },
+      {
+       "en": "But what I can tell you and what we can read in our colleagues reporting is that there is drought in Zimbabwe because of El Nino that the sugar harvest in India has been decimated and the list goes on and on.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 802.68,
+        "e": 816.19
+       }
+      },
+      {
+       "en": "Just to put some statistics behind this.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 816.16,
+        "e": 819.25
+       }
+      },
+      {
+       "en": "Yeah, that would be helpful.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 818.9,
+        "e": 819.75
+       }
+      },
+      {
+       "en": "Dartmouth came out with a study that estimated that the global economic losses from this El Nino could top 10 trillion dollars.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 820.04,
+        "e": 829.99
+       }
+      },
+      {
+       "en": "Wow. And 1 .8 trillion dollars of those economic losses are expected to be in the United States alone.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 829.76,
+        "e": 836.77
+       }
+      },
+      {
+       "en": "Has anyone ventured a guess as to how many lives may be lost because of this El Nino?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 837.4,
+        "e": 843.53
+       }
+      },
+      {
+       "en": "Yeah, there are some estimates.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 843.96,
+        "e": 845.93
+       }
+      },
+      {
+       "en": "The University of Chicago's Climate Impact Lab has estimated that roughly nine hundred twenty thousand people may die from heat related deaths associated with this El Nino.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 846.08,
+        "e": 857.85
+       }
+      },
+      {
+       "en": "And we should talk more about the heat because El Nino, as we've discussed, is characterized by this outpouring of heat from the Pacific Ocean.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 858.34,
+        "e": 868.73
+       }
+      },
+      {
+       "en": "And what it has resulted in is a record setting run of global heat that has turned up the temperature on planet Earth unlike literally anything we have ever seen in the modern era.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 869.44,
+        "e": 886.91
+       }
+      },
+      {
+       "en": "All right. We're going to talk about that record shattering heat right after the break.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 889.76,
+        "e": 895.51
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2s",
+   "title": "④ Part 2 口說",
+   "cont": "連續播放跟讀句",
+   "blocks": [
+    {
+     "h": "跟讀（Shadowing）　先聽 🎧 原聲，再按 🔊 慢速比對，最後自己跟著說",
+     "type": "list",
+     "items": [
+      {
+       "en": "I'm reluctant to keep asking you to go on this very very grim tour, but I think we have an obligation to keep going.",
+       "zh": "be reluctant to 不太情願；obligation 義務",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 589.25,
+        "e": 596.46
+       }
+      },
+      {
+       "en": "Now, is that a good thing? Is that a bad thing? Not for me to say.",
+       "zh": "Not for me to say 不是我能評斷的 — 很好用的中立回答",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 629.35,
+        "e": 632.64
+       }
+      },
+      {
+       "en": "It feels like the world is a little upside down right now.",
+       "zh": "upside down 連讀成 upsi-down",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 772.47,
+        "e": 776.06
+       }
+      },
+      {
+       "en": "We haven't taken our winter coats out yet.",
+       "zh": "haven't…yet 現在完成式否定",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 718.49,
+        "e": 720.6
+       }
+      },
+      {
+       "en": "And the list goes on and on.",
+       "zh": "列舉很多例子後的收尾句",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 813.39,
+        "e": 816.24
+       }
+      },
+      {
+       "en": "Has anyone ventured a guess as to how many lives may be lost because of this El Nino?",
+       "zh": "venture a guess 大膽猜測；as to 關於",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 837.35,
+        "e": 843.58
+       }
+      }
+     ]
+    },
+    {
+     "h": "實用說法",
+     "type": "text",
+     "html": "<p class=\"small\"><b>be reluctant to do</b> 不太情願做　｜　<b>not for me to say</b> 不是我能評斷的　｜　<b>a pillar of</b> …的支柱　｜　<b>wreak havoc (on)</b> 對…造成嚴重破壞　｜　<b>the list goes on (and on)</b> 例子多到說不完　｜　<b>venture a guess</b> 冒昧猜一下　｜　<b>week after week</b> 一週又一週　｜　<b>on one's way to</b> 在去…的路上</p>"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "I'm reluctant to lend him money again.",
+       "hl": "be reluctant to do",
+       "zh": "不太情願做"
+      },
+      {
+       "en": "Whether it's fair or not is not for me to say.",
+       "hl": "not for me to say",
+       "zh": "不是我能評斷的"
+      },
+      {
+       "en": "Tourism is a pillar of the local economy.",
+       "hl": "a pillar of",
+       "zh": "…的支柱"
+      },
+      {
+       "en": "The storm wreaked havoc on the power lines.",
+       "hl": "wreak havoc",
+       "zh": "對…造成嚴重破壞"
+      },
+      {
+       "en": "Traffic, noise, pollution — the list goes on.",
+       "hl": "the list goes on",
+       "zh": "例子多到說不完"
+      },
+      {
+       "en": "If I had to venture a guess, I'd say about fifty people came.",
+       "hl": "venture a guess",
+       "zh": "冒昧猜一下"
+      },
+      {
+       "en": "It rained week after week.",
+       "hl": "week after week",
+       "zh": "一週又一週"
+      },
+      {
+       "en": "Quickly, on our way to the UK, let's stop in Florida.",
+       "hl": "on one's way to",
+       "zh": "在去…的路上"
+      }
+     ]
+    },
+    {
+     "h": "重述（Retell）　先自己說一次（可以錄音），再看範例",
+     "type": "qa",
+     "hide": true,
+     "hideLabel": "看範例",
+     "items": [
+      {
+       "q": "Choose three stops on the \"tour\" in Part 2 and explain what El Niño has done there.",
+       "as": [
+        {
+         "en": "In Peru, the water became so warm that the anchoveta followed the plankton down into deeper water, so the fishing industry — worth three billion dollars a year — has almost disappeared."
+        },
+        {
+         "en": "In the Atacama Desert in Chile, unusual rain caused a super bloom, so the desert is covered in wildflowers."
+        },
+        {
+         "en": "In England, it is so warm that chestnut trees are blooming in November instead of April."
+        },
+        {
+         "en": "Overall, a study says the global losses could be more than ten trillion dollars."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "討論題　用 2–3 句回答",
+     "type": "qa",
+     "hide": true,
+     "num": true,
+     "hideLabel": "看示範回答",
+     "note": "示範回答是我寫的，只是其中一種說法。",
+     "items": [
+      {
+       "q": "The super bloom is beautiful, but is it a \"good thing\"? What do you think?",
+       "as": [
+        {
+         "en": "It's beautiful to look at, but I don't think it's really a good thing, because it shows the weather is out of balance. The same rain that makes flowers grow in the desert causes floods somewhere else."
+        }
+       ]
+      },
+      {
+       "q": "How could a warm winter affect businesses in your country?",
+       "as": [
+        {
+         "en": "Clothing stores would sell fewer winter jackets, and places that depend on cold weather, like hot pot restaurants, might have fewer customers. But maybe outdoor activities and tourism would do better."
+        }
+       ]
+      },
+      {
+       "q": "Which statistic in Part 2 shocked you the most?",
+       "as": [
+        {
+         "en": "The estimate that around 920,000 people could die from heat related to this El Niño shocked me the most. Economic losses are bad, but that number of deaths is terrible."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3l",
+   "title": "⑤ Part 3 聽力　Two degrees, climate change, and what comes next",
+   "intro": "<p>15:05–26:30（約 11 分鐘）。建議順序：先看預習單字 → 不看字幕聽一次 → 做理解題 → 再聽一次做聽寫 → 最後對照逐字稿。</p>",
+   "blocks": [
+    {
+     "h": "預習單字",
+     "type": "text",
+     "html": "<p class=\"small\">pre-industrial 工業化前的　｜　threshold 門檻　｜　pledge 承諾　｜　mantra 口號　｜　aberration 異常　｜　subside 減弱　｜　peak 達到高峰</p>"
+    },
+    {
+     "h": "🎧 播放這一段",
+     "type": "script",
+     "open": true,
+     "title": "原版音檔 15:05–26:30",
+     "orig": {
+      "f": "orig/ep.mp3",
+      "s": 905.0,
+      "e": 1590.0
+     },
+     "lines": []
+    },
+    {
+     "h": "理解題",
+     "type": "mc",
+     "qs": [
+      {
+       "stem": "What record does David describe at the start of Part 3?",
+       "o": [
+        "The lowest temperature in 100 years",
+        "Fourteen days in a row with average global temperatures more than 2°C above pre-industrial levels",
+        "The longest drought in Europe",
+        "The highest sea level ever"
+       ],
+       "a": 1,
+       "e": "連續 14 天全球平均氣溫比工業化前高 2°C 以上 — 幾千年來最熱的一段時間。"
+      },
+      {
+       "stem": "What did countries promise in the Paris Climate Agreement?",
+       "o": [
+        "To stop using fossil fuels by 2030",
+        "To keep warming below 2°C, and ideally not more than 1.5°C",
+        "To plant one billion trees",
+        "To stop El Niño"
+       ],
+       "a": 1,
+       "e": "口號是 <span class=\"en\">\"keep 1.5 alive\"</span>。"
+      },
+      {
+       "stem": "Why don't these fourteen days mean the 1.5°C or 2°C limit has officially been crossed?",
+       "o": [
+        "Because the data is wrong",
+        "Because the limits are measured over a longer period, not a few days",
+        "Because the agreement has ended",
+        "Because El Niño days are not counted"
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">It's looking at a longer duration.</span> 但聯合國說世界幾乎確定幾年內會超過 1.5°C。"
+      },
+      {
+       "stem": "Besides El Niño, what else is pushing temperatures up right now?",
+       "o": [
+        "Volcanoes in Indonesia",
+        "A warm year even before El Niño, plus an unexplained burst of heat in the Arctic",
+        "More sunshine from the sun",
+        "Fewer clouds over Europe"
+       ],
+       "a": 1,
+       "e": "2026 年原本就是最熱的年份之一，加上北極不明原因的熱浪，效應疊加。"
+      },
+      {
+       "stem": "Is global warming making El Niños stronger?",
+       "o": [
+        "Yes — scientists are 100% certain.",
+        "No — there is no evidence at all.",
+        "It is still an open question, but recent studies (coral records, the University of Melbourne) suggest yes.",
+        "Only in Australia."
+       ],
+       "a": 2,
+       "e": "<span class=\"en\">I don't think the science is entirely settled, but on balance, there are signs that are starting to point to yes.</span>"
+      },
+      {
+       "stem": "How are businesses responding, according to David?",
+       "o": [
+        "They are ignoring it.",
+        "They are preparing for more intense and more frequent El Niños.",
+        "They are moving to the Arctic.",
+        "They are waiting for governments to decide."
+       ],
+       "a": 1,
+       "e": "<span class=\"en\">Even if the science isn't settled, businesses around the world are acting like it is.</span>"
+      },
+      {
+       "stem": "When is this El Niño expected to peak, and what about 2027?",
+       "o": [
+        "It peaked last summer; 2027 will be cool.",
+        "In December or January; 2027 is likely to be the hottest year in modern history.",
+        "In 2030; 2027 will be normal.",
+        "It will never peak."
+       ],
+       "a": 1,
+       "e": "世界氣象組織：12 月或 1 月達到高峰，影響延續到 2027；熱量會讓 2027 很可能成為現代史上最熱的一年。"
+      }
+     ]
+    },
+    {
+     "h": "聽寫填空　每句旁邊的 🎧 只播那一句",
+     "type": "gap",
+     "items": [
+      {
+       "t": "And I know that's a [mouthful], but just to [unpack] it, it means that these past two weeks have been literally the warmest stretch of period in the last several thousand years on this planet.",
+       "e": "that's a mouthful 這句很拗口；unpack 拆解說明",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 939.05,
+        "e": 957.52
+       }
+      },
+      {
+       "t": "The world is virtually certain to cross that 1.5 degree [threshold] within the next couple years.",
+       "e": "threshold 門檻",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1062.69,
+        "e": 1069.72
+       }
+      },
+      {
+       "t": "It remains an [open question].",
+       "e": "open question 尚無定論的問題",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1191.43,
+        "e": 1193.68
+       }
+      },
+      {
+       "t": "So yes, I don't think the science is entirely [settled], but on balance, there are signs that are starting to point to yes.",
+       "e": "settled 有定論的；on balance 整體而言",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1247.81,
+        "e": 1255.58
+       }
+      },
+      {
+       "t": "This El Nino is expected to [peak] in December or January.",
+       "e": "peak 達到高峰",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1457.51,
+        "e": 1462.78
+       }
+      },
+      {
+       "t": "At this point, we have to learn how to [get through] it together.",
+       "e": "get through 度過",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1517.72,
+        "e": 1521.67
+       }
+      }
+     ]
+    },
+    {
+     "h": "逐字稿（逐句播放）",
+     "fold": "展開逐字稿 — 每句都可以單獨播放",
+     "type": "list",
+     "noTts": true,
+     "items": [
+      {
+       "en": "David, you were just explaining that as El Nino carves this path of destruction throughout the world, it is raising overall temperatures in record breaking ways.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 907.04,
+        "e": 919.55
+       }
+      },
+      {
+       "en": "Just how much is it raising those temperatures?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 919.66,
+        "e": 922.07
+       }
+      },
+      {
+       "en": "Well, we're speaking on Friday and it is now the 14th day in a row that average global temperatures are more than two degrees Celsius above pre -industrial levels.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 922.82,
+        "e": 938.65
+       }
+      },
+      {
+       "en": "And I know that's a mouthful, but just to unpack it, it means that these past two weeks have been literally the warmest stretch of period in the last several thousand years on this planet.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 939.1,
+        "e": 957.47
+       }
+      },
+      {
+       "en": "And certainly the very first time that we have ever seen these two degree days strung together in this kind of consistency, there have been days in the past, but only a few and only very recently where those average global temperatures touched two degrees.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 958.16,
+        "e": 977.15
+       }
+      },
+      {
+       "en": "But now for the first time, we are in a streak of 14 days and counting where we've exceeded this threshold.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 977.38,
+        "e": 986.25
+       }
+      },
+      {
+       "en": "And I want to talk about that threshold because I can recall from the many episodes we did about climate change that two degrees Celsius higher than pre -industrial global temperature has a very special and specific meaning in the world of meteorology and climate.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 986.12,
+        "e": 1007.15
+       }
+      },
+      {
+       "en": "And global international policy.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1007.1,
+        "e": 1009.37
+       }
+      },
+      {
+       "en": "If we can remember back 11 years now when the Paris climate agreement was signed, just about every country on earth, including the United States, pledged to try to keep global temperatures below two degrees Celsius above pre -industrial levels and ideally not more than 1 .5 degrees Celsius.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1009.48,
+        "e": 1031.57
+       }
+      },
+      {
+       "en": "The phrase was keep 1 .5 alive.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1031.22,
+        "e": 1033.85
+       }
+      },
+      {
+       "en": "Keep 1 .5 alive.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1033.92,
+        "e": 1036.13
+       }
+      },
+      {
+       "en": "That was the mantra for the last decade in the climate movement.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1036.06,
+        "e": 1039.99
+       }
+      },
+      {
+       "en": "And so you're saying for the last 14 days, we just like smashed through that.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1039.8,
+        "e": 1045.47
+       }
+      },
+      {
+       "en": "Shattered it. Now it's important to note that the way they measure whether 1 .5 is alive or two degrees is alive is not just on a day or a couple day time frame.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1045.58,
+        "e": 1056.05
+       }
+      },
+      {
+       "en": "It's looking at a longer duration.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1056.22,
+        "e": 1058.85
+       }
+      },
+      {
+       "en": "Nevertheless, the United Nations recently said that the world is virtually certain to cross that 1 .5 degree threshold within the next couple of years and many forecasters now believe that the two degrees threshold will officially be breached, maybe even in the middle of this century.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1059.28,
+        "e": 1078.93
+       }
+      },
+      {
+       "en": "But David, if this is, and I suspect we think it is tied to this extremely intense El Nino, aren't the last 14 days, definitionally, an aberration from the norm and therefore not something we should think of as representing a climate catastrophe of heat.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1078.58,
+        "e": 1100.07
+       }
+      },
+      {
+       "en": "There's no question that El Nino has helped push overall global temperatures over this line.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1100.64,
+        "e": 1107.25
+       }
+      },
+      {
+       "en": "But it's important to note that that's not the only thing going on right now.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1107.46,
+        "e": 1112.23
+       }
+      },
+      {
+       "en": "Even before El Nino kicked in, 2026 was on track to be one of the warmest years in history on top of that.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1112.0,
+        "e": 1120.91
+       }
+      },
+      {
+       "en": "Right now we've got this really anomalous and somewhat unexplained burst of heat in the Arctic.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1120.8,
+        "e": 1128.69
+       }
+      },
+      {
+       "en": "That's not necessarily El Nino, but again, it's these layers of effects that is now creating truly record warmth.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1128.78,
+        "e": 1137.63
+       }
+      },
+      {
+       "en": "So El Nino is not the sole driver of this heat.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1137.8,
+        "e": 1140.97
+       }
+      },
+      {
+       "en": "And many scientists believe that when El Nino subsides, we probably will see temperatures come down a bit.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1141.34,
+        "e": 1148.73
+       }
+      },
+      {
+       "en": "Nevertheless, they say this is just a preview of what we are likely to see in the years ahead.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1148.92,
+        "e": 1156.37
+       }
+      },
+      {
+       "en": "Well, you're kind of circling what I think is a pretty important question that anyone listening to this conversation is going to have at this point, which is just how much the underlying warming of our planet makes an El Nino worse.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1156.5,
+        "e": 1173.69
+       }
+      },
+      {
+       "en": "A very relevant question because El Nino's come pretty frequently in our world and the debate in the scientific community rages and there doesn't seem to be a lot of certainty about whether warming temperatures make El Nino's worse, correct?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1173.64,
+        "e": 1191.13
+       }
+      },
+      {
+       "en": "It remains an open question.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1191.48,
+        "e": 1193.63
+       }
+      },
+      {
+       "en": "However, I think it's important to note that there have been recent studies that suggest the answer is yes.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1193.8,
+        "e": 1200.15
+       }
+      },
+      {
+       "en": "Overall, global warming is making El Nino's stronger and is even making this specific El Nino stronger.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1200.8,
+        "e": 1207.91
+       }
+      },
+      {
+       "en": "So there are different ways to calculate this, but one way that scientists did it was by actually looking at coral records.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1208.06,
+        "e": 1215.17
+       }
+      },
+      {
+       "en": "And what they found was that over the last 50 years or so, the El Nino's have been getting stronger on balance.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1215.36,
+        "e": 1223.05
+       }
+      },
+      {
+       "en": "And that coincides with these 50 years where the real effects of human -caused global warming have started to be felt in the atmosphere.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1223.16,
+        "e": 1233.33
+       }
+      },
+      {
+       "en": "Another study just came out recently from the University of Melbourne in Australia and they claim to have established a direct link between overall warming and this specific El Nino and its intensity.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1233.34,
+        "e": 1248.21
+       }
+      },
+      {
+       "en": "So yes, I don't think the science is entirely settled, but on balance, there are signs that are starting to point to yes, there is absolutely a relationship, which if there is a relationship and if it becomes more and more apparent that there is, makes the idea of this as an aberration feel like it's less of an aberration.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1247.86,
+        "e": 1269.61
+       }
+      },
+      {
+       "en": "To bring it back to the retail CEOs, if I may, Michael.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1269.88,
+        "e": 1273.21
+       }
+      },
+      {
+       "en": "Unintuitively, yes. Well, this is why it came to mind because one of the astonishing things I read in all of their comments in their calls with investors was that they are preparing their companies for more intense and more frequent El Nino's.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1274.0,
+        "e": 1291.33
+       }
+      },
+      {
+       "en": "Even if the science isn't settled, businesses around the world fascinating are acting like it is that El Nino's will be more intense and that in many people's minds, this is inescapably entangled with our warming climate.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1291.06,
+        "e": 1308.21
+       }
+      },
+      {
+       "en": "If we're going to see more and more extreme El Nino's, the whole world needs to get ready.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1308.26,
+        "e": 1313.87
+       }
+      },
+      {
+       "en": "Right. There's something of an irony to this moment, which is that just as this El Nino is striking, so much of the world, especially here in the United States, has decided to de -emphasize the question of climate and all the policies around it.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1313.94,
+        "e": 1333.65
+       }
+      },
+      {
+       "en": "For the last two years under the Trump administration, we've seen the federal government truly turn its back on efforts to reduce emissions in this country.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1333.66,
+        "e": 1342.75
+       }
+      },
+      {
+       "en": "We've seen the Trump administration, stymie the clean energy industry, try to promote fossil fuels and pull out of international efforts to address climate change.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1342.94,
+        "e": 1353.21
+       }
+      },
+      {
+       "en": "On top of that, Democrats have obviously swept to power in Congress.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1353.28,
+        "e": 1357.99
+       }
+      },
+      {
+       "en": "However, they did not emphasize the issue of climate on the campaign.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1358.44,
+        "e": 1362.57
+       }
+      },
+      {
+       "en": "Not even a little.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1362.46,
+        "e": 1363.41
+       }
+      },
+      {
+       "en": "Not even a little.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1363.62,
+        "e": 1364.53
+       }
+      },
+      {
+       "en": "And in fact, we just saw Democrats and Republicans come together to pass this permitting bill, which, yes, many say will allow for the speedier construction of things like solar panels and wind farms, but is also going to enable the massive build out of additional fossil fuel infrastructure.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1364.38,
+        "e": 1385.75
+       }
+      },
+      {
+       "en": "And that's a scenario that's getting mirrored around the world.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1385.87,
+        "e": 1389.37
+       }
+      },
+      {
+       "en": "In Canada, Mark Carney, long a climate champion, is overseeing a vast build out of Canada's natural gas infrastructure.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1389.32,
+        "e": 1397.43
+       }
+      },
+      {
+       "en": "I was just a couple of weeks ago in Turkey at the United Nations climate summit.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1397.68,
+        "e": 1402.11
+       }
+      },
+      {
+       "en": "And that event, for the first time in a long time, ended without any resolution.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1402.3,
+        "e": 1408.95
+       }
+      },
+      {
+       "en": "And it was because companies, and especially fossil fuel producers, could not agree on a path forward on how to address this issue that truly is affecting all of us as we can see.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1409.02,
+        "e": 1422.83
+       }
+      },
+      {
+       "en": "Well, on that extremely unhappy note, I just want to end by acknowledging that this El Nino is not over.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1424.04,
+        "e": 1434.71
+       }
+      },
+      {
+       "en": "In fact, it still has a fair amount of road left to travel.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1434.66,
+        "e": 1438.13
+       }
+      },
+      {
+       "en": "So just briefly tell us where we are in the course of this El Nino and where it goes next and how prepared we are or aren't for the rest of it.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1438.22,
+        "e": 1450.13
+       }
+      },
+      {
+       "en": "Well, it's not over yet.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1450.52,
+        "e": 1451.69
+       }
+      },
+      {
+       "en": "There's no question about that.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1451.74,
+        "e": 1453.23
+       }
+      },
+      {
+       "en": "The World Meteorological Organization just recently said that this El Nino is expected to peak in December or January, but emphasized that the impacts will continue well beyond that, well into 2027.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1453.14,
+        "e": 1468.93
+       }
+      },
+      {
+       "en": "And this is going to continue to scramble weather patterns, to create extreme precipitation, to create intense drought all over the world for the next many months to come.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1469.01,
+        "e": 1481.63
+       }
+      },
+      {
+       "en": "Are we prepared?",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1481.96,
+        "e": 1482.95
+       }
+      },
+      {
+       "en": "I don't think anyone is prepared for this.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1483.06,
+        "e": 1485.85
+       }
+      },
+      {
+       "en": "These storms are too powerful for us to fully prepare for them.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1485.88,
+        "e": 1491.13
+       }
+      },
+      {
+       "en": "El Nino, as a climate phenomenon, is one of the potent forces on the planet right now.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1491.2,
+        "e": 1500.1
+       }
+      },
+      {
+       "en": "And so even our best laid plans, I think, are not going to entirely prepare us for what comes next.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1500.47,
+        "e": 1507.54
+       }
+      },
+      {
+       "en": "You're saying there really isn't a way to El Nino proof your community.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1507.47,
+        "e": 1514.2
+       }
+      },
+      {
+       "en": "You can do your best, but you're not going to stop this from happening at this point.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1514.35,
+        "e": 1518.8
+       }
+      },
+      {
+       "en": "We have to learn how to get through it together.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1519.17,
+        "e": 1521.62
+       }
+      },
+      {
+       "en": "And then even when the El Nino officially ends, as I recall from previously talking about this, the next summer, the heat sticks around and we get these often record breaking summer heat waves.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1522.33,
+        "e": 1537.46
+       }
+      },
+      {
+       "en": "Forecasters are watching very closely.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1537.63,
+        "e": 1540.12
+       }
+      },
+      {
+       "en": "And what they say is all that heat from El Nino that's been released from the Pacific Ocean and is now coursing through the atmosphere, having that wrecking ball effect is going to push up temperatures well into next year.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1540.21,
+        "e": 1554.44
+       }
+      },
+      {
+       "en": "And likely make 2027 the hottest year in modern history.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1555.51,
+        "e": 1560.32
+       }
+      },
+      {
+       "en": "And the question I think we all need to be watching very closely is whether the next El Nino is weaker than this one.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1561.31,
+        "e": 1569.5
+       }
+      },
+      {
+       "en": "I think we should all hope so.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1569.41,
+        "e": 1570.82
+       }
+      },
+      {
+       "en": "Whether it's just as strong, we know that would be a problem or whether, and let's hope this is not the case, it's actually even more powerful than this one.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1570.95,
+        "e": 1581.1
+       }
+      },
+      {
+       "en": "David, appreciate your time.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1584.29,
+        "e": 1586.52
+       }
+      },
+      {
+       "en": "Thanks for having me.",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1586.49,
+        "e": 1587.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3s",
+   "title": "⑥ Part 3 口說",
+   "cont": "連續播放跟讀句",
+   "blocks": [
+    {
+     "h": "跟讀（Shadowing）　先聽 🎧 原聲，再按 🔊 慢速比對，最後自己跟著說",
+     "type": "list",
+     "items": [
+      {
+       "en": "And I know that's a mouthful, but just to unpack it, it means that these past two weeks have been literally the warmest stretch of period in the last several thousand years on this planet.",
+       "zh": "解釋複雜概念的好用開頭：I know that's a mouthful, but just to unpack it, …",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 939.05,
+        "e": 957.52
+       }
+      },
+      {
+       "en": "It remains an open question.",
+       "zh": "remains 和 an 連讀",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1191.43,
+        "e": 1193.68
+       }
+      },
+      {
+       "en": "I don't think the science is entirely settled, but on balance, there are signs that are starting to point to yes.",
+       "zh": "先讓步再表達看法：I don't think … but on balance …",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1248.77,
+        "e": 1255.58
+       }
+      },
+      {
+       "en": "Well, on that extremely unhappy note, I just want to end by acknowledging that this El Niño is not over.",
+       "zh": "on that (happy/unhappy) note 用來轉換或結束話題",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1423.99,
+        "e": 1434.76
+       }
+      },
+      {
+       "en": "I don't think anyone is prepared for this.",
+       "zh": "prepared 重音在第二音節",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1483.01,
+        "e": 1485.9
+       }
+      },
+      {
+       "en": "I think we should all hope so.",
+       "zh": "簡短表態",
+       "orig": {
+        "f": "orig/ep.mp3",
+        "s": 1569.36,
+        "e": 1570.87
+       }
+      }
+     ]
+    },
+    {
+     "h": "實用說法",
+     "type": "text",
+     "html": "<p class=\"small\"><b>that's a mouthful</b> 這話很拗口／很長　｜　<b>unpack (an idea)</b> 拆解、說明清楚　｜　<b>on balance</b> 整體權衡下來　｜　<b>be on track to</b> 照目前情況會…　｜　<b>kick in</b> 開始生效　｜　<b>an aberration (from the norm)</b> 異常、偏離常態　｜　<b>the science is (not) settled</b> 科學上（尚）無定論　｜　<b>on that note</b> 說到這裡（轉換或結束話題）</p>"
+    },
+    {
+     "type": "list",
+     "items": [
+      {
+       "en": "Pre-industrial levels — I know, that's a mouthful.",
+       "hl": "that's a mouthful",
+       "zh": "這話很拗口／很長"
+      },
+      {
+       "en": "Let me unpack that a little.",
+       "hl": "unpack",
+       "zh": "拆解、說明清楚"
+      },
+      {
+       "en": "On balance, I think the plan is a good one.",
+       "hl": "on balance",
+       "zh": "整體權衡下來"
+      },
+      {
+       "en": "We are on track to finish the project by Friday.",
+       "hl": "be on track to",
+       "zh": "照目前情況會…"
+      },
+      {
+       "en": "The medicine should kick in in about twenty minutes.",
+       "hl": "kick in",
+       "zh": "開始生效"
+      },
+      {
+       "en": "Last year's bad results were an aberration.",
+       "hl": "an aberration",
+       "zh": "異常、偏離常態"
+      },
+      {
+       "en": "The science isn't settled yet, but the evidence is growing.",
+       "hl": "the science is",
+       "zh": "科學上（尚）無定論"
+      },
+      {
+       "en": "On that note, let's take a short break.",
+       "hl": "on that note",
+       "zh": "說到這裡（轉換或結束話題）"
+      }
+     ]
+    },
+    {
+     "h": "重述（Retell）　先自己說一次（可以錄音），再看範例",
+     "type": "qa",
+     "hide": true,
+     "hideLabel": "看範例",
+     "items": [
+      {
+       "q": "Summarize Part 3 in 4 sentences: the 2°C record, the debate, and what comes next.",
+       "as": [
+        {
+         "en": "For fourteen days in a row, average global temperatures have been more than two degrees Celsius above pre-industrial levels — the limit countries tried to avoid in the Paris Agreement."
+        },
+        {
+         "en": "El Niño is part of the reason, but the year was already very warm and there is also unexplained heat in the Arctic."
+        },
+        {
+         "en": "Scientists haven't fully agreed on whether global warming makes El Niños stronger, but recent studies suggest it does, and businesses are already preparing for stronger and more frequent El Niños."
+        },
+        {
+         "en": "The El Niño should peak in December or January, but its effects will continue into 2027, which could be the hottest year in modern history."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": "討論題　用 2–3 句回答",
+     "type": "qa",
+     "hide": true,
+     "num": true,
+     "hideLabel": "看示範回答",
+     "note": "示範回答是我寫的，只是其中一種說法。",
+     "items": [
+      {
+       "q": "David says there isn't really a way to \"El Niño-proof\" your community. Do you agree?",
+       "as": [
+        {
+         "en": "I mostly agree. You can build better sea walls, drainage systems and warning systems, but you cannot stop the storms or the heat. The best we can do is reduce the damage and help each other recover."
+        }
+       ]
+      },
+      {
+       "q": "Should individuals change their lifestyle because of climate change? What could you do?",
+       "as": [
+        {
+         "en": "I think individual changes help a little, like using public transport, wasting less food and saving electricity. But the biggest changes need to come from governments and companies, for example in energy policy."
+        }
+       ]
+      },
+      {
+       "q": "Michael asks whether the last fourteen days are just an \"aberration\". How would you answer him?",
+       "as": [
+        {
+         "en": "I'd say it's partly an aberration, because El Niño pushed temperatures up. But the long-term trend is clearly upward, so it's also a preview of what normal could look like in the future."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "vocabTitle": "⑦ 單字",
+ "vocab": [
+  {
+   "group": "本集單字（46 個）",
+   "words": [
+    {
+     "w": "intensify",
+     "pos": "v.",
+     "zh": "加劇、增強",
+     "ex": "It is only expected to intensify.",
+     "exzh": ""
+    },
+    {
+     "w": "haze",
+     "pos": "n.",
+     "zh": "霧霾",
+     "ex": "Covering the region in a toxic haze.",
+     "exzh": ""
+    },
+    {
+     "w": "mudslide",
+     "pos": "n.",
+     "zh": "土石流",
+     "ex": "Dozens of people have been killed in the flooding and mudslides.",
+     "exzh": ""
+    },
+    {
+     "w": "harbinger",
+     "pos": "n.",
+     "zh": "預兆",
+     "ex": "It could be a harbinger of things to come.",
+     "exzh": ""
+    },
+    {
+     "w": "superlative",
+     "pos": "n.",
+     "zh": "最高級的形容詞（極致的讚美／形容）",
+     "ex": "We are running out of superlatives.",
+     "exzh": ""
+    },
+    {
+     "w": "calamitous",
+     "pos": "adj.",
+     "zh": "災難性的（calamitousness n.）",
+     "ex": "Was our prediction of its calamitousness accurate?",
+     "exzh": ""
+    },
+    {
+     "w": "forecast",
+     "pos": "n./v.",
+     "zh": "預報、預測（forecaster 預報員）",
+     "ex": "It was quite literally a forecast.",
+     "exzh": ""
+    },
+    {
+     "w": "upwelling",
+     "pos": "n.",
+     "zh": "湧升（海水上湧）",
+     "ex": "El Nino is this upwelling of heat.",
+     "exzh": ""
+    },
+    {
+     "w": "cascading",
+     "pos": "adj.",
+     "zh": "連鎖的、一連串的",
+     "ex": "This cascading impact of anomalous extreme weather.",
+     "exzh": ""
+    },
+    {
+     "w": "anomalous",
+     "pos": "adj.",
+     "zh": "異常的",
+     "ex": "anomalous extreme weather",
+     "exzh": ""
+    },
+    {
+     "w": "drought",
+     "pos": "n.",
+     "zh": "乾旱",
+     "ex": "Indonesia was suffering from incredible drought.",
+     "exzh": ""
+    },
+    {
+     "w": "confounding",
+     "pos": "adj.",
+     "zh": "令人困惑的",
+     "ex": "What's always a little bit confounding about El Ninos ...",
+     "exzh": ""
+    },
+    {
+     "w": "deprive",
+     "pos": "v.",
+     "zh": "剝奪（deprive A of B）",
+     "ex": "It will deprive those places of their normal moisture.",
+     "exzh": ""
+    },
+    {
+     "w": "scramble",
+     "pos": "v.",
+     "zh": "打亂",
+     "ex": "El Nino sort of scrambles weather systems.",
+     "exzh": ""
+    },
+    {
+     "w": "pummel",
+     "pos": "v.",
+     "zh": "猛烈打擊",
+     "ex": "California has been absolutely pummeled with record storms.",
+     "exzh": ""
+    },
+    {
+     "w": "pier",
+     "pos": "n.",
+     "zh": "碼頭、棧橋",
+     "ex": "Piers have been collapsing.",
+     "exzh": ""
+    },
+    {
+     "w": "crumble",
+     "pos": "v.",
+     "zh": "崩塌、碎裂",
+     "ex": "Homes are literally crumbling into the ocean.",
+     "exzh": ""
+    },
+    {
+     "w": "idyllic",
+     "pos": "adj.",
+     "zh": "田園詩般的、美好寧靜的",
+     "ex": "these beautiful, idyllic homes",
+     "exzh": ""
+    },
+    {
+     "w": "amplify",
+     "pos": "v.",
+     "zh": "放大、增強",
+     "ex": "an amplifying factor on top of other natural systems",
+     "exzh": ""
+    },
+    {
+     "w": "thermal expansion",
+     "pos": "n.",
+     "zh": "熱膨脹",
+     "ex": "It's something called thermal expansion.",
+     "exzh": ""
+    },
+    {
+     "w": "atmospheric river",
+     "pos": "n.",
+     "zh": "大氣河（帶來大量降雨的水氣帶）",
+     "ex": "Los Angeles was hit with this atmospheric river.",
+     "exzh": ""
+    },
+    {
+     "w": "infrastructure",
+     "pos": "n.",
+     "zh": "基礎建設",
+     "ex": "real catastrophic damage to infrastructure",
+     "exzh": ""
+    },
+    {
+     "w": "fishery",
+     "pos": "n.",
+     "zh": "漁場、漁業",
+     "ex": "the single largest global commercial fishery by weight",
+     "exzh": ""
+    },
+    {
+     "w": "sustainable",
+     "pos": "adj.",
+     "zh": "可永續的",
+     "ex": "a massive and normally quite sustainable fishery",
+     "exzh": ""
+    },
+    {
+     "w": "supply chain",
+     "pos": "n.",
+     "zh": "供應鏈",
+     "ex": "They are central to all sorts of global supply chains.",
+     "exzh": ""
+    },
+    {
+     "w": "quota",
+     "pos": "n.",
+     "zh": "配額",
+     "ex": "They couldn't even make twenty five percent of their quota.",
+     "exzh": ""
+    },
+    {
+     "w": "plankton",
+     "pos": "n.",
+     "zh": "浮游生物",
+     "ex": "The anchoveta followed the plankton down to the cooler waters.",
+     "exzh": ""
+    },
+    {
+     "w": "decimate",
+     "pos": "v.",
+     "zh": "大量摧毀",
+     "ex": "It's basically decimated a pillar of the Peruvian economy.",
+     "exzh": ""
+    },
+    {
+     "w": "arid",
+     "pos": "adj.",
+     "zh": "乾燥的",
+     "ex": "It is as arid as arid can be.",
+     "exzh": ""
+    },
+    {
+     "w": "vibrant",
+     "pos": "adj.",
+     "zh": "鮮豔的、充滿活力的",
+     "ex": "some of the most vibrant wildflowers you've ever seen",
+     "exzh": ""
+    },
+    {
+     "w": "torrential",
+     "pos": "adj.",
+     "zh": "傾盆的（雨）",
+     "ex": "torrential rainfall",
+     "exzh": ""
+    },
+    {
+     "w": "hibernation",
+     "pos": "n.",
+     "zh": "冬眠、休眠",
+     "ex": "The chestnut tree is normally in hibernation this time of year.",
+     "exzh": ""
+    },
+    {
+     "w": "wreak havoc",
+     "pos": "v. phr.",
+     "zh": "造成嚴重破壞",
+     "ex": "It seems to be wreaking havoc.",
+     "exzh": ""
+    },
+    {
+     "w": "pre-industrial",
+     "pos": "adj.",
+     "zh": "工業化前的",
+     "ex": "two degrees Celsius above pre-industrial levels",
+     "exzh": ""
+    },
+    {
+     "w": "threshold",
+     "pos": "n.",
+     "zh": "門檻",
+     "ex": "the 1.5 degree threshold",
+     "exzh": ""
+    },
+    {
+     "w": "pledge",
+     "pos": "v./n.",
+     "zh": "承諾、保證",
+     "ex": "Countries pledged to keep global temperatures below two degrees.",
+     "exzh": ""
+    },
+    {
+     "w": "mantra",
+     "pos": "n.",
+     "zh": "口號、信條",
+     "ex": "That was the mantra for the last decade.",
+     "exzh": ""
+    },
+    {
+     "w": "breach",
+     "pos": "v.",
+     "zh": "突破、違反",
+     "ex": "The 2 degrees threshold will officially be breached.",
+     "exzh": ""
+    },
+    {
+     "w": "aberration",
+     "pos": "n.",
+     "zh": "異常、偏離常態",
+     "ex": "an aberration from the norm",
+     "exzh": ""
+    },
+    {
+     "w": "subside",
+     "pos": "v.",
+     "zh": "減弱、消退",
+     "ex": "When El Nino subsides, temperatures will come down a bit.",
+     "exzh": ""
+    },
+    {
+     "w": "coincide",
+     "pos": "v.",
+     "zh": "同時發生、一致",
+     "ex": "That coincides with these fifty years.",
+     "exzh": ""
+    },
+    {
+     "w": "stymie",
+     "pos": "v.",
+     "zh": "阻礙",
+     "ex": "stymie the clean energy industry",
+     "exzh": ""
+    },
+    {
+     "w": "fossil fuel",
+     "pos": "n.",
+     "zh": "化石燃料",
+     "ex": "try to promote fossil fuels",
+     "exzh": ""
+    },
+    {
+     "w": "precipitation",
+     "pos": "n.",
+     "zh": "降水（雨、雪）",
+     "ex": "to create extreme precipitation",
+     "exzh": ""
+    },
+    {
+     "w": "potent",
+     "pos": "adj.",
+     "zh": "強大的、有力的",
+     "ex": "one of the most potent forces on the planet",
+     "exzh": ""
+    },
+    {
+     "w": "peak",
+     "pos": "v.",
+     "zh": "達到高峰",
+     "ex": "This El Nino is expected to peak in December or January.",
+     "exzh": ""
+    }
+   ]
+  }
+ ],
+ "quizzes": []
+}

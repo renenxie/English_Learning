@@ -33,7 +33,8 @@ for sec in D.get('sections', []):
     for b in sec.get('blocks', []):
         t = b.get('type')
         if t == 'list':
-            texts += [i['en'] for i in b['items']]
+            if not b.get('noTts'):
+                texts += [i['en'] for i in b['items']]
         elif t == 'qa':
             for i in b['items']:
                 texts += [i['q']] + [(a['en'] if isinstance(a, dict) else a) for a in i.get('as', [])]
