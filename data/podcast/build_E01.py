@@ -322,16 +322,19 @@ KEYS = sorted([k for k in GLOSS if len(k) > 3], key=len, reverse=True)
 
 
 def mark_terms(t, used):
+    """wrap glossary terms; use placeholders so later (shorter) terms never match inside earlier tips"""
+    slots = []
     for k in KEYS:
         if k.lower() in used: continue
         base = k.replace('sb ', '').replace(' sth', '').replace('(an idea)', '').replace("one's ", '').replace(' (on)', '').replace(' (and on)', '').replace(' (from the norm)', '').strip()
         pat = re.escape(base) if ' ' in base else re.escape(base) + r'\w*'
-        m = re.search(r'(?<![\w>"=])(' + pat + r')(?![^<]*>)', t, re.I)
-        if m:
+        m = re.search(r'(?<![\w\x00])(' + pat + r')(?![\w\x00]*\x01)', t, re.I)
+        if m and '\x00' not in m.group(1) and '\x01' not in m.group(1):
             used.add(k.lower())
             tip = '<b>' + H_.escape(k) + '</b>　' + H_.escape(GLOSS[k])
-            t = t[:m.start()] + '<span class="tp" data-tip="' + tip.replace('"', '&quot;') + '">' + m.group(1) + '</span>' + t[m.end():]
-    return t
+            slots.append('<span class="tp" data-tip="' + tip.replace('"', '&quot;') + '">' + m.group(1) + '</span>')
+            t = t[:m.start()] + '\x00%d\x01' % (len(slots) - 1) + t[m.end():]
+    return re.sub(r'\x00(\d+)\x01', lambda m: slots[int(m.group(1))], t)
 
 
 def paras(t0, t1, n):
