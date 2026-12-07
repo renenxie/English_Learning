@@ -132,6 +132,11 @@ table.pat th{background:#efede7;font-size:13px;color:var(--mute)}
 .notes .s{color:var(--ok);font-size:13px}
 .notes .e{font-family:Georgia,serif;font-size:15px;color:#333}
 .speed{position:fixed;right:16px;bottom:16px;background:var(--ink);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;z-index:20;display:flex;gap:8px;align-items:center}
+.chunk{margin:16px 0 6px;padding-top:10px;border-top:1px dashed var(--line)} .chunk:first-child{border:0;padding-top:0}
+.chunk .ob{width:auto;height:auto;padding:5px 14px;border-radius:999px;font-size:14px}
+.transport{position:fixed;right:16px;bottom:62px;background:var(--ink);border-radius:999px;padding:4px 10px;z-index:20;display:flex;gap:4px}
+.transport button{background:transparent;color:#fff;border:0;cursor:pointer;font-size:14px;padding:4px 10px;border-radius:999px}
+.transport button:active{background:#444}
 .speed button{background:transparent;color:#aaa;border:0;cursor:pointer;font-size:13px}
 .speed button.act{color:#fff;font-weight:700;text-decoration:underline}
 </style>
@@ -147,6 +152,7 @@ table.pat th{background:#efede7;font-size:13px;color:var(--mute)}
 <nav id="nav"></nav>
 <main id="main"></main>
 </div>
+<div class="transport"><button data-t="-5" title="後退 5 秒">⏪ 5s</button><button data-t="0" title="暫停／繼續">⏯</button><button data-t="5" title="快進 5 秒">5s ⏩</button></div>
 <div class="speed">🔊 速度 <button data-r="0.6">0.6×</button><button data-r="0.8">0.8×</button><button data-r="1" class="act">1×</button><button data-r="1.25">1.25×</button><button data-r="1.5">1.5×</button></div>
 
 <script>
@@ -163,8 +169,9 @@ var origDone=null, listTimer=null;
 function origFinish(){orig.pause(); origEnd=null; var d=origDone; origDone=null; if(d) d(); else if(curBtn){curBtn.classList.remove('on');curBtn=null}}
 orig.addEventListener('timeupdate',function(){if(origEnd!==null&&orig.currentTime>=origEnd) origFinish()});
 orig.addEventListener('ended',origFinish);
-function loadPlay(o,done){origDone=done||null;
-  var go=function(){orig.currentTime=o.s||0; origEnd=(o.e&&o.e<90)?o.e:null; orig.playbackRate=rate; orig.play().catch(function(){origFinish()})};
+var origStart=0, lastMedia=null;
+function loadPlay(o,done){origDone=done||null; lastMedia=orig;
+  var go=function(){orig.currentTime=o.s||0; origStart=o.s||0; origEnd=(o.e&&o.e<998)?o.e:null; orig.playbackRate=rate; orig.play().catch(function(){origFinish()})};
   if(orig.getAttribute('src')!==o.f){orig.src=o.f; orig.addEventListener('loadedmetadata',go,{once:true}); orig.load()} else go();}
 function playOrig(o,btn){var same=(curBtn===btn); stopAll(); if(same)return; curBtn=btn; btn.classList.add('on'); loadPlay(o,null)}
 // 連續播放：依序播放多段原音，每題之間留作答時間
@@ -179,7 +186,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.ob'); if(
 function stopAll(){player.pause(); if(typeof orig!=='undefined'){origDone=null; orig.pause(); origEnd=null; clearTimeout(listTimer)} queue=[]; if('speechSynthesis' in window) speechSynthesis.cancel(); if(curBtn){curBtn.classList.remove('on');curBtn=null}}
 function playOne(text,done){
   var f=TTS[norm(text)];
-  if(f){player.src='audio/'+f; player.playbackRate=rate; player.onended=done; player.onerror=done; player.play().catch(done); return}
+  if(f){lastMedia=player; player.src='audio/'+f; player.playbackRate=rate; player.onended=done; player.onerror=done; player.play().catch(done); return}
   if(!('speechSynthesis' in window)){done();return}
   var u=new SpeechSynthesisUtterance(norm(text)); u.lang='en-US'; u.rate=rate; u.onend=u.onerror=done; speechSynthesis.speak(u);
 }
@@ -414,6 +421,14 @@ document.querySelectorAll('.qa .showa').forEach(function(b){b.addEventListener('
 if(document.getElementById('vwrap')){document.getElementById('hidezh').addEventListener('click',function(){document.getElementById('vwrap').classList.toggle('hidezh');this.classList.toggle('solid')});
 document.getElementById('vwrap').addEventListener('click',function(e){var v=e.target.closest('.v'); if(v&&!e.target.closest('.spk')) v.classList.toggle('peek')});
 document.getElementById('playwords').addEventListener('click',function(){var t=[];D.vocab.forEach(function(g){g.words.forEach(function(w){t.push(w.w)})});playSeq(t,this)});}
+
+// transport: back 5s / pause-resume / forward 5s on whatever is playing now
+document.querySelectorAll('.transport button').forEach(function(b){b.addEventListener('click',function(){
+  var m=lastMedia; if(!m||!m.src) return; var t=parseFloat(b.dataset.t);
+  if(t===0){ if(!curBtn) return; if(m.paused) m.play().catch(function(){}); else m.pause(); return }
+  var lo=(m===orig)?origStart:0, hi=(m===orig&&origEnd)?origEnd:(m.duration||1e9);
+  m.currentTime=Math.max(lo,Math.min(hi-0.2,m.currentTime+t));
+})});
 
 // speed
 var sb=document.querySelectorAll('.speed button');

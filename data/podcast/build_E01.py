@@ -349,7 +349,8 @@ def paras(t0, t1, n):
     for txt, a, b in sents:
         txt = txt.replace('Bavaro', 'Barbaro').replace('Gillis', 'Gelles')
         if para and (a - last > 1.0 or len(para) >= 5):
-            out.append(para); para = []
+            out.append((para, pstart, last)); para = []
+        if not para: pstart = a
         e = H_.escape(txt, quote=False)
         e = mark_terms(e, used)
         for i, (q, ex) in enumerate(HARD[n]):
@@ -359,13 +360,24 @@ def paras(t0, t1, n):
                 hard[i] = 1
                 tip = ('<b>句型解析</b>　' + ex).replace('"', '&quot;')
                 e = '<span class="hs" data-tip="' + tip + '">' + e + '</span>'
-                if b >= he_ - 0.6:
-                    e += '<button class="ob" type="button" data-o=\'' + json.dumps({'f': AUD, 's': hs_, 'e': he_}) + '\' title="原版音檔">🎧</button>'
         para.append(e); last = b
-    if para: out.append(para)
+    if para: out.append((para, pstart, last))
     miss = [HARD[n][i][0][:40] for i, v in hard.items() if v is None]
     if miss: print('HARD NOT FOUND', n, miss, file=sys.stderr)
-    return ''.join('<p>' + ' '.join(p_) + '</p>' for p_ in out)
+    # three chunks of roughly equal length, cut at paragraph boundaries
+    tot = t1 - t0; html = []; k = 0
+    bounds = [t0 + tot / 3, t0 + 2 * tot / 3, 1e9]
+    groups = [[], [], []]
+    for para_, ps, pe in out:
+        while k < 2 and ps >= bounds[k]: k += 1
+        groups[k].append((para_, ps, pe))
+    for gi, g in enumerate(groups):
+        if not g: continue
+        gs, ge = g[0][1], g[-1][2]
+        o = {'f': AUD, 's': round(max(0, gs - 0.3), 2), 'e': round(ge + 0.4, 2)}
+        html.append('<div class="chunk"><button class="ob" type="button" data-o=\'' + json.dumps(o) + '\'>▶ 第 %d / 3 小段　%s–%s</button></div>' % (gi + 1, mmss(gs), mmss(ge)))
+        html += ['<p>' + ' '.join(p_) + '</p>' for p_, ps, pe in g]
+    return ''.join(html)
 
 
 def build_part(n, p):
@@ -378,7 +390,7 @@ def build_part(n, p):
                 {'h': '🎧 播放這一段', 'type': 'script', 'open': True, 'title': '原版音檔 %s–%s' % (mmss(t0), mmss(t1)), 'orig': {'f': AUD, 's': t0, 'e': t1}, 'lines': []},
                 {'h': '理解題', 'type': 'mc', 'qs': mc(p['mc'])},
                 {'h': '聽寫填空　每句旁邊的 🎧 只播那一句', 'type': 'gap', 'items': gap(p['gap'], after)},
-                {'h': '逐字稿', 'fold': '展開逐字稿', 'type': 'text', 'html': '<p class="small" style="margin-top:0">點 <span class="tp">黃色的字</span> 看單字／片語解釋，點 <span class="hs">畫底線的句子</span> 看句型解析，旁邊的 🎧 播那一句原聲。</p><div class="passage">' + paras(t0, t1, n) + '</div>'},
+                {'h': '逐字稿', 'fold': '展開逐字稿', 'type': 'text', 'html': '<p class="small" style="margin-top:0">點 <span class="tp">黃色的字</span> 看單字／片語解釋，點 <span class="hs">畫底線的句子</span> 看句型解析，每一小段上方的按鈕播放那一段原聲。</p><div class="passage">' + paras(t0, t1, n) + '</div>'},
             ]}
     ssec = {'id': 'p%ds' % n, 'title': ['②', '④', '⑥'][n - 1] + ' ' + p['title'].split('　')[0] + ' 口說',
             'cont': '連續播放跟讀句',
