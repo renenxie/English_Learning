@@ -142,6 +142,31 @@ table.pat th{background:#efede7;font-size:13px;color:var(--mute)}
 .transport button:active{background:#444}
 .speed button{background:transparent;color:#aaa;border:0;cursor:pointer;font-size:13px}
 .speed button.act{color:#fff;font-weight:700;text-decoration:underline}
+.track{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:14px}
+.track .th{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.track .tno{font:700 13px -apple-system,sans-serif;background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.track .tt{font-weight:700;font-size:17px}
+.track .tzh{color:var(--mute);font-size:14px;margin:4px 0 6px}
+.track .tools{margin:6px 0}
+.track .tools .ob{padding:5px 14px;height:auto;border-radius:999px;font-size:14px}
+.track details{margin-top:6px}.track summary{cursor:pointer;font-size:14px;color:var(--acc)}
+.tline{display:flex;gap:6px;align-items:flex-start;padding:5px 0;border-bottom:1px dashed var(--line)}
+.tline:last-child{border-bottom:0}
+.tline .who{flex:0 0 auto;font:600 12px -apple-system,sans-serif;color:var(--mute);min-width:22px;padding-top:4px}
+.tline .tx{flex:1}
+.tline .ob{flex:0 0 auto;margin-top:2px}
+.tline .lz{display:block;color:var(--mute);font-size:13.5px}
+.tline.now{background:var(--hl);border-radius:6px}
+.rec{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--bad);border-radius:10px;padding:12px 16px;margin-bottom:12px}
+.rit{padding:8px 0;border-bottom:1px dashed var(--line)}.rit:last-child{border-bottom:0}
+.rit .rq{margin-bottom:4px}
+.rbtn{font:600 14px -apple-system,"PingFang TC",sans-serif;border:1px solid var(--bad);color:var(--bad);background:#fff;border-radius:999px;padding:4px 14px;cursor:pointer}
+.rbtn.on{background:var(--bad);color:#fff;animation:rpulse 1s infinite}
+@keyframes rpulse{50%{opacity:.6}}
+.rit audio{height:34px;vertical-align:middle;max-width:100%;margin-left:6px}
+.rst{font-size:12.5px;color:var(--mute);margin-left:6px}
+.rst.ok{color:var(--ok)}.rst.err{color:var(--bad)}
+.rhint{font-size:13.5px;color:var(--mute);margin-top:4px}
 </style>
 </head>
 <body>
@@ -171,6 +196,7 @@ var orig=new Audio(), origEnd=null;
 var origDone=null, listTimer=null;
 function origFinish(){orig.pause(); origEnd=null; var d=origDone; origDone=null; if(d) d(); else if(curBtn){curBtn.classList.remove('on');curBtn=null}}
 orig.addEventListener('timeupdate',function(){if(origEnd!==null&&orig.currentTime>=origEnd) origFinish()});
+orig.addEventListener('timeupdate',function(){var t=orig.currentTime,f=orig.getAttribute('src');document.querySelectorAll('.track[data-f="'+f+'"] .tline').forEach(function(l){l.classList.toggle('now',!orig.paused&&t>=+l.dataset.s&&t<+l.dataset.e&&(origEnd===null||origEnd-origStart>30))})});
 orig.addEventListener('ended',origFinish);
 var origStart=0, lastMedia=null;
 function loadPlay(o,done){origDone=done||null; lastMedia=orig;
@@ -279,6 +305,13 @@ function renderBlocks(s){
         h+='<div class="mi" data-a="'+b.ans[i]+'"><div class="ml"><span class="num">'+(b.nums?b.nums[i]:(i+1))+'.</span> <span class="en">'+esc(l)+'</span>'+(b.spkLeft!==false?spk(l):'')+(b.orig&&b.orig[i]?ob(b.orig[i]):'')+'</div><select class="msel"><option value="">選擇…</option>'+b.right.map(function(r,ri){return '<option value="'+ri+'">'+ML[ri]+'　'+esc(r.length>48?r.slice(0,46)+'…':r)+'</option>'}).join('')+'</select><div class="mexp">'+(b.e&&b.e[i]?b.e[i]:'')+'</div></div>';
       });
       h+='<div class="tools"><span class="score mres"></span><button class="btn mclear" type="button">清除重做</button></div></div>';
+    } else if(b.type==='track'){
+      h+='<div class="track" id="'+b.id+'" data-f="'+b.orig.f+'"><div class="th"><span class="tno">'+b.no+'</span><span class="tt">'+b.title+'</span></div>'+(b.zh?'<div class="tzh">'+b.zh+'</div>':'')+
+        '<div class="tools">'+ob(b.orig,'▶ 播放整段')+(b.dur?' <span class="small">'+b.dur+'</span>':'')+'</div>'+
+        (b.lines&&b.lines.length?'<details'+(b.open?' open':'')+'><summary>'+(b.open?'逐字稿':'逐字稿（先聽再看）')+'</summary>'+b.lines.map(function(l){return '<div class="tline" data-s="'+l.s+'" data-e="'+l.e+'">'+(l.who?'<span class="who">'+esc(l.who)+'</span>':'')+'<span class="tx"><span class="en">'+(l.html||esc(l.en))+'</span>'+(l.zh?'<span class="lz">'+l.zh+'</span>':'')+'</span>'+ob({f:b.orig.f,s:l.s,e:l.e})+'</div>'}).join('')+'</details>':'')+
+        (b.note?'<div class="small" style="margin-top:6px">'+b.note+'</div>':'')+'</div>';
+    } else if(b.type==='rec'){
+      h+='<div class="rec">'+(b.note?'<p class="small" style="margin-top:0">'+b.note+'</p>':'')+b.items.map(function(it){return '<div class="rit" data-rid="'+it.id+'"><div class="rq">'+(it.en?'<span class="en">'+esc(it.en)+'</span>':'')+(it.q?'<b>'+esc(it.q)+'</b>':'')+(it.orig?ob(it.orig):'')+(it.zh?' <span class="zh">'+it.zh+'</span>':'')+'</div>'+(it.hint?'<div class="rhint">'+it.hint+'</div>':'')+'<div style="margin-top:6px"><button class="rbtn" type="button">● 錄音</button><span class="rbox"></span><span class="rst"></span></div></div>'}).join('')+'</div>';
     } else if(b.type==='script'){
       h+='<details class="script"'+(b.open?' open':'')+'><summary>'+(b.title||'錄音稿')+'</summary>'+(b.orig?'<div class="tools">'+ob(b.orig,'▶ 播放原版音檔')+'</div>':'')+b.lines.map(lineHtml).join('')+(b.zh?'<div class="small" style="margin-top:6px">'+b.zh+'</div>':'')+'</details>';
     } else if(b.type==='passage'){
@@ -356,6 +389,46 @@ document.getElementById('main').innerHTML=html;
   var pr=[].map.call(document.querySelectorAll('#p3 .mc'),function(el,i){return {o:P.practice[i].orig,el:el}}).filter(function(x){return x.o});
   addCont('p3',pr,'連續播放全部（第 1→'+pr.length+' 題）');}
   (D.sections||[]).forEach(function(s){ if(!s.cont) return; var it=[].map.call(document.querySelectorAll('#'+s.id+' [data-cont]'),function(el){return {o:JSON.parse(el.dataset.cont),el:el}}); addCont(s.id,it,s.cont===true?'連續播放全部':s.cont); });
+})();
+// ---- recording (rec blocks): record -> keep in IndexedDB -> upload to Google Drive via EL ----
+(function(){
+  if(!document.querySelector('.rit')) return;
+  var DIR=D.recDir||('English_Learning錄音/'+(D.prefix||'')+'/'+D.id), idb=null;
+  function db(){if(idb)return idb;idb=new Promise(function(res,rej){var r=indexedDB.open('el-rec',1);r.onupgradeneeded=function(){r.result.createObjectStore('rec')};r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)}});return idb}
+  function put(k,v){return db().then(function(d){return new Promise(function(res){var t=d.transaction('rec','readwrite');t.objectStore('rec').put(v,k);t.oncomplete=res})})}
+  function get(k){return db().then(function(d){return new Promise(function(res){var q=d.transaction('rec').objectStore('rec').get(k);q.onsuccess=function(){res(q.result)};q.onerror=function(){res(null)}})})}
+  function key(rid){return D.id+'/'+rid}
+  function mime(){var c=['audio/mp4','audio/webm;codecs=opus','audio/webm','audio/ogg'];for(var i=0;i<c.length;i++)if(window.MediaRecorder&&MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(c[i]))return c[i];return ''}
+  function ext(t){return /mp4|m4a/.test(t)?'m4a':/ogg/.test(t)?'ogg':'webm'}
+  function stamp(d){d=new Date(d);function p(n){return (n<10?'0':'')+n}return d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'-'+p(d.getHours())+p(d.getMinutes())}
+  function status(el,txt,cls){var s=el.querySelector('.rst');s.className='rst'+(cls?' '+cls:'');s.innerHTML=txt}
+  function show(el,rec){var box=el.querySelector('.rbox');if(box._url)URL.revokeObjectURL(box._url);box._url=URL.createObjectURL(rec.blob);box.innerHTML='<audio controls preload="metadata" src="'+box._url+'"></audio>';
+    if(rec.up) status(el,'☁ 已上傳 Drive','ok'); else if(!window.EL||!EL.clientId()) status(el,'已存在這個瀏覽器（雲端上傳還沒開啟）');
+    else status(el,'<button class="btn" type="button" data-up>上傳到 Drive</button>')}
+  function upload(el,rec){
+    if(!window.EL||!EL.clientId()){show(el,rec);return Promise.resolve()}
+    var go=function(){status(el,'上傳中…');var name=D.id+'_'+el.dataset.rid+'_'+stamp(rec.t)+'.'+ext(rec.type);
+      return EL.folder(DIR).then(function(fid){return EL.upload(name,rec.blob,fid,rec.type.split(';')[0])}).then(function(){rec.up=true;return put(key(el.dataset.rid),rec)}).then(function(){show(el,rec)})
+        .catch(function(e){if(e.message==='NOAUTH'){status(el,'<button class="btn" type="button" data-up>登入 Google 並上傳</button>')}else status(el,'上傳失敗（'+e.message+'）<button class="btn" type="button" data-up>重試</button>','err')})};
+    if(EL.signedIn()) return go();
+    status(el,'<button class="btn" type="button" data-up>登入 Google 並上傳</button>'); return Promise.resolve();
+  }
+  var mr=null,chunks=[],curEl=null,stream=null;
+  document.addEventListener('click',function(e){
+    var up=e.target.closest('[data-up]'); if(up){var el=up.closest('.rit');get(key(el.dataset.rid)).then(function(rec){if(!rec)return;var p=EL.signedIn()?Promise.resolve():EL.signIn();p.then(function(){upload(el,rec)}).catch(function(er){status(el,'登入失敗：'+er.message,'err')})});return}
+    var b=e.target.closest('.rbtn'); if(!b)return; var el=b.closest('.rit');
+    if(mr&&mr.state==='recording'){var same=curEl===el;mr.stop();if(same)return}
+    if(!navigator.mediaDevices||!window.MediaRecorder){alert('這個瀏覽器不支援錄音');return}
+    stopAll();
+    navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){stream=st;chunks=[];curEl=el;var t=mime();mr=t?new MediaRecorder(st,{mimeType:t}):new MediaRecorder(st);
+      mr.ondataavailable=function(ev){if(ev.data.size)chunks.push(ev.data)};
+      mr.onstop=function(){stream.getTracks().forEach(function(x){x.stop()});var bt=el.querySelector('.rbtn');bt.classList.remove('on');bt.textContent='● 重錄';
+        var type=mr.mimeType||t||'audio/webm',rec={blob:new Blob(chunks,{type:type}),type:type,t:Date.now(),up:false};
+        put(key(el.dataset.rid),rec).then(function(){show(el,rec);return upload(el,rec)})};
+      mr.start();b.classList.add('on');b.textContent='■ 停止';status(el,'錄音中…再按一次停止');
+    }).catch(function(er){alert('沒辦法使用麥克風：'+er.message)});
+  });
+  document.querySelectorAll('.rit').forEach(function(el){get(key(el.dataset.rid)).then(function(rec){if(rec){el.querySelector('.rbtn').textContent='● 重錄';show(el,rec)}})});
 })();
 document.getElementById('nav').innerHTML=secs.map(function(s){return '<a href="#'+s.id+'" data-id="'+s.id+'"'+(ls('sec:'+s.id)?' class="done"':'')+'>'+(function(t){var i=t.indexOf('　');return i<0?esc(t):esc(t.slice(0,i))+'<span class="sub">　'+esc(t.slice(i+1))+'</span>'})(s.title.replace(/^[①-⑳]\s*/,''))+'</a>'}).join('');(function(){var nav=document.getElementById('nav'),as=[].slice.call(nav.querySelectorAll('a')),cur=null,tk=0;function upd(){tk=0;var y=nav.getBoundingClientRect().bottom+8,id=null;as.forEach(function(a){var s=document.getElementById(a.dataset.id);if(s&&s.getBoundingClientRect().top<=y+40)id=a.dataset.id});if(id===cur)return;cur=id;as.forEach(function(a){var on=a.dataset.id===id;a.classList.toggle('cur',on);if(on&&nav.scrollWidth>nav.clientWidth)nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})})}window.addEventListener('scroll',function(){if(!tk)tk=requestAnimationFrame(upd)},{passive:true});upd()})();
 

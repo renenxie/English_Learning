@@ -185,6 +185,7 @@
     if (!/\/單字本\/|%E5%96%AE%E5%AD%97%E6%9C%AC/.test(location.pathname)) {
       var fab = document.createElement('a'); fab.className = 'elwb-fab'; fab.href = '/English_Learning/%E5%96%AE%E5%AD%97%E6%9C%AC/';
       var upd = function () { fab.textContent = '📒 單字本 ' + list().length; }; upd(); listeners.push(upd); document.body.appendChild(fab);
+      if (document.querySelector('.transport') && matchMedia('(max-width:720px)').matches) fab.style.bottom = '112px';
     }
     var cur = null, tmr = null;
     function hide() { btn.style.display = 'none'; cur = null; }
