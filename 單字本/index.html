@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>單字本｜English Learning</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1f2328;--mute:#6a6f76;--line:#e4e2dc;--acc:#2c5d8f;--acc-soft:#e8f0f8;--ok:#2f6f5e;--ok-soft:#e6f1ed;--bad:#b5532c;--bad-soft:#fbece5;--hl:#fff3c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:24px 18px 90px}
+.crumb{font-size:13px}.crumb a{color:var(--acc);text-decoration:none}
+header{border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:14px}
+h1{margin:4px 0;font-size:26px}
+.small{font-size:13px;color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.bar input{flex:1 1 160px;min-width:120px;font:15px inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.chip{font-size:13px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sync{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:12px;font-size:14px}
+.btn{font:14px inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 12px;cursor:pointer;color:var(--ink)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:12px}
+.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.w{font:700 23px Georgia,"Times New Roman",serif}
+.ph{color:var(--mute);font-size:14px}
+.pos{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--mute)}
+.st{margin-left:auto;display:flex;gap:4px}
+.st button{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:2px 9px;cursor:pointer;color:var(--mute)}
+.st button.on[data-v="0"]{background:var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+.st button.on[data-v="1"]{background:var(--hl);border-color:#d8b84a;color:#7a5d00}
+.st button.on[data-v="2"]{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.zh{font-size:16px;margin:4px 0 2px}
+.auto{font-size:11px;color:var(--mute);border:1px dashed var(--line);border-radius:4px;padding:0 4px;margin-left:4px}
+.row{margin-top:8px}
+.lab{font-size:12px;color:var(--mute);font-weight:600;margin-right:6px}
+.en{font-family:Georgia,"Times New Roman",serif;font-size:16.5px}
+.syn span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 9px;margin:2px 4px 2px 0;font-size:14px;font-family:Georgia,serif;cursor:pointer;background:#fafaf7}
+.syn span.ant{border-color:#e7c2b0;background:var(--bad-soft)}
+.ex{margin:4px 0;padding-left:10px;border-left:3px solid var(--line)}
+.ex .z{color:var(--mute);font-size:14px}
+.ctx{background:#fafaf7;border-radius:8px;padding:6px 10px;margin-top:8px;font-size:14px}
+.ctx a{color:var(--acc);font-size:12px;text-decoration:none}
+.ctx mark{background:var(--hl);padding:0 2px}
+.spk{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin-left:4px;border:1px solid var(--line);border-radius:50%;background:#fff;cursor:pointer;font-size:13px;vertical-align:middle}
+.del{font-size:12px;color:var(--mute);background:none;border:0;cursor:pointer;margin-left:6px}
+.pending{font-size:13px;color:var(--mute);font-style:italic}
+.empty{text-align:center;color:var(--mute);padding:40px 10px}
+.review{position:fixed;inset:0;z-index:50;background:rgba(31,35,40,.55);display:none;align-items:center;justify-content:center;padding:16px}
+.review.on{display:flex}
+.rv{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:22px;max-height:90vh;overflow:auto}
+.rv .w{font-size:30px;text-align:center;display:block}
+.rv .ctr{text-align:center;margin:10px 0}
+.rv .back{display:none}.rv.show .back{display:block}.rv .back .top{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../">← 英語學習主頁</a></div>
+<header>
+<h1>📒 單字本</h1>
+<div class="small">在網站任何頁面選取（手機長按、電腦雙擊或拖曳）英文字或片語 → 按「＋ 加入單字本」。中文說明、用法和例句由 Claude 整理後補上；還沒整理的字先顯示字典和自動翻譯。</div>
+</header>
+<div class="sync" id="sync"></div>
+<div class="bar">
+<input id="q" type="search" placeholder="搜尋單字或中文">
+<button class="chip on" data-f="all">全部</button>
+<button class="chip" data-f="todo">未整理</button>
+<button class="chip" data-f="0">新</button>
+<button class="chip" data-f="1">學習中</button>
+<button class="chip" data-f="2">熟</button>
+<button class="chip" id="sort">新 → 舊</button>
+<button class="chip" id="rev">🃏 複習</button>
+</div>
+<div id="list"></div>
+</div>
+<div class="review" id="review"><div class="rv" id="rv"></div></div>
+<script src="/English_Learning/assets/el.js"></script>
+<script>
+(function(){
+var BASE='/English_Learning/';
+var RICH={}, DICT={}, ZH={};
+try{DICT=JSON.parse(localStorage.getItem('eng:wbdict')||'{}')}catch(e){}
+try{ZH=JSON.parse(localStorage.getItem('eng:wbzh')||'{}')}catch(e){}
+function saveCache(){try{localStorage.setItem('eng:wbdict',JSON.stringify(DICT));localStorage.setItem('eng:wbzh',JSON.stringify(ZH))}catch(e){}}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+var K=EL.wb.key, filt='all', asc=false, q='';
+function spk(t,f){return '<button class="spk" type="button" data-t="'+esc(t)+'"'+(f?' data-f="'+esc(f)+'"':'')+'>🔊</button>'}
+
+/* ---- sync bar ---- */
+function syncBar(){
+  var el=document.getElementById('sync'), n=EL.wb.list().length, s=EL.wb.state;
+  if(!EL.clientId()){el.innerHTML='<span>共 <b>'+n+'</b> 個字。雲端同步還沒開啟（等設定 Google 登入後，手機和 Mac 的單字本就會合併）。目前存在這個瀏覽器裡。</span>';return}
+  if(!EL.signedIn()){el.innerHTML='<span>共 <b>'+n+'</b> 個字。</span><button class="btn pri" id="login">登入 Google 同步</button><span class="small">手機和 Mac 都登入同一個帳號，就會合併成同一本。</span>';
+    document.getElementById('login').onclick=function(){EL.signIn().then(function(){return EL.wb.sync()}).then(render).catch(function(e){alert('登入失敗：'+e.message)})};return}
+  el.innerHTML='<span>共 <b>'+n+'</b> 個字　☁ 已同步到 Google Drive'+(s.last?'（'+new Date(s.last).toLocaleString('zh-TW',{hour12:false})+'）':'')+(s.err?'　<span style="color:var(--bad)">同步失敗：'+esc(s.err)+'</span>':'')+'</span><button class="btn" id="now">立即同步</button>';
+  document.getElementById('now').onclick=function(){this.disabled=true;EL.wb.sync().then(render).catch(function(e){if(e.message==='NOAUTH')render();else alert(e.message)})};
+}
+
+/* ---- dictionary (auto, for words not yet curated) ---- */
+var loading={};
+function fetchDict(w){
+  var k=K(w); if(DICT[k]!==undefined||loading[k])return; loading[k]=1;
+  var single=!/\s/.test(k);
+  var p1=single?fetch('https://api.dictionaryapi.dev/api/v2/entries/en/'+encodeURIComponent(k)).then(function(r){return r.ok?r.json():null}).catch(function(){return null}):Promise.resolve(null);
+  var p2=ZH[k]?Promise.resolve(ZH[k]):fetch('https://api.mymemory.translated.net/get?q='+encodeURIComponent(w)+'&langpair=en|zh-TW').then(function(r){return r.json()}).then(function(j){var t=j&&j.responseData&&j.responseData.translatedText;return t&&!/MYMEMORY|QUERY LENGTH/i.test(t)?t:''}).catch(function(){return ''});
+  Promise.all([p1,p2]).then(function(res){
+    var d=res[0], out={ph:'',mean:[],syn:[],ant:[],ex:[],audio:''};
+    if(d&&d.length){d.forEach(function(e){
+      if(!out.ph&&e.phonetic)out.ph=e.phonetic;
+      (e.phonetics||[]).forEach(function(p){if(!out.ph&&p.text)out.ph=p.text;if(!out.audio&&p.audio&&/-us\.mp3$/.test(p.audio))out.audio=p.audio});
+      (e.meanings||[]).forEach(function(m){
+        (m.definitions||[]).slice(0,2).forEach(function(df){if(out.mean.length<3)out.mean.push({pos:m.partOfSpeech,d:df.definition});if(df.example&&out.ex.length<2)out.ex.push(df.example)});
+        out.syn=out.syn.concat(m.synonyms||[]);out.ant=out.ant.concat(m.antonyms||[]);
+        (m.definitions||[]).forEach(function(df){out.syn=out.syn.concat(df.synonyms||[]);out.ant=out.ant.concat(df.antonyms||[])});
+      })});
+      out.syn=uniq(out.syn).slice(0,6);out.ant=uniq(out.ant).slice(0,4);}
+    DICT[k]=out; if(res[1])ZH[k]=res[1]; saveCache(); delete loading[k]; paint(k);
+  });
+}
+function uniq(a){var s={};return a.filter(function(x){var k=x.toLowerCase();if(s[k])return false;s[k]=1;return true})}
+
+/* ---- render ---- */
+function markCtx(ctx,w){var i=ctx.toLowerCase().indexOf(w.toLowerCase());return i<0?esc(ctx):esc(ctx.slice(0,i))+'<mark>'+esc(ctx.slice(i,i+w.length))+'</mark>'+esc(ctx.slice(i+w.length))}
+function cardHtml(it){
+  var k=K(it.w), r=RICH[k], d=DICT[k], h='';
+  var ph=(r&&r.ph)||(d&&d.ph)||'';
+  h+='<div class="top"><span class="w">'+esc(it.w)+'</span>'+spk(it.w,r&&r.a&&r.a.w?BASE+'單字本/audio/'+r.a.w:(d&&d.audio)||'')+(ph?'<span class="ph">'+esc(ph)+'</span>':'')+(r&&r.pos?'<span class="pos">'+esc(r.pos)+'</span>':'')+
+     '<span class="st">'+['新','學習中','熟'].map(function(n,i){return '<button data-v="'+i+'" class="'+((it.st||0)===i?'on':'')+'">'+n+'</button>'}).join('')+'<button class="del" title="刪除">✕</button></span></div>';
+  if(r){
+    h+='<div class="zh">'+esc(r.zh)+'</div>';
+    if((r.syn&&r.syn.length)||(r.ant&&r.ant.length)) h+='<div class="row syn"><span class="lab">相似</span>'+(r.syn||[]).map(function(s){return '<span data-t="'+esc(s.w||s)+'">'+esc(s.w||s)+(s.zh?' <small>'+esc(s.zh)+'</small>':'')+'</span>'}).join('')+((r.ant&&r.ant.length)?'<span class="lab" style="margin-left:6px">相反</span>'+r.ant.map(function(s){return '<span class="ant" data-t="'+esc(s.w||s)+'">'+esc(s.w||s)+(s.zh?' <small>'+esc(s.zh)+'</small>':'')+'</span>'}).join(''):'')+'</div>';
+    if(r.usage) h+='<div class="row"><span class="lab">用法</span>'+r.usage+'</div>';
+    (r.ex||[]).forEach(function(e,i){h+='<div class="ex"><span class="en">'+esc(e.en)+'</span>'+spk(e.en,r.a&&r.a.ex&&r.a.ex[i]?BASE+'單字本/audio/'+r.a.ex[i]:'')+(e.zh?'<div class="z">'+esc(e.zh)+'</div>':'')+'</div>'});
+  } else {
+    if(ZH[k]) h+='<div class="zh">'+esc(ZH[k])+'<span class="auto">自動翻譯</span></div>';
+    if(d){
+      d.mean.forEach(function(m){h+='<div class="row"><span class="pos">'+esc(m.pos)+'</span> <span class="en">'+esc(m.d)+'</span></div>'});
+      if(d.syn.length||d.ant.length) h+='<div class="row syn"><span class="lab">相似</span>'+(d.syn.length?d.syn.map(function(s){return '<span data-t="'+esc(s)+'">'+esc(s)+'</span>'}).join(''):'—')+(d.ant.length?'<span class="lab" style="margin-left:6px">相反</span>'+d.ant.map(function(s){return '<span class="ant" data-t="'+esc(s)+'">'+esc(s)+'</span>'}).join(''):'')+'</div>';
+      d.ex.forEach(function(e){h+='<div class="ex"><span class="en">'+esc(e)+'</span>'+spk(e)+'</div>'});
+    } else h+='<div class="row pending">查字典中…</div>';
+    h+='<div class="row pending">中文說明、用法和例句還沒整理（跟 Claude 說「整理單字本」）</div>';
+  }
+  if(it.ctx) h+='<div class="ctx"><span class="lab">在這裡看到</span><span class="en">'+markCtx(it.ctx,it.w)+'</span>'+spk(it.ctx)+(it.url?' <a href="'+esc(it.url)+'">'+esc(it.src||'出處')+' →</a>':'')+'</div>';
+  return h;
+}
+function visible(){
+  var L=EL.wb.list();
+  L=L.filter(function(it){var k=K(it.w);
+    if(filt==='todo'&&RICH[k])return false;
+    if(/^[012]$/.test(filt)&&String(it.st||0)!==filt)return false;
+    if(q){var r=RICH[k],hay=(it.w+' '+(r?r.zh:'')+' '+(ZH[k]||'')).toLowerCase();if(hay.indexOf(q)<0)return false}
+    return true});
+  if(asc)L.sort(function(a,b){return a.w.toLowerCase()<b.w.toLowerCase()?-1:1});
+  return L;
+}
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var it=e.target._it;if(!RICH[K(it.w)])fetchDict(it.w);io.unobserve(e.target)}})},{rootMargin:'300px'}):null;
+function render(){
+  syncBar();
+  var L=visible(), box=document.getElementById('list');
+  if(!EL.wb.list().length){box.innerHTML='<div class="empty">單字本還是空的。<br>到任何一課，選取一個英文字，按「＋ 加入單字本」。</div>';return}
+  if(!L.length){box.innerHTML='<div class="empty">沒有符合條件的字。</div>';return}
+  box.innerHTML='';
+  L.forEach(function(it){var c=document.createElement('div');c.className='card';c.dataset.k=K(it.w);c._it=it;c.innerHTML=cardHtml(it);box.appendChild(c);
+    if(!RICH[K(it.w)]){if(io)io.observe(c);else fetchDict(it.w)}});
+}
+function paint(k){var c=document.querySelector('.card[data-k="'+k.replace(/"/g,'\\"')+'"]');if(c)c.innerHTML=cardHtml(c._it)}
+
+document.getElementById('list').addEventListener('click',function(e){
+  var b=e.target.closest('.spk,.syn span'); if(b){EL.say(b.dataset.t,b.dataset.f||null);return}
+  var c=e.target.closest('.card'); if(!c)return;
+  var s=e.target.closest('.st button[data-v]'); if(s){EL.wb.update(c._it.w,{st:+s.dataset.v});c._it.st=+s.dataset.v;paint(c.dataset.k);return}
+  if(e.target.closest('.del')&&confirm('從單字本刪除「'+c._it.w+'」？')){EL.wb.remove(c._it.w);render()}
+});
+document.querySelectorAll('.chip[data-f]').forEach(function(b){b.onclick=function(){document.querySelectorAll('.chip[data-f]').forEach(function(x){x.classList.remove('on')});b.classList.add('on');filt=b.dataset.f;render()}});
+document.getElementById('sort').onclick=function(){asc=!asc;this.textContent=asc?'A → Z':'新 → 舊';render()};
+document.getElementById('q').oninput=function(){q=this.value.trim().toLowerCase();render()};
+
+/* ---- review (flashcards) ---- */
+var rq=[],ri=0;
+document.getElementById('rev').onclick=function(){rq=EL.wb.list().filter(function(it){return (it.st||0)<2});if(!rq.length){alert('沒有要複習的字（全部都標「熟」了）');return}
+  rq.sort(function(){return Math.random()-.5});ri=0;showRv();document.getElementById('review').classList.add('on')};
+function showRv(){var it=rq[ri],rv=document.getElementById('rv');rv.className='rv';
+  rv.innerHTML='<div class="small" style="text-align:center">'+(ri+1)+' / '+rq.length+'</div><span class="w">'+esc(it.w)+'</span><div class="ctr"><button class="btn" id="rvs">🔊</button> <button class="btn pri" id="rvf">看答案</button></div><div class="back card" style="border:0;padding:0">'+cardHtml(it)+'</div><div class="ctr back"><button class="btn" data-m="1">還不熟</button> <button class="btn" data-m="2">記得了</button></div><div class="ctr"><button class="btn" id="rvx">結束</button></div>';
+  var k=K(it.w),r=RICH[k];document.getElementById('rvs').onclick=function(){EL.say(it.w,r&&r.a&&r.a.w?BASE+'單字本/audio/'+r.a.w:null)};
+  document.getElementById('rvf').onclick=function(){rv.classList.add('show');this.style.display='none'};
+  document.getElementById('rvx').onclick=function(){document.getElementById('review').classList.remove('on');render()};
+  rv.querySelectorAll('[data-m]').forEach(function(b){b.onclick=function(){EL.wb.update(it.w,{st:+b.dataset.m});ri++;if(ri>=rq.length){document.getElementById('review').classList.remove('on');render()}else showRv()}});
+  rv.querySelector('.back').addEventListener('click',function(e){var b=e.target.closest('.spk,.syn span');if(b)EL.say(b.dataset.t,b.dataset.f||null)});
+}
+
+EL.wb.onChange(function(){syncBar()});
+fetch(BASE+'data/wordbook/rich.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(j){RICH=j||{};render()});
+if(EL.signedIn())EL.wb.sync().then(render).catch(function(){render()});
+})();
+</script>
+</body>
+</html>

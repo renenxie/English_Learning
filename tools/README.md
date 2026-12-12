@@ -31,3 +31,12 @@ Section types the week template supports (add new ones in `week_template.html`, 
 - `vocabTitle` overrides the vocab section heading; `vocab` and `quizzes` are optional
 - Other books reuse this template: set `prefix`, `tag`, `label`, `file`, `store` (localStorage prefix), e.g. `data/headway/U01.json`
   (built by `data/headway/build_U01.py`) → `Headway/U01/`. Hub lists Headway units from `data/headway.json`.
+
+## Shared script and word book
+- `assets/el.js` is loaded by every page (templates include it before `</body>`). It adds the
+  "＋ 加入單字本" popup on text selection, the 📒 floating link, Google sign-in (set `CLIENT_ID`,
+  scope drive.file) and word-book sync to the Drive file `english_learning_wordbook.json`.
+- `單字本/index.html` shows the book: Claude-written entries from `data/wordbook/rich.json`
+  (audio in `單字本/audio/`), otherwise dictionaryapi.dev + MyMemory auto data.
+- To curate: read the Drive word-book file with the Drive connector, write entries for words not in
+  rich.json, then `python3 tools/wordbook_enrich.py new.json`.
